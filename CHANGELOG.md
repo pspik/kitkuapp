@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 0.24.1 — 28.11.2026
+- Do zrobienia: dotknięcie zadania pozwala zmienić jego opis i termin (zmianę można cofnąć).
+
 ## 0.24.0 — 28.11.2026
 - Profil: nowa sekcja „Do zrobienia” – zadania i przypomnienia konkretnego zwierzaka (np. „USG nerek pod koniec grudnia”), dodawane przyciskiem „+ Zadanie”, odhaczane po wykonaniu. Nie zmieniają terminów badań.
 - Terminy badań: dotknięcie badania pozwala ustawić, co ile badać tego zwierzaka (np. tarczyca co 6 miesięcy) albo wyłączyć badanie („nie dotyczy”). Stąd też „Pokaż w historii” i „Dodaj wpis”.

@@ -91,7 +91,7 @@ S.append(("profil", "Profil zwierzaka", "Najważniejsze informacje o zdrowiu jed
  (4, "<b>+ Dieta</b>: nazwa, od kiedy, do kiedy lub „na stałe” i reakcja na dietę. W profilu widać tylko trwające diety."),
  (5, "Dotknięcie badania w <b>Terminach</b> otwiera okno: co ile badać tego zwierzaka (np. tarczyca co 6 miesięcy) albo „Nie dotyczy”, a także „Pokaż w historii” i „Dodaj wpis”. Zaplanowana wizyta jest widoczna przy każdym badaniu, które obejmuje."),
  (6, "<b>Archiwum diet</b> (pod kartą diety) – zakończone diety (po dacie końca albo po „Zakończ dietę”)."),
- (8, "<b>Do zrobienia</b> – zadania tego zwierzaka z datą (np. „USG nerek”, „kwas foliowy”). Kwadrat odhacza zadanie jako zrobione, × usuwa. Zadania nie zmieniają terminów badań; zaległe są też na Pulpicie."),
+ (8, "<b>Do zrobienia</b> – zadania tego zwierzaka z datą (np. „USG nerek”, „kwas foliowy”). Dotknięcie zadania pozwala zmienić opis i termin, kwadrat odhacza je jako zrobione, × usuwa. Zadania nie zmieniają terminów badań; zaległe są też na Pulpicie."),
  (7, "<b>Fizjoterapia</b> – na górze <b>Opis przypadku</b> (edytowalny jak „Moje notatki”, bez historii), pod nim zabiegi z okresem i opisem efektów, z własną historią (jak diety). Przesuń profil w lewo lub w prawo, aby przejść do kolejnego zwierzaka."),
 ]))
 

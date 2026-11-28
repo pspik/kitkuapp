@@ -74,6 +74,13 @@ S.append(("profil", "Profil zwierzaka", "Najważniejsze informacje o zdrowiu jed
  <h2>Dieta <span class="tb"{T(4)}>+ Dieta</span></h2>
  <div class="card"><div class="row"><span class="b grow">Karma nerkowa</span>✎</div><div class="mut sm">01.09.2026 – na stałe</div><div class="mut sm" style="margin-top:6px">Reakcja na dietę</div><div>Je chętnie, kreatynina stabilna.</div></div>
  <div class="tb" style="margin:2px 4px 0"{T(6)}>Archiwum diet (2)</div>
+ <h2>Objawy gastryczne <span class="tb"{T(9)}>+ Objaw</span></h2>
+ <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+  <div class="card" style="margin:0;padding:10px"><div class="mut sm">OD OSTATNIEJ BIEGUNKI</div><div class="b" style="font-size:20px">12 dni</div><div class="mut sm">ostatnio 16.11.2026</div></div>
+  <div class="card" style="margin:0;padding:10px"><div class="mut sm">OD OSTATNICH WYMIOTÓW</div><div class="b" style="font-size:20px">3 dni</div><div class="mut sm">ostatnio 25.11.2026</div></div></div>
+ <div class="card" style="margin-top:8px"><div class="row"><span class="b grow">Wymioty</span><span class="pill soon">1 raz</span></div><div class="mut sm">25.11.2026 · Dni od ostatnich wymiotów: 21 (04.11.2026)</div><div style="margin-top:6px">Po szybkim zjedzeniu, kłaczek.</div>
+  <div style="background:#DCEBE7;border-radius:10px;padding:8px 10px;margin-top:8px"><div class="mut sm">DODATKOWE INFORMACJE</div><div class="sm">Leki (ostatnie 2 tygodnie): od 18.11.2026 Gastricaid 1,5 ml</div><div class="sm">Dieta (ostatni miesiąc): bez zmian</div></div></div>
+ <div class="tb" style="margin:2px 4px 0"{T(10)}>Historia objawów gastrycznych (4)</div>
  <h2>Fizjoterapia <span class="tb"{T(7)}>+ Fizjoterapia</span></h2>
  <div class="card" style="margin-bottom:8px"><div class="row"><span class="b grow">Opis przypadku</span>✎</div><div style="margin-top:4px">Zwyrodnienie stawów biodrowych; cel: łatwiejsze wstawanie i wskakiwanie.</div></div>
  <div class="card"><div class="row"><span class="b grow">Hydroterapia</span>✎</div><div class="mut sm">10.11.2026 – 15.12.2026</div><div class="mut sm" style="margin-top:6px">Opis zabiegów i efekty</div><div>Bieżnia wodna 2× w tygodniu, lepiej wstaje.</div></div>
@@ -91,6 +98,8 @@ S.append(("profil", "Profil zwierzaka", "Najważniejsze informacje o zdrowiu jed
  (4, "<b>+ Dieta</b>: nazwa, od kiedy, do kiedy lub „na stałe” i reakcja na dietę. W profilu widać tylko trwające diety."),
  (5, "Dotknięcie badania w <b>Terminach</b> otwiera okno: co ile badać tego zwierzaka (np. tarczyca co 6 miesięcy) albo „Nie dotyczy”, a także „Pokaż w historii” i „Dodaj wpis”. Zaplanowana wizyta jest widoczna przy każdym badaniu, które obejmuje."),
  (6, "<b>Archiwum diet</b> (pod kartą diety) – zakończone diety (po dacie końca albo po „Zakończ dietę”)."),
+ (9, "<b>+ Objaw</b>: data (domyślnie dziś), biegunka lub wymioty, ile razy w ciągu dnia i komentarz. Aplikacja sama liczy dni od poprzedniego takiego objawu (biegunki od biegunki, wymioty od wymiotów) i dopisuje zmiany leków z ostatnich 2 tygodni oraz diety z ostatniego miesiąca. Ilość trafia na wykres w Pomiarach domowych, a objaw – do historii wpisów. Kafelki na górze pokazują, ile dni minęło od ostatniej biegunki i ostatnich wymiotów."),
+ (10, "W profilu widać ostatni objaw; wcześniejsze są w <b>Historii objawów gastrycznych</b>. Dotknięcie objawu otwiera wpis, który można zmienić lub usunąć."),
  (8, "<b>Do zrobienia</b> – zadania tego zwierzaka z datą (np. „USG nerek”, „kwas foliowy”). Dotknięcie zadania pozwala zmienić opis i termin, kwadrat odhacza je jako zrobione, × usuwa. Zadania nie zmieniają terminów badań; zaległe są też na Pulpicie."),
  (7, "<b>Fizjoterapia</b> – na górze <b>Opis przypadku</b> (edytowalny jak „Moje notatki”, bez historii), pod nim zabiegi z okresem i opisem efektów, z własną historią (jak diety). Przesuń profil w lewo lub w prawo, aby przejść do kolejnego zwierzaka."),
 ]))

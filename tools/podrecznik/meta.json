@@ -103,39 +103,47 @@
   "slug": "profil",
   "title": "Profil zwierzaka",
   "intro": "Najważniejsze informacje o zdrowiu jednego zwierzaka.",
-  "h": 1423,
+  "h": 1745,
   "taps": {
    "1": [
     93.05,
-    3.37
+    2.75
    ],
    "2": [
     5.13,
-    21.5
+    17.54
    ],
    "3": [
     5.13,
-    33.31
+    27.16
    ],
    "4": [
     85.45,
-    40.72
+    33.21
    ],
    "6": [
     6.15,
-    50.25
+    40.97
+   ],
+   "9": [
+    83.65,
+    43.24
+   ],
+   "10": [
+    6.15,
+    59.43
    ],
    "7": [
     75.27,
-    53.02
+    61.69
    ],
    "8": [
     80.85,
-    70.24
+    75.73
    ],
    "5": [
     8.46,
-    80.46
+    84.07
    ]
   },
   "steps": [
@@ -164,8 +172,16 @@
     "<b>Archiwum diet</b> (pod kartą diety) – zakończone diety (po dacie końca albo po „Zakończ dietę”)."
    ],
    [
+    9,
+    "<b>+ Objaw</b>: data (domyślnie dziś), biegunka lub wymioty, ile razy w ciągu dnia i komentarz. Aplikacja sama liczy dni od poprzedniego takiego objawu (biegunki od biegunki, wymioty od wymiotów) i dopisuje zmiany leków z ostatnich 2 tygodni oraz diety z ostatniego miesiąca. Ilość trafia na wykres w Pomiarach domowych, a objaw – do historii wpisów. Kafelki na górze pokazują, ile dni minęło od ostatniej biegunki i ostatnich wymiotów."
+   ],
+   [
+    10,
+    "W profilu widać ostatni objaw; wcześniejsze są w <b>Historii objawów gastrycznych</b>. Dotknięcie objawu otwiera wpis, który można zmienić lub usunąć."
+   ],
+   [
     8,
-    "<b>Do zrobienia</b> – zadania tego zwierzaka z datą (np. „USG nerek”, „kwas foliowy”). Kwadrat odhacza zadanie jako zrobione, × usuwa. Zadania nie zmieniają terminów badań; zaległe są też na Pulpicie."
+    "<b>Do zrobienia</b> – zadania tego zwierzaka z datą (np. „USG nerek”, „kwas foliowy”). Dotknięcie zadania pozwala zmienić opis i termin, kwadrat odhacza je jako zrobione, × usuwa. Zadania nie zmieniają terminów badań; zaległe są też na Pulpicie."
    ],
    [
     7,

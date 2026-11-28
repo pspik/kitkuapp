@@ -1,5 +1,11 @@
 # Historia zmian KitkuApp
 
+## 0.25.0 — 28.11.2026
+- Nowa sekcja **Objawy gastryczne** w profilu zwierzaka (pod dietą): zapis biegunki lub wymiotów z datą, liczbą razy w ciągu dnia i komentarzem.
+- Kafelki „od ostatniej biegunki” i „od ostatnich wymiotów” pokazują, ile dni minęło od objawu.
+- Przy zapisie aplikacja dopisuje odstęp od poprzedniego takiego objawu oraz zmiany leków z ostatnich 2 tygodni i diety z ostatniego miesiąca.
+- Objawy trafiają do historii wpisów i na wykres w Pomiarach domowych; w profilu widać ostatni objaw, starsze są w historii objawów.
+
 ## 0.24.1 — 28.11.2026
 - Do zrobienia: dotknięcie zadania pozwala zmienić jego opis i termin (zmianę można cofnąć).
 

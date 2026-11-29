@@ -1,5 +1,11 @@
 # Historia zmian KitkuApp
 
+## 0.27.0 — 29.11.2026
+- Nowe pomiary domowe: FCEAI u kotów i CCECAI u psów – wskaźniki aktywności przewlekłej enteropatii. Tło wykresu pokazuje stopień aktywności choroby.
+- Wynik można wpisać od lekarza albo policzyć samodzielnie w formularzu z 9 pytaniami o ostatnie 3 tygodnie.
+- Formularz podpowiada odpowiedzi z danych zwierzaka: wymioty i ocenę kału z ostatnich 3 tygodni, utratę masy od poprzedniego formularza oraz wyniki krwi nie starsze niż 3 miesiące.
+- Ocena opiekuna ma na wykresie pustą kropkę; zapisane odpowiedzi można poprawić z poziomu wpisu.
+
 ## 0.26.0 — 29.11.2026
 - Objawy gastryczne: w profilu widać naraz ostatnie wymioty i ostatnią biegunkę, a kalendarz pokazuje, którego dnia co się działo.
 - Rodzaje wymiotów: piana, trawa, po jedzeniu, przetrawione jedzenie, kłak albo inne (wpisywane ręcznie).

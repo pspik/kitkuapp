@@ -303,7 +303,7 @@ S.append(("wykresy", "Wykresy", "Zmiany wyników w czasie – z zaznaczoną norm
  (8, "Suwak przybliża wykres – od wszystkich pomiarów do 3 miesięcy. Domyślnie widać ostatnie 3 lata; „↺ Domyślny widok” wraca do tego ustawienia."),
  (5, "Skróty: parametry poza normą w ostatnich wynikach oraz przypięte gwiazdką."),
  (6, "<b>Wszystkie parametry</b> – lista z wyszukiwarką (działa też na inne nazwy, np. „hematokryt” → HCT), pogrupowana jak badania, z ostatnią wartością. Gwiazdka ☆ przypina parametr. Ten sam parametr z różnych laboratoriów jest na jednym wykresie."),
- (7, "<b>Dodaj pomiar</b> – nad listą wcześniejszych pomiarów; np. waga z domowej wagi albo ciśnienie skurczowe zmierzone w domu. Dla <b>kału w skali bristolskiej</b> wybierasz typ 1–7 z krótkiego opisu; norma to 3–4, a przy kilku wypróżnieniach jednego dnia na wykresie zostaje wynik najdalszy od normy."),
+ (7, "<b>Dodaj pomiar</b> – nad listą wcześniejszych pomiarów; np. waga z domowej wagi albo ciśnienie skurczowe zmierzone w domu. Dla <b>kału w skali bristolskiej</b> wybierasz typ 1–7 z krótkiego opisu; norma to 3–4, a przy kilku wypróżnieniach jednego dnia na wykresie zostaje wynik najdalszy od normy. Przy <b>FCEAI</b> (kot) i <b>CCECAI</b> (pies) – aktywności przewlekłej enteropatii – możesz wpisać wynik od lekarza albo wypełnić formularz z 9 pytaniami o ostatnie 3 tygodnie. Aplikacja podpowiada odpowiedzi z objawów gastrycznych, ważeń i wyników krwi (nie starszych niż 3 miesiące); na wykresie ocena opiekuna ma pustą kropkę, a tło pokazuje stopnie aktywności choroby."),
 ]))
 
 # 11. Przypomnienia

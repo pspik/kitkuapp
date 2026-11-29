@@ -633,7 +633,7 @@
    ],
    [
     7,
-    "<b>Dodaj pomiar</b> – nad listą wcześniejszych pomiarów; np. waga z domowej wagi albo ciśnienie skurczowe zmierzone w domu. Dla <b>kału w skali bristolskiej</b> wybierasz typ 1–7 z krótkiego opisu; norma to 3–4, a przy kilku wypróżnieniach jednego dnia na wykresie zostaje wynik najdalszy od normy."
+    "<b>Dodaj pomiar</b> – nad listą wcześniejszych pomiarów; np. waga z domowej wagi albo ciśnienie skurczowe zmierzone w domu. Dla <b>kału w skali bristolskiej</b> wybierasz typ 1–7 z krótkiego opisu; norma to 3–4, a przy kilku wypróżnieniach jednego dnia na wykresie zostaje wynik najdalszy od normy. Przy <b>FCEAI</b> (kot) i <b>CCECAI</b> (pies) – aktywności przewlekłej enteropatii – możesz wpisać wynik od lekarza albo wypełnić formularz z 9 pytaniami o ostatnie 3 tygodnie. Aplikacja podpowiada odpowiedzi z objawów gastrycznych, ważeń i wyników krwi (nie starszych niż 3 miesiące); na wykresie ocena opiekuna ma pustą kropkę, a tło pokazuje stopnie aktywności choroby."
    ]
   ]
  },

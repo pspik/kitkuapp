@@ -1,5 +1,12 @@
 # Historia zmian KitkuApp
 
+## 0.26.0 — 29.11.2026
+- Objawy gastryczne: w profilu widać naraz ostatnie wymioty i ostatnią biegunkę, a kalendarz pokazuje, którego dnia co się działo.
+- Rodzaje wymiotów: piana, trawa, po jedzeniu, przetrawione jedzenie, kłak albo inne (wpisywane ręcznie).
+- Kolejne wymioty lub biegunka z tego samego dnia trafiają do wspólnego wpisu, np. „Wymioty: 2 razy (piana, kłak)”.
+- Nowy pomiar domowy: kał w skali bristolskiej (1–7, norma 3–4) z krótkim opisem typów. Biegunka dodaje ocenę 7, a przy kilku wynikach jednego dnia wykres pokazuje ten najdalszy od normy.
+- Leki z historii leczenia można edytować, a dodatkowe informacje w objawach gastrycznych same się aktualizują.
+
 ## 0.25.0 — 28.11.2026
 - Nowa sekcja **Objawy gastryczne** w profilu zwierzaka (pod dietą): zapis biegunki lub wymiotów z datą, liczbą razy w ciągu dnia i komentarzem.
 - Kafelki „od ostatniej biegunki” i „od ostatnich wymiotów” pokazują, ile dni minęło od objawu.

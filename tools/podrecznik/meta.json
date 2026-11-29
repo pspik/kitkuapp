@@ -103,47 +103,51 @@
   "slug": "profil",
   "title": "Profil zwierzaka",
   "intro": "Najważniejsze informacje o zdrowiu jednego zwierzaka.",
-  "h": 1745,
+  "h": 2133,
   "taps": {
    "1": [
     93.05,
-    2.75
+    2.25
    ],
    "2": [
     5.13,
-    17.54
+    14.35
    ],
    "3": [
     5.13,
-    27.16
+    22.22
    ],
    "4": [
     85.45,
-    33.21
+    27.17
    ],
    "6": [
     6.15,
-    40.97
+    33.52
    ],
    "9": [
     83.65,
-    43.24
+    35.37
+   ],
+   "11": [
+    5.13,
+    52.46
    ],
    "10": [
     6.15,
-    59.43
+    66.81
    ],
    "7": [
     75.27,
-    61.69
+    68.66
    ],
    "8": [
     80.85,
-    75.73
+    80.15
    ],
    "5": [
     8.46,
-    84.07
+    86.97
    ]
   },
   "steps": [
@@ -173,11 +177,15 @@
    ],
    [
     9,
-    "<b>+ Objaw</b>: data (domyślnie dziś), biegunka lub wymioty, ile razy w ciągu dnia i komentarz. Aplikacja sama liczy dni od poprzedniego takiego objawu (biegunki od biegunki, wymioty od wymiotów) i dopisuje zmiany leków z ostatnich 2 tygodni oraz diety z ostatniego miesiąca. Ilość trafia na wykres w Pomiarach domowych, a objaw – do historii wpisów. Kafelki na górze pokazują, ile dni minęło od ostatniej biegunki i ostatnich wymiotów."
+    "<b>+ Objaw</b>: data (domyślnie dziś), biegunka lub wymioty (przy wymiotach także rodzaj: piana, trawa, po jedzeniu, przetrawione jedzenie, kłak lub inne), ile razy i komentarz. Kolejny taki objaw z tego samego dnia dopisuje się do wspólnego wpisu – rośnie liczba, a rodzaje są w nawiasie. Biegunka dodaje też ocenę kału 7 w skali bristolskiej. Aplikacja sama liczy dni od poprzedniego takiego objawu (biegunki od biegunki, wymioty od wymiotów) i dopisuje zmiany leków z ostatnich 2 tygodni oraz diety z ostatniego miesiąca. Ilość trafia na wykres w Pomiarach domowych, a objaw – do historii wpisów. Kafelki na górze pokazują, ile dni minęło od ostatniej biegunki i ostatnich wymiotów."
+   ],
+   [
+    11,
+    "<b>Kalendarz</b> pokazuje kropkami dni z biegunką, wymiotami i oceną kału. Dotknij dnia, aby zobaczyć, co się wtedy działo; dotknięcie pozycji otwiera wpis."
    ],
    [
     10,
-    "W profilu widać ostatni objaw; wcześniejsze są w <b>Historii objawów gastrycznych</b>. Dotknięcie objawu otwiera wpis, który można zmienić lub usunąć."
+    "W profilu widać ostatnie wymioty i ostatnią biegunkę; wcześniejsze są w <b>Historii objawów gastrycznych</b>. Dotknięcie objawu otwiera wpis, który można zmienić lub usunąć."
    ],
    [
     8,
@@ -465,6 +473,10 @@
     5.13,
     70.41
    ],
+   "7": [
+    90.15,
+    87.53
+   ],
    "5": [
     65.92,
     86.8
@@ -494,6 +506,10 @@
    [
     6,
     "<b>Historia diet</b> – zakończone diety zwierzaka z reakcją na dietę (widoczne też w historii profilu)."
+   ],
+   [
+    7,
+    "Ołówek w <b>Historii leczenia</b> pozwala poprawić zakończony lek (nazwę, dawkę, daty podawania). Aplikacja od razu przelicza dodatkowe informacje w objawach gastrycznych."
    ]
   ]
  },
@@ -617,7 +633,7 @@
    ],
    [
     7,
-    "<b>Dodaj pomiar</b> – nad listą wcześniejszych pomiarów; np. waga z domowej wagi albo ciśnienie skurczowe zmierzone w domu."
+    "<b>Dodaj pomiar</b> – nad listą wcześniejszych pomiarów; np. waga z domowej wagi albo ciśnienie skurczowe zmierzone w domu. Dla <b>kału w skali bristolskiej</b> wybierasz typ 1–7 z krótkiego opisu; norma to 3–4, a przy kilku wypróżnieniach jednego dnia na wykresie zostaje wynik najdalszy od normy."
    ]
   ]
  },

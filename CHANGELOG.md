@@ -1,5 +1,11 @@
 # Historia zmian KitkuApp
 
+## 0.28.0 — 30.11.2026
+- Pomiary domowe są teraz na górze Wykresów, z szybkim wpisem: „+ Kał” (godzina, typ w skali bristolskiej, krew lub śluz) i „+1 Mocz” jednym dotknięciem.
+- Nowy ekran Kał i mocz: czas od ostatniego wypróżnienia, średni odstęp z 14 dni (bez biegunek) w porównaniu z poprzednimi 14 dniami, ostrzeżenie przy wydłużających się odstępach, wykres i dziennik dni.
+- Kał typu 7 zapisuje się też jako biegunka w objawach gastrycznych.
+- W Wykresach i Lekach na górze zawsze widać imię i zdjęcie wybranego zwierzaka, także po przewinięciu. Wybór jest wspólny dla obu kart i nie wraca już do pierwszego zwierzaka.
+
 ## 0.27.0 — 29.11.2026
 - Nowe pomiary domowe: FCEAI u kotów i CCECAI u psów – wskaźniki aktywności przewlekłej enteropatii. Tło wykresu pokazuje stopień aktywności choroby.
 - Wynik można wpisać od lekarza albo policzyć samodzielnie w formularzu z 9 pytaniami o ostatnie 3 tygodnie.

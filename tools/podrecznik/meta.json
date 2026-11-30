@@ -451,41 +451,41 @@
   "slug": "leki",
   "title": "Leki",
   "intro": "Leki podawane każdemu zwierzakowi, pogrupowane według godzin, i zapasy.",
-  "h": 970,
+  "h": 1046,
   "taps": {
    "1": [
     5.13,
-    8.35
+    7.17
    ],
    "2": [
     83.74,
-    20.62
+    26.39
    ],
    "3": [
     91.28,
-    20.57
+    26.34
    ],
    "4": [
     5.13,
-    54.12
+    57.46
    ],
    "6": [
     5.13,
-    70.41
+    72.56
    ],
    "7": [
     90.15,
-    87.53
+    88.43
    ],
    "5": [
     65.92,
-    86.8
+    87.76
    ]
   },
   "steps": [
    [
     1,
-    "Wybór zwierzaka – zdjęcie, a w tle kolor zwierzaka (ten sam co na wykresach)."
+    "Na górze zawsze widać, czyje leki oglądasz: zdjęcie, imię, gatunek i wiek. Niżej wybierasz innego zwierzaka. Wybór jest wspólny z Wykresami i zapamiętany; po przewinięciu imię zostaje przypięte u góry ekranu."
    ],
    [
     2,
@@ -567,45 +567,61 @@
   "slug": "wykresy",
   "title": "Wykresy",
   "intro": "Zmiany wyników w czasie – z zaznaczoną normą.",
-  "h": 992,
+  "h": 1244,
   "taps": {
    "1": [
     5.13,
-    8.17
+    6.03
+   ],
+   "9": [
+    5.13,
+    17.93
+   ],
+   "10": [
+    5.64,
+    22.59
    ],
    "3": [
     8.46,
-    14.52
+    31.83
    ],
    "2": [
     17.86,
-    14.11
+    31.51
    ],
    "4": [
     8.46,
-    18.15
+    34.73
    ],
    "8": [
     8.46,
-    37.8
+    50.4
    ],
    "5": [
     5.13,
-    45.26
+    56.35
    ],
    "6": [
     5.13,
-    55.44
+    64.47
    ],
    "7": [
     5.13,
-    64.62
+    71.78
    ]
   },
   "steps": [
    [
     1,
-    "Wybór zwierzaka."
+    "Wizytówka wybranego zwierzaka i wybór innego – wspólny z kartą Leki i zapamiętany. Po przewinięciu imię zostaje przypięte u góry ekranu."
+   ],
+   [
+    9,
+    "<b>Szybki wpis</b>: „+ Kał” otwiera krótki formularz (godzina ustawiona na teraz, typ w skali bristolskiej, krew/śluz); „+1 Mocz” zapisuje oddanie moczu jednym dotknięciem, z opcją Cofnij. Niżej skróty do pozostałych pomiarów domowych i formularzy."
+   ],
+   [
+    10,
+    "Ekran <b>Kał i mocz</b>: czas od ostatniego wypróżnienia, średni odstęp z 14 dni (bez biegunek) ze strzałką względem poprzednich 14 dni, ostrzeżenie, gdy odstępy się wydłużają, wykres odstępów i typu kału oraz dziennik z liczbą oddań moczu i kału w każdym dniu. Typ 7 zapisuje się też jako biegunka w objawach gastrycznych."
    ],
    [
     2,

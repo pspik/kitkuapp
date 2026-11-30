@@ -12,6 +12,9 @@ def petchips(sel, names=("Mruczek", "Pestka", "Luna"), tap=""):
         bg = c if on else c + "29"
         out.append(f'<span style="display:inline-flex;align-items:center;gap:6px;padding:4px 10px 4px 4px;border-radius:999px;background:{bg};color:{"#fff" if on else "#16201C"};font-weight:600;font-size:14px"><img src="{IMGBASE}{img}" style="width:28px;height:28px;border-radius:50%"> {n}</span>')
     return f'<div style="display:flex;gap:6px;margin:8px 0;flex-wrap:wrap"{tap}>' + "".join(out) + "</div>"
+def petcard(n, sub):
+    img, c = PHOTO[n]
+    return f'<div class="card" style="display:flex;align-items:center;gap:12px;padding:10px 12px"><img src="{IMGBASE}{img}" style="width:52px;height:52px;border-radius:50%"><div><div class="b" style="font-size:22px">{n}</div><div class="mut sm">{sub}</div></div></div>'
 S = []
 
 # 1. Pulpit
@@ -228,7 +231,7 @@ S.append(("kalendarz", "Kalendarz", "Wszystkie wpisy i terminy badań w jednym m
 # 8. Leki
 S.append(("leki", "Leki", "Leki podawane każdemu zwierzakowi, pogrupowane według godzin, i zapasy.", page(f'''
 <div class="pad"><div class="h1">Leki</div>
- {petchips("Mruczek", tap=T(1))}
+ <div{T(1)}>{petcard("Mruczek", "kot · 9 lat")}{petchips("Mruczek")}</div>
  <h2 style="font-size:16px">08:00</h2>
  <div class="card"><div class="row"><div class="grow"><div class="b">Gastricaid</div><div>1,5 ml</div><div class="mut sm">od 01.10.2026 · na stałe</div><div class="sm" style="color:#0F6B5C">monitorowane zużycie</div></div><span{T(2)}>✎</span><span style="color:#9A3412;margin-left:8px;font-size:18px"{T(3)}>⏹</span></div></div>
  <h2 style="font-size:16px">20:00</h2>
@@ -239,7 +242,7 @@ S.append(("leki", "Leki", "Leki podawane każdemu zwierzakowi, pogrupowane wedł
  <h2>Historia diet</h2><div class="card"{T(6)}><div class="b">Eliminacyjna (królik)</div><div class="mut sm">10.02.2026 – 30.04.2026</div><div class="mut sm" style="margin-top:4px">Reakcja na dietę</div><div>Mniej drapania po 4 tygodniach.</div></div>
  <h2>Historia leczenia</h2><div class="card"><div class="row"><div class="grow"><div class="b">Prednicortone</div><div class="mut sm">01.06–30.06.2026</div></div><span{T(7)}>✎</span></div></div>
 </div><div style="position:relative"><span class="fab" style="bottom:20px"{T(5)}>+ Dodaj lek</span></div>''', "Leki"), [
- (1, "Wybór zwierzaka – zdjęcie, a w tle kolor zwierzaka (ten sam co na wykresach)."),
+ (1, "Na górze zawsze widać, czyje leki oglądasz: zdjęcie, imię, gatunek i wiek. Niżej wybierasz innego zwierzaka. Wybór jest wspólny z Wykresami i zapamiętany; po przewinięciu imię zostaje przypięte u góry ekranu."),
  (2, "Ołówek: <b>edycja leku</b> (godzina, dawka, co ile dni, okres, zapas)."),
  (3, "<b>Zakończ podawanie</b> – lek przechodzi do historii leczenia."),
  (4, "<b>Zapasy</b>: ile zostało i na ile dni wystarczy, liczone ze wszystkich zwierzaków dostających ten lek. Dotknij, aby wpisać nową ilość po zakupie. Przy 7 dniach i mniej pojawi się alert na Pulpicie."),
@@ -279,7 +282,11 @@ band_top = xy(0, 2.0)[1]; band_bot = xy(0, 0.8 if False else 1.0)[1]
 circles = "".join(f'<circle cx="{xy(i,v)[0]:.0f}" cy="{xy(i,v)[1]:.0f}" r="4" fill="{"#C2410C" if v > 2.0 else "#0F6B5C"}"/>' for i, v in pts)
 S.append(("wykresy", "Wykresy", "Zmiany wyników w czasie – z zaznaczoną normą.", page(f'''
 <div class="pad"><div class="h1">Wykresy</div>
- {petchips("Mruczek", tap=T(1))}
+ <div{T(1)}>{petcard("Mruczek", "kot · 9 lat")}{petchips("Mruczek")}</div>
+ <div class="mut sm b" style="margin:10px 0 6px">POMIARY DOMOWE – SZYBKI WPIS</div>
+ <div style="display:flex;gap:8px"{T(9)}><div style="flex:1;background:#0F6B5C;color:#fff;border-radius:16px;padding:10px 12px"><div class="b" style="font-size:16px">+ Kał</div><div class="sm" style="opacity:.85">dziś: 1 · ostatnio 7 h temu</div></div><div style="flex:1;background:#2F7FA6;color:#fff;border-radius:16px;padding:10px 12px"><div class="b" style="font-size:16px">+1 Mocz</div><div class="sm" style="opacity:.85">dziś: 3</div></div></div>
+ <div class="tb" style="margin:6px 2px"{T(10)}>Kał i mocz – odstępy, średnia, dziennik ›</div>
+ <div style="display:flex;gap:6px;flex-wrap:wrap"><span class="chip">Oddechy w spoczynku</span><span class="chip">Waga</span><span class="chip">Wymioty</span><span class="chip">FCEAI – formularz</span></div>
  <div class="card" style="margin-top:10px">
   <div class="row"><span class="chip" style="border-radius:50%;padding:4px 11px"{T(3)}>‹</span><div class="grow" style="text-align:center"{T(2)}><div class="b" style="font-size:17px">Kreatynina <span class="hi">↑</span> <span class="tb">▾</span></div><div class="mut sm">Biochemia krwi · 1 z 12</div></div><span class="chip" style="border-radius:50%;padding:4px 11px">›</span></div>
   <svg width="{W}" height="{H}" style="margin-top:6px"{T(4)}><rect x="0" y="{band_top:.0f}" width="{W}" height="{band_bot-band_top:.0f}" fill="#E1F0EC"/><polyline points="{poly}" fill="none" stroke="#0F6B5C" stroke-width="2"/>{circles}</svg>
@@ -296,7 +303,9 @@ S.append(("wykresy", "Wykresy", "Zmiany wyników w czasie – z zaznaczoną norm
  <h2>Pomiary</h2>
  <div class="card"><table><tr><td>02.11.2026</td><td class="hi" style="text-align:right">2,3</td></tr><tr><td>14.06.2026</td><td class="hi" style="text-align:right">2,1</td></tr><tr><td>18.11.2025</td><td style="text-align:right">1,8</td></tr></table></div>
 </div>''', "Wykresy"), [
- (1, "Wybór zwierzaka."),
+ (1, "Wizytówka wybranego zwierzaka i wybór innego – wspólny z kartą Leki i zapamiętany. Po przewinięciu imię zostaje przypięte u góry ekranu."),
+ (9, "<b>Szybki wpis</b>: „+ Kał” otwiera krótki formularz (godzina ustawiona na teraz, typ w skali bristolskiej, krew/śluz); „+1 Mocz” zapisuje oddanie moczu jednym dotknięciem, z opcją Cofnij. Niżej skróty do pozostałych pomiarów domowych i formularzy."),
+ (10, "Ekran <b>Kał i mocz</b>: czas od ostatniego wypróżnienia, średni odstęp z 14 dni (bez biegunek) ze strzałką względem poprzednich 14 dni, ostrzeżenie, gdy odstępy się wydłużają, wykres odstępów i typu kału oraz dziennik z liczbą oddań moczu i kału w każdym dniu. Typ 7 zapisuje się też jako biegunka w objawach gastrycznych."),
  (2, "Nazwa parametru – dotknij, aby wybrać inny. Strzałka ↑/↓ oznacza ostatni wynik poza normą."),
  (3, "Strzałki ‹ › przechodzą do poprzedniego / następnego parametru z tej samej grupy (np. kolejne wyniki biochemii)."),
  (4, "Zielony pas to norma, czerwone punkty – wyniki poza normą. Punkty stoją według dat. Przeciągnij wykres w lewo lub w prawo, aby przesunąć widok w czasie; strzałki ‹ › w rogach oznaczają starsze lub nowsze pomiary poza widokiem."),

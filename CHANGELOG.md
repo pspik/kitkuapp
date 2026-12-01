@@ -1,5 +1,9 @@
 # Historia zmian KitkuApp
 
+## 0.30.1 — 01.12.2026
+- Kał i mocz: średni odstęp między wypróżnieniami porównany dla ostatnich 30 dni, poprzednich 30 dni i jeszcze wcześniejszych, ze strzałkami trendu.
+- Wykres kału można przesuwać wstecz przeciąganiem i powiększać suwakiem (od całej historii do 7 dni), jak wykresy wyników.
+
 ## 0.30.0 — 01.12.2026
 - Import zapisów kału, moczu, wymiotów i biegunki z pliku CSV albo Excel (.xlsx) – w zakładce Dane, z krótkim opisem wymaganego układu pliku.
 - Przed zapisem widać podsumowanie i uwagi do nieczytelnych wierszy, a imiona z pliku przypisujesz do zwierzaków. Wpisy już zapisane są pomijane, a cały import można cofnąć.

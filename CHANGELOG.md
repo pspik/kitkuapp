@@ -1,5 +1,9 @@
 # Historia zmian KitkuApp
 
+## 0.30.2 — 01.12.2026
+- Kał i mocz: kafelki „Od ostatniego wypróżnienia” i „Średni odstęp” mają równą wysokość.
+- Do średniego odstępu między wypróżnieniami wlicza się pierwsza biegunka danego dnia (kolejne biegunki tego dnia nadal są pomijane).
+
 ## 0.30.1 — 01.12.2026
 - Kał i mocz: średni odstęp między wypróżnieniami porównany dla ostatnich 30 dni, poprzednich 30 dni i jeszcze wcześniejszych, ze strzałkami trendu.
 - Wykres kału można przesuwać wstecz przeciąganiem i powiększać suwakiem (od całej historii do 7 dni), jak wykresy wyników.

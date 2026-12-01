@@ -288,7 +288,7 @@ S.append(("wykresy", "Wykresy", "Zmiany wyników w czasie – z zaznaczoną norm
  <div{T(1)}>{petcard("Mruczek", "kot · 9 lat")}{petchips("Mruczek")}</div>
  <div class="mut sm b" style="margin:10px 0 6px">POMIARY DOMOWE – SZYBKI WPIS</div>
  <div style="display:flex;gap:8px"{T(9)}><div style="flex:1;background:#0F6B5C;color:#fff;border-radius:16px;padding:10px 12px"><div class="b" style="font-size:16px">+ Kał</div><div class="sm" style="opacity:.85">dziś: 1 · ostatnio 7 h temu</div></div><div style="flex:1;background:#2F7FA6;color:#fff;border-radius:16px;padding:10px 12px"><div class="b" style="font-size:16px">+1 Mocz</div><div class="sm" style="opacity:.85">dziś: 3</div></div></div>
- <div class="tb" style="margin:6px 2px"{T(10)}>Kał i mocz – odstępy, średnia, dziennik ›</div>
+ <div class="row" style="margin:8px 0"{T(10)}><span class="btn o" style="flex:1;text-align:center">Odstępy i dziennik</span><span class="btn o" style="flex:1;text-align:center">Inny dzień</span></div>
  <div style="display:flex;gap:6px;flex-wrap:wrap"><span class="chip">Oddechy w spoczynku</span><span class="chip">Waga</span><span class="chip">Wymioty</span><span class="chip">FCEAI – formularz</span></div>
  <div class="card" style="margin-top:10px">
   <div class="row"><span class="chip" style="border-radius:50%;padding:4px 11px"{T(3)}>‹</span><div class="grow" style="text-align:center"{T(2)}><div class="b" style="font-size:17px">Kreatynina <span class="hi">↑</span> <span class="tb">▾</span></div><div class="mut sm">Biochemia krwi · 1 z 12</div></div><span class="chip" style="border-radius:50%;padding:4px 11px">›</span></div>
@@ -307,7 +307,7 @@ S.append(("wykresy", "Wykresy", "Zmiany wyników w czasie – z zaznaczoną norm
  <div class="card"><table><tr><td>02.11.2026</td><td class="hi" style="text-align:right">2,3</td></tr><tr><td>14.06.2026</td><td class="hi" style="text-align:right">2,1</td></tr><tr><td>18.11.2025</td><td style="text-align:right">1,8</td></tr></table></div>
 </div>''', "Wykresy"), [
  (1, "Wizytówka wybranego zwierzaka i wybór innego – wspólny z kartą Leki i zapamiętany. Po przewinięciu imię zostaje przypięte u góry ekranu."),
- (9, "<b>Szybki wpis</b>: „+ Kał” otwiera krótki formularz (godzina ustawiona na teraz, typ w skali bristolskiej, krew/śluz); „+1 Mocz” dolicza kolejne oddanie moczu w danym dniu (bez godziny), z opcją Cofnij. „Inny dzień…” pozwala dopisać kał albo mocz z wcześniejszego dnia. Niżej skróty do pozostałych pomiarów domowych i formularzy."),
+ (9, "<b>Szybki wpis</b>: „+ Kał” otwiera krótki formularz (godzina ustawiona na teraz, typ w skali bristolskiej, krew/śluz); „+1 Mocz” dolicza kolejne oddanie moczu w danym dniu (bez godziny), z opcją Cofnij. „Inny dzień” pozwala dopisać kał albo mocz z wcześniejszego dnia. Niżej skróty do pozostałych pomiarów domowych i formularzy."),
  (10, "Ekran <b>Kał i mocz</b>: czas od ostatniego wypróżnienia, średni odstęp z 14 dni (z biegunek liczy się tylko pierwsza danego dnia) ze strzałką względem poprzednich 14 dni, porównanie średniej z trzech ostatnich miesięcy, ostrzeżenie, gdy odstępy się wydłużają, wykres odstępów i typu kału (przeciągnij, aby przesunąć; suwak powiększa) oraz dziennik z liczbą oddań moczu i kału w każdym dniu – dotknij „mocz”, aby poprawić liczbę. Typ 7 zapisuje się też jako biegunka w objawach gastrycznych."),
  (2, "Nazwa parametru – dotknij, aby wybrać inny. Strzałka ↑/↓ oznacza ostatni wynik poza normą."),
  (3, "Strzałki ‹ › przechodzą do poprzedniego / następnego parametru z tej samej grupy (np. kolejne wyniki biochemii)."),

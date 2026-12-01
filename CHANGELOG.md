@@ -1,5 +1,10 @@
 # Historia zmian KitkuApp
 
+## 0.30.3 — 01.12.2026
+- Pod przyciskami „+ Kał” i „+1 Mocz” linki zamienione na przyciski: „Odstępy i dziennik” oraz „Inny dzień”.
+- Kalendarz objawów gastrycznych: wyraźniej rozróżnione kolory – biegunka ceglasta, wymioty żółte.
+- Historia objawów gastrycznych pokazuje osobno wymioty i biegunkę.
+
 ## 0.30.2 — 01.12.2026
 - Kał i mocz: kafelki „Od ostatniego wypróżnienia” i „Średni odstęp” mają równą wysokość.
 - Do średniego odstępu między wypróżnieniami wlicza się pierwsza biegunka danego dnia (kolejne biegunki tego dnia nadal są pomijane).

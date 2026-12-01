@@ -380,6 +380,10 @@
    "5": [
     5.13,
     47.16
+   ],
+   "6": [
+    5.13,
+    58.06
    ]
   },
   "steps": [
@@ -402,6 +406,10 @@
    [
     5,
     "<b>Dodaj wszystkie gotowe</b> zapisuje naraz wszystkie rozpoznane dokumenty."
+   ],
+   [
+    6,
+    "<b>Import kuwety i wymiotów</b> z pliku CSV albo Excel (.xlsx). Pierwszy wiersz to nagłówki: <b>Data</b>, <b>Zwierzak</b>, <b>Rodzaj</b> (kał, mocz, wymioty, biegunka) oraz opcjonalnie <b>Godzina</b>, <b>Typ</b> (kał 1–7 w skali bristolskiej; rodzaj wymiotów), <b>Liczba</b> i <b>Komentarz</b>. Jeden wiersz to jedno zdarzenie; mocz można wpisać jednym wierszem na dzień z liczbą. Przed zapisem przypisujesz imiona z pliku do zwierzaków. Wpisy już zapisane są pomijane, a cały import można cofnąć."
    ]
   ]
  },

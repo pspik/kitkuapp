@@ -1,5 +1,10 @@
 # Historia zmian KitkuApp
 
+## 0.30.0 — 01.12.2026
+- Import zapisów kału, moczu, wymiotów i biegunki z pliku CSV albo Excel (.xlsx) – w zakładce Dane, z krótkim opisem wymaganego układu pliku.
+- Przed zapisem widać podsumowanie i uwagi do nieczytelnych wierszy, a imiona z pliku przypisujesz do zwierzaków. Wpisy już zapisane są pomijane, a cały import można cofnąć.
+- Kał można zapisać bez godziny (np. z importu) – takie wpisy nie wchodzą do liczenia odstępów.
+
 ## 0.29.1 — 01.12.2026
 - Poprawka: gdy aplikacja była otwarta przez północ, nadal traktowała poprzedni dzień jako „dziś” (domyślna data wpisów, licznik moczu, dziennik kuwety). Teraz data zmienia się sama.
 

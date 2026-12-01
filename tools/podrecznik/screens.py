@@ -192,12 +192,15 @@ S.append(("import", "Import wyników", "Wyniki z PDF-ów i zdjęć z kliniki tra
   <div class="row" style="margin-top:6px"{T(3)}><span>☑</span><span>Przypomnij o kontroli wyników poza normą</span></div>
   <div class="row" style="margin-top:10px;justify-content:flex-end"><span class="tb">Odrzuć</span><span class="btn"{T(4)}>Dodaj do historii</span></div></div>
  <div style="margin-top:4px"><span class="btn o"{T(5)}>Dodaj wszystkie gotowe (3)</span></div>
+ <h2>Import kuwety i wymiotów</h2>
+ <div class="row"><span class="btn"{T(6)}>Wybierz plik</span><span class="btn o">Jak przygotować plik</span></div>
 </div>''', "Dane"), [
  (1, "<b>Wybierz PDF lub zdjęcia</b> – karty wizyt, wyniki z laboratorium, opisy USG, TK, echa serca, skany. Można wybrać wiele plików naraz."),
  (2, "<b>Folder z wynikami</b> – wskaż folder (np. pobrane z poczty), a „Sprawdź nowe” wczyta tylko pliki, których jeszcze nie było."),
  (3, "Gdy są wyniki poza normą, aplikacja może dodać przypomnienie o kontroli za miesiąc."),
  (4, "Sprawdź, czy zwierzak i data się zgadzają, i <b>dodaj do historii</b>. Duplikaty (ten sam zwierzak i dzień) są wykrywane."),
  (5, "<b>Dodaj wszystkie gotowe</b> zapisuje naraz wszystkie rozpoznane dokumenty."),
+ (6, "<b>Import kuwety i wymiotów</b> z pliku CSV albo Excel (.xlsx). Pierwszy wiersz to nagłówki: <b>Data</b>, <b>Zwierzak</b>, <b>Rodzaj</b> (kał, mocz, wymioty, biegunka) oraz opcjonalnie <b>Godzina</b>, <b>Typ</b> (kał 1–7 w skali bristolskiej; rodzaj wymiotów), <b>Liczba</b> i <b>Komentarz</b>. Jeden wiersz to jedno zdarzenie; mocz można wpisać jednym wierszem na dzień z liczbą. Przed zapisem przypisujesz imiona z pliku do zwierzaków. Wpisy już zapisane są pomijane, a cały import można cofnąć."),
 ]))
 
 # 7. Kalendarz

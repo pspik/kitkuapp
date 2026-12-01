@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 0.29.1 — 01.12.2026
+- Poprawka: gdy aplikacja była otwarta przez północ, nadal traktowała poprzedni dzień jako „dziś” (domyślna data wpisów, licznik moczu, dziennik kuwety). Teraz data zmienia się sama.
+
 ## 0.29.0 — 01.12.2026
 - Kolejność zwierzaków ustawiasz sam w panelu Zwierzaki („Zmień kolejność”). Pulpit, Wykresy, Leki i przesuwanie profili trzymają się tej kolejności, a nie liczby badań do zrobienia.
 - W profilu zwierzaka po przewinięciu imię zostaje przypięte u góry ekranu.

@@ -54,7 +54,7 @@ S.append(("zwierzaki", "Zwierzaki", "Lista wszystkich zwierzaków – najpierw t
  {catcard("Pestka", "4 lata · ur. 2022", "syberyjska · samica · szylkretowa", "1 do zrobienia", "over", *P)}
  {catcard("Luna", "2 lata 3 mies. · ur. 08.2024", "pies · beagle · samica", "Aktualne", "ok", *L)}
 </div>''', "Zwierzaki"), [
- (1, "Dotknij zwierzaka, aby otworzyć jego <b>profil</b> z podsumowaniem zdrowia, dietą, terminami i historią. Kolejność: najpierw ci, którzy mają najwięcej do zrobienia."),
+ (1, "Dotknij zwierzaka, aby otworzyć jego <b>profil</b> z podsumowaniem zdrowia, dietą, terminami i historią. Kolejność ustawiasz sam: „Zmień kolejność” i strzałki ▲▼. Obowiązuje ona we wszystkich panelach."),
  (2, "Dotknij zdjęcia, aby <b>wgrać i wykadrować</b> nowe."),
  (3, "<b>+ Dodaj zwierzaka</b>: gatunek (kot albo pies), imię, data urodzenia (dokładna lub przybliżona), rasa, umaszczenie, waga, chip. Dla psa aplikacja stosuje psie normy i przypomnienia."),
 ]))
@@ -99,7 +99,7 @@ S.append(("profil", "Profil zwierzaka", "Najważniejsze informacje o zdrowiu jed
   <div style="padding:8px 0;border-bottom:1px solid #EDF0EE"><div class="row"><span class="b grow">Pomiar ciśnienia</span><span class="pill soon">wkrótce</span></div><div class="mut">Ostatnio 30.05.2026 · co 6 mies.</div><div class="bar"><i style="width:85%;background:#CA8A04"></i></div></div>
   <div style="padding:8px 0"><div class="row"><span class="b grow">USG jamy brzusznej</span><span class="pill ok">w terminie</span></div><div class="mut">Ostatnio 10.03.2026 · co 12 mies.</div><div class="bar"><i style="width:60%;background:#0F6B5C"></i></div></div></div>
 </div>''', "Zwierzaki"), [
- (1, "Ołówek otwiera <b>edycję danych</b> zwierzaka (imię, gatunek, data urodzenia, zdjęcie…) i usuwanie."),
+ (1, "Ołówek otwiera <b>edycję danych</b> zwierzaka (imię, gatunek, data urodzenia, zdjęcie…) i usuwanie. Po przewinięciu profilu imię zwierzaka zostaje przypięte u góry ekranu."),
  (2, "<b>Stan zdrowia</b> tworzy się sam z najnowszego wyniku każdego badania: na czerwono wartości poza normą (z normą w nawiasie), na zielono badania w normie. Zalecenia typu „kontrola za 12 miesięcy” nie są liczone jako problem. Dotknij pozycji, aby otworzyć badanie."),
  (3, "<b>Moje notatki</b> – dotknij, aby dopisać własne uwagi."),
  (4, "<b>+ Dieta</b>: nazwa, od kiedy, do kiedy lub „na stałe” i reakcja na dietę. W profilu widać tylko trwające diety."),
@@ -304,8 +304,8 @@ S.append(("wykresy", "Wykresy", "Zmiany wyników w czasie – z zaznaczoną norm
  <div class="card"><table><tr><td>02.11.2026</td><td class="hi" style="text-align:right">2,3</td></tr><tr><td>14.06.2026</td><td class="hi" style="text-align:right">2,1</td></tr><tr><td>18.11.2025</td><td style="text-align:right">1,8</td></tr></table></div>
 </div>''', "Wykresy"), [
  (1, "Wizytówka wybranego zwierzaka i wybór innego – wspólny z kartą Leki i zapamiętany. Po przewinięciu imię zostaje przypięte u góry ekranu."),
- (9, "<b>Szybki wpis</b>: „+ Kał” otwiera krótki formularz (godzina ustawiona na teraz, typ w skali bristolskiej, krew/śluz); „+1 Mocz” zapisuje oddanie moczu jednym dotknięciem, z opcją Cofnij. Niżej skróty do pozostałych pomiarów domowych i formularzy."),
- (10, "Ekran <b>Kał i mocz</b>: czas od ostatniego wypróżnienia, średni odstęp z 14 dni (bez biegunek) ze strzałką względem poprzednich 14 dni, ostrzeżenie, gdy odstępy się wydłużają, wykres odstępów i typu kału oraz dziennik z liczbą oddań moczu i kału w każdym dniu. Typ 7 zapisuje się też jako biegunka w objawach gastrycznych."),
+ (9, "<b>Szybki wpis</b>: „+ Kał” otwiera krótki formularz (godzina ustawiona na teraz, typ w skali bristolskiej, krew/śluz); „+1 Mocz” dolicza kolejne oddanie moczu w danym dniu (bez godziny), z opcją Cofnij. „Inny dzień…” pozwala dopisać kał albo mocz z wcześniejszego dnia. Niżej skróty do pozostałych pomiarów domowych i formularzy."),
+ (10, "Ekran <b>Kał i mocz</b>: czas od ostatniego wypróżnienia, średni odstęp z 14 dni (bez biegunek) ze strzałką względem poprzednich 14 dni, ostrzeżenie, gdy odstępy się wydłużają, wykres odstępów i typu kału oraz dziennik z liczbą oddań moczu i kału w każdym dniu – dotknij „mocz”, aby poprawić liczbę. Typ 7 zapisuje się też jako biegunka w objawach gastrycznych."),
  (2, "Nazwa parametru – dotknij, aby wybrać inny. Strzałka ↑/↓ oznacza ostatni wynik poza normą."),
  (3, "Strzałki ‹ › przechodzą do poprzedniego / następnego parametru z tej samej grupy (np. kolejne wyniki biochemii)."),
  (4, "Zielony pas to norma, czerwone punkty – wyniki poza normą. Punkty stoją według dat. Przeciągnij wykres w lewo lub w prawo, aby przesunąć widok w czasie; strzałki ‹ › w rogach oznaczają starsze lub nowsze pomiary poza widokiem."),

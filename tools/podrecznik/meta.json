@@ -87,7 +87,7 @@
   "steps": [
    [
     1,
-    "Dotknij zwierzaka, aby otworzyć jego <b>profil</b> z podsumowaniem zdrowia, dietą, terminami i historią. Kolejność: najpierw ci, którzy mają najwięcej do zrobienia."
+    "Dotknij zwierzaka, aby otworzyć jego <b>profil</b> z podsumowaniem zdrowia, dietą, terminami i historią. Kolejność ustawiasz sam: „Zmień kolejność” i strzałki ▲▼. Obowiązuje ona we wszystkich panelach."
    ],
    [
     2,
@@ -153,7 +153,7 @@
   "steps": [
    [
     1,
-    "Ołówek otwiera <b>edycję danych</b> zwierzaka (imię, gatunek, data urodzenia, zdjęcie…) i usuwanie."
+    "Ołówek otwiera <b>edycję danych</b> zwierzaka (imię, gatunek, data urodzenia, zdjęcie…) i usuwanie. Po przewinięciu profilu imię zwierzaka zostaje przypięte u góry ekranu."
    ],
    [
     2,
@@ -617,11 +617,11 @@
    ],
    [
     9,
-    "<b>Szybki wpis</b>: „+ Kał” otwiera krótki formularz (godzina ustawiona na teraz, typ w skali bristolskiej, krew/śluz); „+1 Mocz” zapisuje oddanie moczu jednym dotknięciem, z opcją Cofnij. Niżej skróty do pozostałych pomiarów domowych i formularzy."
+    "<b>Szybki wpis</b>: „+ Kał” otwiera krótki formularz (godzina ustawiona na teraz, typ w skali bristolskiej, krew/śluz); „+1 Mocz” dolicza kolejne oddanie moczu w danym dniu (bez godziny), z opcją Cofnij. „Inny dzień…” pozwala dopisać kał albo mocz z wcześniejszego dnia. Niżej skróty do pozostałych pomiarów domowych i formularzy."
    ],
    [
     10,
-    "Ekran <b>Kał i mocz</b>: czas od ostatniego wypróżnienia, średni odstęp z 14 dni (bez biegunek) ze strzałką względem poprzednich 14 dni, ostrzeżenie, gdy odstępy się wydłużają, wykres odstępów i typu kału oraz dziennik z liczbą oddań moczu i kału w każdym dniu. Typ 7 zapisuje się też jako biegunka w objawach gastrycznych."
+    "Ekran <b>Kał i mocz</b>: czas od ostatniego wypróżnienia, średni odstęp z 14 dni (bez biegunek) ze strzałką względem poprzednich 14 dni, ostrzeżenie, gdy odstępy się wydłużają, wykres odstępów i typu kału oraz dziennik z liczbą oddań moczu i kału w każdym dniu – dotknij „mocz”, aby poprawić liczbę. Typ 7 zapisuje się też jako biegunka w objawach gastrycznych."
    ],
    [
     2,

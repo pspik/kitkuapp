@@ -1,5 +1,12 @@
 # Historia zmian KitkuApp
 
+## 0.29.0 — 01.12.2026
+- Kolejność zwierzaków ustawiasz sam w panelu Zwierzaki („Zmień kolejność”). Pulpit, Wykresy, Leki i przesuwanie profili trzymają się tej kolejności, a nie liczby badań do zrobienia.
+- W profilu zwierzaka po przewinięciu imię zostaje przypięte u góry ekranu.
+- Mocz: każde dotknięcie „+1 Mocz” dolicza kolejne oddanie w danym dniu, bez godziny. Liczbę z dowolnego dnia można poprawić.
+- Kał i mocz można dopisać na inny dzień niż dzisiejszy („Inny dzień…”).
+- Na wykresie wagi wyniki z zaimportowanych wypisów są lekko wyszarzone.
+
 ## 0.28.0 — 30.11.2026
 - Pomiary domowe są teraz na górze Wykresów, z szybkim wpisem: „+ Kał” (godzina, typ w skali bristolskiej, krew lub śluz) i „+1 Mocz” jednym dotknięciem.
 - Nowy ekran Kał i mocz: czas od ostatniego wypróżnienia, średni odstęp z 14 dni (bez biegunek) w porównaniu z poprzednimi 14 dniami, ostrzeżenie przy wydłużających się odstępach, wykres i dziennik dni.

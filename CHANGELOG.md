@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 0.30.4 — 02.12.2026
+- Dziennik kuwety: przy każdym wpisie kału widać, ile czasu minęło od poprzedniego wypróżnienia.
+
 ## 0.30.3 — 01.12.2026
 - Pod przyciskami „+ Kał” i „+1 Mocz” linki zamienione na przyciski: „Odstępy i dziennik” oraz „Inny dzień”.
 - Kalendarz objawów gastrycznych: wyraźniej rozróżnione kolory – biegunka ceglasta, wymioty żółte.

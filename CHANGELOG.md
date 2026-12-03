@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 0.31.1 — 03.12.2026
+- Nowa kolejność przycisków w dolnym menu: Pulpit, Zwierzaki, Wykresy, Leki, Kalendarz, Dane.
+
 ## 0.31.0 — 03.12.2026
 - Wykresy: na górze parametry poza normą pogrupowane w sekcje, pod nimi „Wszystkie parametry” i skrót do ostatnio oglądanego parametru danego zwierzaka. Dotknięcie parametru otwiera sam jego wykres; „← Lista parametrów” wraca.
 - „Wszystkie parametry” otwierają się ze zwiniętymi sekcjami. Kał, biegunka i wymioty są „poza normą” tylko przy nieprawidłowości w ostatnich 2 tygodniach.

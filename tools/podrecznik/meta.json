@@ -103,57 +103,73 @@
   "slug": "profil",
   "title": "Profil zwierzaka",
   "intro": "Najważniejsze informacje o zdrowiu jednego zwierzaka.",
-  "h": 2133,
+  "h": 2384,
   "taps": {
    "1": [
     93.05,
-    2.25
+    2.01
    ],
    "2": [
     5.13,
-    14.35
+    12.84
    ],
    "3": [
     5.13,
-    22.22
-   ],
-   "4": [
-    85.45,
-    27.17
-   ],
-   "6": [
-    6.15,
-    33.52
+    19.88
    ],
    "9": [
     83.65,
-    35.37
+    24.31
    ],
    "11": [
     5.13,
-    52.46
+    39.6
    ],
    "10": [
     6.15,
-    66.81
+    52.43
+   ],
+   "12": [
+    5.13,
+    55.33
+   ],
+   "13": [
+    8.46,
+    58.39
+   ],
+   "4": [
+    85.45,
+    64.62
+   ],
+   "6": [
+    6.15,
+    70.3
    ],
    "7": [
     75.27,
-    68.66
+    71.96
    ],
    "8": [
     80.85,
-    80.15
+    82.24
    ],
    "5": [
     8.46,
-    86.97
+    88.34
    ]
   },
   "steps": [
    [
     1,
     "Ołówek otwiera <b>edycję danych</b> zwierzaka (imię, gatunek, data urodzenia, zdjęcie…) i usuwanie. Po przewinięciu profilu imię zwierzaka zostaje przypięte u góry ekranu."
+   ],
+   [
+    12,
+    "<b>Pomiary domowe – szybki wpis</b> (domyślnie zwinięta – dotknij nagłówka): „+ Kał” otwiera krótki formularz (godzina ustawiona na teraz, typ w skali bristolskiej, krew/śluz); „+1 Mocz” dolicza kolejne oddanie moczu w danym dniu, z opcją Cofnij. Przyciski pomiarów (oddechy, ciśnienie, tętno, waga, ocena bólu) otwierają okno z datą i wartością; FCEAI/CCECAI – także formularz opiekuna. Wymioty i biegunkę zapisujesz w Objawach gastrycznych. Sekcje profilu (poza „Do zrobienia” i „Terminami badań”) zwijasz strzałką ▾/▸ przy nagłówku; aplikacja pamięta to osobno dla każdego zwierzaka."
+   ],
+   [
+    13,
+    "Ekran <b>Kał i mocz</b>: czas od ostatniego wypróżnienia, średni odstęp z 14 dni (z biegunek liczy się tylko pierwsza danego dnia), porównanie trzech ostatnich miesięcy, ostrzeżenie, gdy odstępy się wydłużają, wykres odstępów i typu kału oraz dziennik dni z czasem od poprzedniego wypróżnienia. „Inny dzień” – wpis kału albo moczu z wcześniejszego dnia."
    ],
    [
     2,
@@ -575,61 +591,45 @@
   "slug": "wykresy",
   "title": "Wykresy",
   "intro": "Zmiany wyników w czasie – z zaznaczoną normą.",
-  "h": 1270,
+  "h": 1116,
   "taps": {
    "1": [
     5.13,
-    5.91
-   ],
-   "9": [
-    5.13,
-    17.56
-   ],
-   "10": [
-    5.13,
-    22.28
-   ],
-   "3": [
-    8.46,
-    33.23
-   ],
-   "2": [
-    17.86,
-    32.91
-   ],
-   "4": [
-    8.46,
-    36.06
-   ],
-   "8": [
-    8.46,
-    51.42
+    6.72
    ],
    "5": [
     5.13,
-    57.24
+    22.04
    ],
    "6": [
     5.13,
-    65.2
+    32.62
    ],
    "7": [
     5.13,
-    72.36
+    40.77
+   ],
+   "3": [
+    8.46,
+    53.05
+   ],
+   "2": [
+    17.86,
+    52.69
+   ],
+   "4": [
+    8.46,
+    56.27
+   ],
+   "8": [
+    8.46,
+    73.75
    ]
   },
   "steps": [
    [
     1,
     "Wizytówka wybranego zwierzaka i wybór innego – wspólny z kartą Leki i zapamiętany. Po przewinięciu imię zostaje przypięte u góry ekranu."
-   ],
-   [
-    9,
-    "<b>Szybki wpis</b>: „+ Kał” otwiera krótki formularz (godzina ustawiona na teraz, typ w skali bristolskiej, krew/śluz); „+1 Mocz” dolicza kolejne oddanie moczu w danym dniu (bez godziny), z opcją Cofnij. „Inny dzień” pozwala dopisać kał albo mocz z wcześniejszego dnia. Niżej skróty do pozostałych pomiarów domowych i formularzy."
-   ],
-   [
-    10,
-    "Ekran <b>Kał i mocz</b>: czas od ostatniego wypróżnienia, średni odstęp z 14 dni (z biegunek liczy się tylko pierwsza danego dnia) ze strzałką względem poprzednich 14 dni, porównanie średniej z trzech ostatnich miesięcy, ostrzeżenie, gdy odstępy się wydłużają, wykres odstępów i typu kału (przeciągnij, aby przesunąć; suwak powiększa) oraz dziennik z liczbą oddań moczu i kału w każdym dniu – dotknij „mocz”, aby poprawić liczbę. Typ 7 zapisuje się też jako biegunka w objawach gastrycznych."
    ],
    [
     2,
@@ -649,15 +649,15 @@
    ],
    [
     5,
-    "Skróty: parametry poza normą w ostatnich wynikach oraz przypięte gwiazdką."
+    "<b>Poza normą</b> – parametry z ostatnim wynikiem poza normą, w sekcjach jak badania (pod nimi przypięte gwiazdką). Kał, biegunka i wymioty są tu tylko wtedy, gdy nieprawidłowość była w ostatnich 2 tygodniach. Dotknięcie otwiera wykres parametru."
    ],
    [
     6,
-    "<b>Wszystkie parametry</b> – lista z wyszukiwarką (działa też na inne nazwy, np. „hematokryt” → HCT), pogrupowana jak badania, z ostatnią wartością. Gwiazdka ☆ przypina parametr. Ten sam parametr z różnych laboratoriów jest na jednym wykresie."
+    "<b>Wszystkie parametry</b> – lista z wyszukiwarką (działa też na inne nazwy, np. „hematokryt” → HCT), pogrupowana jak badania (sekcje na początku zwinięte), z ostatnią wartością. Gwiazdka ☆ przypina parametr. Ten sam parametr z różnych laboratoriów jest na jednym wykresie."
    ],
    [
     7,
-    "<b>Dodaj pomiar</b> – nad listą wcześniejszych pomiarów; np. waga z domowej wagi albo ciśnienie skurczowe zmierzone w domu. Dla <b>kału w skali bristolskiej</b> wybierasz typ 1–7 z krótkiego opisu; norma to 3–4, a przy kilku wypróżnieniach jednego dnia na wykresie zostaje wynik najdalszy od normy. Przy <b>FCEAI</b> (kot) i <b>CCECAI</b> (pies) – aktywności przewlekłej enteropatii – możesz wpisać wynik od lekarza albo wypełnić formularz z 9 pytaniami o ostatnie 3 tygodnie. Aplikacja podpowiada odpowiedzi z objawów gastrycznych, ważeń i wyników krwi (nie starszych niż 3 miesiące); na wykresie ocena opiekuna ma pustą kropkę, a tło pokazuje stopnie aktywności choroby."
+    "<b>Ostatnio oglądany</b> parametr tego zwierzaka – jednym dotknięciem wracasz do jego wykresu. Widok wykresu pokazuje tylko ten parametr; „← Lista parametrów” wraca do listy. Pomiary domowe dodajesz w profilu zwierzaka (Pomiary domowe – szybki wpis)."
    ]
   ]
  },

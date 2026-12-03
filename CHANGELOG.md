@@ -1,5 +1,12 @@
 # Historia zmian KitkuApp
 
+## 0.31.0 — 03.12.2026
+- Wykresy: na górze parametry poza normą pogrupowane w sekcje, pod nimi „Wszystkie parametry” i skrót do ostatnio oglądanego parametru danego zwierzaka. Dotknięcie parametru otwiera sam jego wykres; „← Lista parametrów” wraca.
+- „Wszystkie parametry” otwierają się ze zwiniętymi sekcjami. Kał, biegunka i wymioty są „poza normą” tylko przy nieprawidłowości w ostatnich 2 tygodniach.
+- Szybki wpis (kał, mocz, pomiary domowe) przeniesiony do profilu zwierzaka jako zwijana sekcja; pomiary domowe dodaje się w małym oknie. Wymioty i biegunka – w Objawach gastrycznych.
+- Profil: nowa kolejność sekcji (stan zdrowia, objawy gastryczne, szybki wpis, dieta, fizjoterapia, do zrobienia, terminy, historia). Sekcje można zwijać – aplikacja pamięta to dla każdego zwierzaka.
+- Wizyta zaplanowana (data w przyszłości): formularz pokazuje tylko zwierzaka, datę i zaplanowane badania; opis, zalecenia i wyniki uzupełnia się po wizycie.
+
 ## 0.30.4 — 02.12.2026
 - Dziennik kuwety: przy każdym wpisie kału widać, ile czasu minęło od poprzedniego wypróżnienia.
 

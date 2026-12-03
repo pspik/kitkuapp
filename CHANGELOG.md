@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 0.31.4 — 03.12.2026
+- Wpisy kału i moczu nie pojawiają się już w „Ostatnich wpisach” na Pulpicie ani w historii profilu – są w dzienniku kuwety (Kał i mocz) i na wykresach.
+
 ## 0.31.3 — 03.12.2026
 - Import wyników: poprawnie odczytywane są wyniki z laboratoriów zapisujących normę ze spacjami („1 - 4”) i znacznik H/L na końcu wiersza – wartość, jednostka i norma trafiają na wykresy.
 - Nazwy morfologii typu „NEU %”, „MONO”, „BASO” są ujednolicane z innymi laboratoriami, a hematokryt w l/l przeliczany na %.

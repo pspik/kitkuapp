@@ -1,5 +1,9 @@
 # Historia zmian KitkuApp
 
+## 0.31.3 — 03.12.2026
+- Import wyników: poprawnie odczytywane są wyniki z laboratoriów zapisujących normę ze spacjami („1 - 4”) i znacznik H/L na końcu wiersza – wartość, jednostka i norma trafiają na wykresy.
+- Nazwy morfologii typu „NEU %”, „MONO”, „BASO” są ujednolicane z innymi laboratoriami, a hematokryt w l/l przeliczany na %.
+
 ## 0.31.2 — 03.12.2026
 - Profil: zwinięte sekcje leżą bliżej siebie, bez dużych pustych odstępów.
 

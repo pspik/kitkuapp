@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 0.31.6 — 03.12.2026
+- Kalendarz i kalendarz objawów gastrycznych nie pokazują już kropek wpisów kału i moczu (ani oceny kału) – zostają biegunka i wymioty.
+
 ## 0.31.5 — 03.12.2026
 - Karta Leki nie pokazuje już historii diet – zakończone diety są w profilu zwierzaka (Dieta → archiwum diet).
 

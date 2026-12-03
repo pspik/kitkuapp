@@ -248,7 +248,6 @@ S.append(("leki", "Leki", "Leki podawane każdemu zwierzakowi, pogrupowane wedł
  <div class="card"><div class="row"><div class="grow"><div class="b">Milbemax</div><div>1 szt · co 90 dni</div><div class="sm" style="color:#56635D">następna dawka 12.01.2027</div></div><span>✎</span></div></div>
  <h2>Zapasy – wszystkie zwierzaki <span class="mut sm">stan na 23.11.2026</span></h2>
  <div class="card"{T(4)}><div class="row"><div class="grow"><div class="b">Gastricaid</div><div class="mut">zostało 22,5 ml · 4,5 ml/dzień</div></div><span class="pill over">5 dni</span></div><div class="mut sm">wystarczy do 28.11.2026</div><div class="bar"><i style="width:22%;background:#C2410C"></i></div><div class="mut sm" style="margin-top:6px">Wspólny zapas: Mruczek, Pestka</div></div>
- <h2>Historia diet</h2><div class="card"{T(6)}><div class="b">Eliminacyjna (królik)</div><div class="mut sm">10.02.2026 – 30.04.2026</div><div class="mut sm" style="margin-top:4px">Reakcja na dietę</div><div>Mniej drapania po 4 tygodniach.</div></div>
  <h2>Historia leczenia</h2><div class="card"><div class="row"><div class="grow"><div class="b">Prednicortone</div><div class="mut sm">01.06–30.06.2026</div></div><span{T(7)}>✎</span></div></div>
 </div><div style="position:relative"><span class="fab" style="bottom:20px"{T(5)}>+ Dodaj lek</span></div>''', "Leki"), [
  (1, "Na górze zawsze widać, czyje leki oglądasz: zdjęcie, imię, gatunek i wiek. Niżej wybierasz innego zwierzaka. Wybór jest wspólny z Wykresami i zapamiętany; po przewinięciu imię zostaje przypięte u góry ekranu."),
@@ -256,7 +255,6 @@ S.append(("leki", "Leki", "Leki podawane każdemu zwierzakowi, pogrupowane wedł
  (3, "<b>Zakończ podawanie</b> – lek przechodzi do historii leczenia."),
  (4, "<b>Zapasy</b>: ile zostało i na ile dni wystarczy, liczone ze wszystkich zwierzaków dostających ten lek. Dotknij, aby wpisać nową ilość po zakupie. Przy 7 dniach i mniej pojawi się alert na Pulpicie."),
  (5, "<b>+ Dodaj lek</b> otwiera okno nowego leku (następny obrazek)."),
- (6, "<b>Historia diet</b> – zakończone diety zwierzaka z reakcją na dietę (widoczne też w historii profilu)."),
  (7, "Ołówek w <b>Historii leczenia</b> pozwala poprawić zakończony lek (nazwę, dawkę, daty podawania). Aplikacja od razu przelicza dodatkowe informacje w objawach gastrycznych."),
 ]))
 

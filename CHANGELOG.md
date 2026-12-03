@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 0.31.5 — 03.12.2026
+- Karta Leki nie pokazuje już historii diet – zakończone diety są w profilu zwierzaka (Dieta → archiwum diet).
+
 ## 0.31.4 — 03.12.2026
 - Wpisy kału i moczu nie pojawiają się już w „Ostatnich wpisach” na Pulpicie ani w historii profilu – są w dzienniku kuwety (Kał i mocz) i na wykresach.
 

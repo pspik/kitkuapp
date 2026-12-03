@@ -475,35 +475,31 @@
   "slug": "leki",
   "title": "Leki",
   "intro": "Leki podawane każdemu zwierzakowi, pogrupowane według godzin, i zapasy.",
-  "h": 1046,
+  "h": 899,
   "taps": {
    "1": [
     5.13,
-    7.17
+    8.34
    ],
    "2": [
     83.74,
-    26.39
+    30.7
    ],
    "3": [
     91.28,
-    26.34
+    30.65
    ],
    "4": [
     5.13,
-    57.46
-   ],
-   "6": [
-    5.13,
-    72.56
+    66.85
    ],
    "7": [
     90.15,
-    88.43
+    86.54
    ],
    "5": [
     65.92,
-    87.76
+    85.76
    ]
   },
   "steps": [
@@ -526,10 +522,6 @@
    [
     5,
     "<b>+ Dodaj lek</b> otwiera okno nowego leku (następny obrazek)."
-   ],
-   [
-    6,
-    "<b>Historia diet</b> – zakończone diety zwierzaka z reakcją na dietę (widoczne też w historii profilu)."
    ],
    [
     7,

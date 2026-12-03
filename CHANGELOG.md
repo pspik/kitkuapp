@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 0.31.2 — 03.12.2026
+- Profil: zwinięte sekcje leżą bliżej siebie, bez dużych pustych odstępów.
+
 ## 0.31.1 — 03.12.2026
 - Nowa kolejność przycisków w dolnym menu: Pulpit, Zwierzaki, Wykresy, Leki, Kalendarz, Dane.
 

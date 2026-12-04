@@ -1,5 +1,13 @@
 # Historia zmian KitkuApp
 
+## 0.32.0 — 04.12.2026
+- Kał i mocz: dotknięcie karty z porównaniem miesięcy pokazuje średni odstęp dla wszystkich 30-dniowych okresów od początku zapisów.
+- Dziennik kuwety nie jest już ograniczony do 14 dni – „Pokaż wcześniejsze dni” dokłada kolejne.
+- Wykresy: „Witamina B12” i „B12” (oraz warianty nazwy kwasu foliowego) to jeden parametr; jednostki G/l, 10⁹/l i 10³/µl (oraz T/l, 10¹²/l, 10⁶/µl) są traktowane jako te same.
+- Import wyników: poprawnie odczytywane są zapisy typu „< 0,1 < U/l” (np. GGTP, GGT, TBA) oraz wartości sklejone z jednostką („31157,0µmol/l”).
+- Wyniki wizyty pokazują domyślnie wszystkie pozycje; przycisk „Ukryj prawidłowe” zostawia tylko te poza normą.
+- Dotknięcie punktu na wykresie otwiera wpis (wizytę), z którego pochodzi wynik.
+
 ## 0.31.6 — 03.12.2026
 - Kalendarz i kalendarz objawów gastrycznych nie pokazują już kropek wpisów kału i moczu (ani oceny kału) – zostają biegunka i wymioty.
 

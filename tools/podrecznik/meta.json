@@ -103,59 +103,59 @@
   "slug": "profil",
   "title": "Profil zwierzaka",
   "intro": "Najważniejsze informacje o zdrowiu jednego zwierzaka.",
-  "h": 2384,
+  "h": 2420,
   "taps": {
    "1": [
     93.05,
-    2.01
+    1.98
    ],
    "2": [
     5.13,
-    12.84
+    12.64
    ],
    "3": [
     5.13,
-    19.88
+    19.59
    ],
    "9": [
     83.65,
-    24.31
+    23.95
    ],
    "11": [
     5.13,
-    39.6
+    39.01
    ],
    "10": [
     6.15,
-    52.43
+    51.65
    ],
    "12": [
     5.13,
-    55.33
+    54.5
    ],
    "13": [
     8.46,
-    58.39
+    57.52
    ],
    "4": [
     85.45,
-    64.62
+    65.14
    ],
    "6": [
     6.15,
-    70.3
+    70.74
    ],
    "7": [
     75.27,
-    71.96
+    72.38
    ],
    "8": [
     80.85,
-    82.24
+    82.5
    ],
    "5": [
     8.46,
-    88.34
+    88.51
    ]
   },
   "steps": [
@@ -165,7 +165,7 @@
    ],
    [
     12,
-    "<b>Pomiary domowe – szybki wpis</b> (domyślnie zwinięta – dotknij nagłówka): „+ Kał” otwiera krótki formularz (godzina ustawiona na teraz, typ w skali bristolskiej, krew/śluz); „+1 Mocz” dolicza kolejne oddanie moczu w danym dniu, z opcją Cofnij. Przyciski pomiarów (oddechy, ciśnienie, tętno, waga, ocena bólu) otwierają okno z datą i wartością; FCEAI/CCECAI – także formularz opiekuna. Wymioty i biegunkę zapisujesz w Objawach gastrycznych. Sekcje profilu (poza „Do zrobienia” i „Terminami badań”) zwijasz strzałką ▾/▸ przy nagłówku; aplikacja pamięta to osobno dla każdego zwierzaka."
+    "<b>Pomiary domowe – szybki wpis</b> (domyślnie zwinięta – dotknij nagłówka): „+ Kał” otwiera krótki formularz (godzina ustawiona na teraz, typ w skali bristolskiej, krew/śluz); „+1 Mocz” dolicza kolejne oddanie moczu w danym dniu, z opcją Cofnij. Przyciski pomiarów (oddechy, ciśnienie, tętno, waga, ocena bólu) otwierają okno z datą i wartością; FCEAI/CCECAI – także formularz opiekuna. FIBDAI (kot) i CIBDAI (pies) to formularze bez wyników badań: 6 pytań po 0–3 pkt (aktywność, apetyt, wymioty, konsystencja i częstość kału, utrata masy), z podpowiedziami z wpisów kału, wymiotów i wagi. Wymioty i biegunkę zapisujesz w Objawach gastrycznych. Sekcje profilu (poza „Do zrobienia” i „Terminami badań”) zwijasz strzałką ▾/▸ przy nagłówku; aplikacja pamięta to osobno dla każdego zwierzaka."
    ],
    [
     13,
@@ -649,7 +649,7 @@
    ],
    [
     7,
-    "<b>Ostatnio oglądany</b> parametr tego zwierzaka – jednym dotknięciem wracasz do jego wykresu. Widok wykresu pokazuje tylko ten parametr; „← Lista parametrów” wraca do listy. Pomiary domowe dodajesz w profilu zwierzaka (Pomiary domowe – szybki wpis). W pomiarach domowych jest też „Mocz (razy/dzień)” – słupki z liczbą oddań moczu w każdym dniu (z przycisku „+1 Mocz”), bez normy."
+    "<b>Ostatnio oglądany</b> parametr tego zwierzaka – jednym dotknięciem wracasz do jego wykresu. Widok wykresu pokazuje tylko ten parametr; „← Lista parametrów” wraca do listy. Pomiary domowe dodajesz w profilu zwierzaka (Pomiary domowe – szybki wpis). Gdy ten sam parametr z innego laboratorium tworzy osobny wykres, przycisk „Połącz z innym parametrem…” pod listą pomiarów dołącza go do właściwego (z przelicznikiem, jeśli jednostki się różnią). W pomiarach domowych jest też „Mocz (razy/dzień)” – słupki z liczbą oddań moczu w każdym dniu (z przycisku „+1 Mocz”), bez normy."
    ]
   ]
  },

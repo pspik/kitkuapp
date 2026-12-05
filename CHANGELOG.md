@@ -1,5 +1,10 @@
 # Historia zmian KitkuApp
 
+## 0.35.0 — 05.12.2026
+- Pomiary domowe: nowe formularze FIBDAI (kot) i CIBDAI (pies) do oceny aktywności nieswoistego zapalenia jelit przez opiekuna, bez wyników badań.
+- 6 pytań po 0–3 pkt: aktywność, apetyt, wymioty, konsystencja kału, częstość oddawania kału i utrata masy ciała. Wynik: 0–3 objawy nieistotne klinicznie, 4–5 łagodny, 6–8 umiarkowany, 9 i więcej ciężki przebieg.
+- Podpowiedzi z danych z ostatnich 3 tygodni: wymioty, skala bristolska, krew/śluz i liczba wypróżnień dziennie z wpisów „+ Kał”, utrata masy od poprzedniego formularza. W CCECAI aplikacja podpowiada teraz też częstość oddawania kału.
+
 ## 0.34.2 — 05.12.2026
 - Profil: dotknięcie numeru chipa kopiuje go do schowka.
 - Pulpit i lista zwierzaków: „Zaległe” tylko po terminie. Zadania i badania z terminem w najbliższych dniach mają żółty znacznik „Wkrótce”.

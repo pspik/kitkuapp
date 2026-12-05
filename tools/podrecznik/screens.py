@@ -87,7 +87,7 @@ S.append(("profil", "Profil zwierzaka", "Najważniejsze informacje o zdrowiu jed
  <div class="tb" style="margin:2px 4px 0"{T(10)}>Historia objawów gastrycznych (4)</div>
  <h2><span class="mut">▸</span> Pomiary domowe – szybki wpis</h2>
  <div class="card"{T(12)}><div style="display:flex;gap:8px"><div style="flex:1;background:#0F6B5C;color:#fff;border-radius:16px;padding:10px 12px"><div class="b" style="font-size:16px">+ Kał</div><div class="sm" style="opacity:.85">dziś: 1 · ostatnio 7 h temu</div></div><div style="flex:1;background:#2F7FA6;color:#fff;border-radius:16px;padding:10px 12px"><div class="b" style="font-size:16px">+1 Mocz</div><div class="sm" style="opacity:.85">dziś: 3</div></div></div>
- <div class="row" style="margin:8px 0"{T(13)}><span class="btn o" style="flex:1;text-align:center">Odstępy i dziennik</span><span class="btn o" style="flex:1;text-align:center">Inny dzień</span></div>
+ <div class="row" style="margin:8px 0"{T(13)}><span class="btn o" style="flex:1;text-align:center">Statystyki</span><span class="btn o" style="flex:1;text-align:center">Inny dzień</span></div>
  <div style="display:flex;gap:6px;flex-wrap:wrap"><span class="chip">Oddechy w spoczynku</span><span class="chip">Ciśnienie skurczowe</span><span class="chip">Waga</span><span class="chip">FCEAI – formularz</span></div></div>
  <h2>Dieta <span class="tb"{T(4)}>+ Dieta</span></h2>
  <div class="card"><div class="row"><span class="b grow">Karma nerkowa</span>✎</div><div class="mut sm">01.09.2026 – na stałe</div><div class="mut sm" style="margin-top:6px">Reakcja na dietę</div><div>Je chętnie, kreatynina stabilna.</div></div>
@@ -105,7 +105,7 @@ S.append(("profil", "Profil zwierzaka", "Najważniejsze informacje o zdrowiu jed
 </div>''', "Zwierzaki"), [
  (1, "Ołówek otwiera <b>edycję danych</b> zwierzaka (imię, gatunek, data urodzenia, zdjęcie…) i usuwanie. Po przewinięciu profilu imię zwierzaka zostaje przypięte u góry ekranu."),
  (12, "<b>Pomiary domowe – szybki wpis</b> (domyślnie zwinięta – dotknij nagłówka): „+ Kał” otwiera krótki formularz (godzina ustawiona na teraz, typ w skali bristolskiej, krew/śluz); „+1 Mocz” dolicza kolejne oddanie moczu w danym dniu, z opcją Cofnij. Przyciski pomiarów (oddechy, ciśnienie, tętno, waga, ocena bólu) otwierają okno z datą i wartością; FCEAI/CCECAI – także formularz opiekuna. Wymioty i biegunkę zapisujesz w Objawach gastrycznych. Sekcje profilu (poza „Do zrobienia” i „Terminami badań”) zwijasz strzałką ▾/▸ przy nagłówku; aplikacja pamięta to osobno dla każdego zwierzaka."),
- (13, "Ekran <b>Kał i mocz</b>: czas od ostatniego wypróżnienia, średni odstęp z 14 dni (z biegunek liczy się tylko pierwsza danego dnia), porównanie trzech ostatnich miesięcy, ostrzeżenie, gdy odstępy się wydłużają, wykres odstępów i typu kału oraz dziennik dni z czasem od poprzedniego wypróżnienia. „Inny dzień” – wpis kału albo moczu z wcześniejszego dnia."),
+ (13, "Ekran <b>Statystyki</b>: czas od ostatniego wypróżnienia, średni odstęp z 14 dni (z biegunek liczy się tylko pierwsza danego dnia), porównanie miesięcy, ostrzeżenie, gdy odstępy się wydłużają, i dziennik dni z czasem od poprzedniego wypróżnienia. Sekcja <b>Wykresy</b> ma trzy opcje: „Kał (odstęp w h)”, „Kał (skala Bristolska)” i „Mocz” (liczba oddań dziennie). „Inny dzień” – wpis kału albo moczu z wcześniejszego dnia."),
  (2, "<b>Stan zdrowia</b> tworzy się sam z najnowszego wyniku każdego badania: na czerwono wartości poza normą (z normą w nawiasie), na zielono badania w normie. Zalecenia typu „kontrola za 12 miesięcy” nie są liczone jako problem. Dotknij pozycji, aby otworzyć badanie."),
  (3, "<b>Moje notatki</b> – dotknij, aby dopisać własne uwagi."),
  (4, "<b>+ Dieta</b>: nazwa, od kiedy, do kiedy lub „na stałe” i reakcja na dietę. W profilu widać tylko trwające diety."),
@@ -316,7 +316,7 @@ S.append(("wykresy", "Wykresy", "Zmiany wyników w czasie – z zaznaczoną norm
  (8, "Suwak przybliża wykres – od wszystkich pomiarów do 3 miesięcy. Domyślnie widać ostatnie 3 lata; „↺ Domyślny widok” wraca do tego ustawienia."),
  (5, "<b>Poza normą</b> – parametry z ostatnim wynikiem poza normą, w sekcjach jak badania (pod nimi przypięte gwiazdką). Kał, biegunka i wymioty są tu tylko wtedy, gdy nieprawidłowość była w ostatnich 2 tygodniach. Dotknięcie otwiera wykres parametru."),
  (6, "<b>Wszystkie parametry</b> – lista z wyszukiwarką (działa też na inne nazwy, np. „hematokryt” → HCT), pogrupowana jak badania (sekcje na początku zwinięte), z ostatnią wartością. Gwiazdka ☆ przypina parametr. Ten sam parametr z różnych laboratoriów jest na jednym wykresie."),
- (7, "<b>Ostatnio oglądany</b> parametr tego zwierzaka – jednym dotknięciem wracasz do jego wykresu. Widok wykresu pokazuje tylko ten parametr; „← Lista parametrów” wraca do listy. Pomiary domowe dodajesz w profilu zwierzaka (Pomiary domowe – szybki wpis)."),
+ (7, "<b>Ostatnio oglądany</b> parametr tego zwierzaka – jednym dotknięciem wracasz do jego wykresu. Widok wykresu pokazuje tylko ten parametr; „← Lista parametrów” wraca do listy. Pomiary domowe dodajesz w profilu zwierzaka (Pomiary domowe – szybki wpis). W pomiarach domowych jest też „Mocz (razy/dzień)” – słupki z liczbą oddań moczu w każdym dniu (z przycisku „+1 Mocz”), bez normy."),
 ]))
 
 # 11. Przypomnienia
@@ -349,14 +349,20 @@ S.append(("dane", "Kopia, wygląd i informacje", "Dalsza część karty „Dane 
   <div class="row" style="margin-top:8px"{T(1)}><span class="btn o">Nowy plik</span><span class="btn o">Istniejący plik</span></div>
   <div class="row" style="margin-top:8px"{T(2)}><span class="grow">Automatyczna kopia</span><span style="display:inline-block;width:44px;height:26px;border-radius:13px;background:#0F6B5C;position:relative"><i style="position:absolute;right:4px;top:4px;width:18px;height:18px;border-radius:50%;background:#fff"></i></span></div></div>
  <div style="height:1px;background:#E1E6E3;margin-top:24px"></div>
+ <div class="row" style="margin-top:14px"{T(4)}><div class="grow"><div class="b" style="font-size:18px">Tryb współpracy</div><div class="mut sm">Wspólne dane z innymi opiekunami przez folder na dysku</div></div><span style="display:inline-block;width:44px;height:26px;border-radius:13px;background:#0F6B5C;position:relative"><i style="position:absolute;right:4px;top:4px;width:18px;height:18px;border-radius:50%;background:#fff"></i></span></div>
+ <div class="card" style="margin-top:8px"><div class="mut sm">TWÓJ PLIK (ZAPISUJESZ TYLKO DO NIEGO)</div><div class="b">kitkuapp-ewa.json</div><div class="mut sm">zapis 11:52 · 12 Twoich zmian</div></div>
+ <div class="card" style="margin-top:8px"><div class="mut sm">PLIK WSPÓŁPRACOWNIKA (TYLKO ODCZYT)</div><div class="b">kitkuapp-jan.json · Jan</div><div class="mut sm">zmieniony 11:48 · wczytany 11:55</div></div>
+ <div class="card" style="margin-top:8px"><span class="btn o">Odśwież teraz</span><div class="mut sm" style="margin-top:6px">Ostatnie scalenie: 11:55 · nowe zmiany – Jan: 3 wpisy</div></div>
+ <div style="height:1px;background:#E1E6E3;margin-top:24px"></div>
  <h2>Przywracanie</h2><div class="card"><span class="btn o"{T(3)}>Przywróć z pliku kopii…</span></div>
  <div style="height:1px;background:#E1E6E3;margin-top:24px"></div>
- <h2>Wygląd</h2><div class="card"><div class="row"><div class="grow"><div class="b">Ciemny motyw</div><div class="mut sm">Jak w ustawieniach telefonu</div></div><span{T(4)} style="display:inline-block;width:44px;height:26px;border-radius:13px;border:2px solid #56635D;position:relative"><i style="position:absolute;left:4px;top:4px;width:14px;height:14px;border-radius:50%;background:#56635D"></i></span></div></div>
- <h2>O aplikacji</h2><div class="card"><div class="mut">KitkuApp 0.20.2 · <u style="color:#0F6B5C"{T(5)}>lista zmian</u></div><div class="mut" style="margin-top:4px"><u style="color:#0F6B5C">podręcznik użytkownika</u></div><div style="margin-top:8px"><span class="btn o">Polityka prywatności</span></div></div>
+ <h2>Wygląd</h2><div class="card"><div class="row"><div class="grow"><div class="b">Ciemny motyw</div><div class="mut sm">Jak w ustawieniach telefonu</div></div><span{T(5)} style="display:inline-block;width:44px;height:26px;border-radius:13px;border:2px solid #56635D;position:relative"><i style="position:absolute;left:4px;top:4px;width:14px;height:14px;border-radius:50%;background:#56635D"></i></span></div></div>
+ <h2>O aplikacji</h2><div class="card"><div class="mut">KitkuApp 0.20.2 · <u style="color:#0F6B5C"{T(6)}>lista zmian</u></div><div class="mut" style="margin-top:4px"><u style="color:#0F6B5C">podręcznik użytkownika</u></div><div style="margin-top:8px"><span class="btn o">Polityka prywatności</span></div></div>
 </div>''', "Dane"), [
  (1, "Wskaż plik kopii – nowy albo istniejący (np. na Dysku Google). Dane zostają na telefonie i w tym pliku, nigdzie indziej."),
  (2, "<b>Automatyczna kopia</b> zapisuje plik po każdej zmianie danych."),
  (3, "<b>Przywracanie</b> wczytuje dane z kopii – np. na nowym telefonie."),
- (4, "<b>Ciemny motyw</b> – włącz, wyłącz albo zostaw „jak w telefonie”."),
- (5, "Historia zmian aplikacji, podręcznik użytkownika i polityka prywatności."),
+ (4, "<b>Tryb współpracy</b> – wspólne dane z innymi opiekunami. Każda osoba ma własny plik w tym samym folderze na dysku: aplikacja zapisuje do „Twojego pliku” tylko Twoje zmiany, a pliki współpracowników tylko czyta (przy otwarciu, przy powrocie do aplikacji, co 15 minut i po „Odśwież teraz”). Gdy ten sam wpis zmienią dwie osoby, zostaje nowsza wersja; usunięcia też przechodzą. Nowy współpracownik zaczyna od pustej aplikacji i dodaje Twój plik. W trybie współpracy przywracanie kopii i usuwanie wszystkich danych są wyłączone."),
+ (5, "<b>Ciemny motyw</b> – włącz, wyłącz albo zostaw „jak w telefonie”."),
+ (6, "Historia zmian aplikacji, podręcznik użytkownika i polityka prywatności."),
 ]))

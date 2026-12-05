@@ -1,5 +1,11 @@
 # Historia zmian KitkuApp
 
+## 0.33.0 — 05.12.2026
+- Tryb współpracy (Dane): wspólne dane z innymi opiekunami przez folder na dysku. Każda osoba ma własny plik – aplikacja zapisuje do niego tylko Twoje zmiany, a pliki współpracowników tylko czyta i scala.
+- Pliki współpracowników są wczytywane przy otwarciu, przy powrocie do aplikacji, co 15 minut i po „Odśwież teraz”. Przy zmianie tego samego wpisu zostaje nowsza wersja.
+- Wykresy: nowy pomiar domowy „Mocz (razy/dzień)” – słupki z liczbą oddań moczu w każdym dniu.
+- Profil zwierzaka: przycisk „Odstępy i dziennik” nazywa się teraz „Statystyki”. Sekcja „Wykresy” ma trzy opcje: „Kał (odstęp w h)”, „Kał (skala Bristolska)” i „Mocz”.
+
 ## 0.32.0 — 04.12.2026
 - Kał i mocz: dotknięcie karty z porównaniem miesięcy pokazuje średni odstęp dla wszystkich 30-dniowych okresów od początku zapisów.
 - Dziennik kuwety nie jest już ograniczony do 14 dni – „Pokaż wcześniejsze dni” dokłada kolejne.

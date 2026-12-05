@@ -169,7 +169,7 @@
    ],
    [
     13,
-    "Ekran <b>Kał i mocz</b>: czas od ostatniego wypróżnienia, średni odstęp z 14 dni (z biegunek liczy się tylko pierwsza danego dnia), porównanie trzech ostatnich miesięcy, ostrzeżenie, gdy odstępy się wydłużają, wykres odstępów i typu kału oraz dziennik dni z czasem od poprzedniego wypróżnienia. „Inny dzień” – wpis kału albo moczu z wcześniejszego dnia."
+    "Ekran <b>Statystyki</b>: czas od ostatniego wypróżnienia, średni odstęp z 14 dni (z biegunek liczy się tylko pierwsza danego dnia), porównanie miesięcy, ostrzeżenie, gdy odstępy się wydłużają, i dziennik dni z czasem od poprzedniego wypróżnienia. Sekcja <b>Wykresy</b> ma trzy opcje: „Kał (odstęp w h)”, „Kał (skala Bristolska)” i „Mocz” (liczba oddań dziennie). „Inny dzień” – wpis kału albo moczu z wcześniejszego dnia."
    ],
    [
     2,
@@ -649,7 +649,7 @@
    ],
    [
     7,
-    "<b>Ostatnio oglądany</b> parametr tego zwierzaka – jednym dotknięciem wracasz do jego wykresu. Widok wykresu pokazuje tylko ten parametr; „← Lista parametrów” wraca do listy. Pomiary domowe dodajesz w profilu zwierzaka (Pomiary domowe – szybki wpis)."
+    "<b>Ostatnio oglądany</b> parametr tego zwierzaka – jednym dotknięciem wracasz do jego wykresu. Widok wykresu pokazuje tylko ten parametr; „← Lista parametrów” wraca do listy. Pomiary domowe dodajesz w profilu zwierzaka (Pomiary domowe – szybki wpis). W pomiarach domowych jest też „Mocz (razy/dzień)” – słupki z liczbą oddań moczu w każdym dniu (z przycisku „+1 Mocz”), bez normy."
    ]
   ]
  },
@@ -707,27 +707,31 @@
   "slug": "dane",
   "title": "Kopia, wygląd i informacje",
   "intro": "Dalsza część karty „Dane i ustawienia”.",
-  "h": 844,
+  "h": 1099,
   "taps": {
    "1": [
     8.46,
-    18.36
+    14.1
    ],
    "2": [
     8.46,
-    23.82
+    18.29
+   ],
+   "4": [
+    5.13,
+    25.39
    ],
    "3": [
     8.46,
-    39.22
-   ],
-   "4": [
-    82.31,
-    56.4
+    61.06
    ],
    "5": [
+    82.31,
+    74.25
+   ],
+   "6": [
     34.96,
-    69.19
+    84.08
    ]
   },
   "steps": [
@@ -745,10 +749,14 @@
    ],
    [
     4,
-    "<b>Ciemny motyw</b> – włącz, wyłącz albo zostaw „jak w telefonie”."
+    "<b>Tryb współpracy</b> – wspólne dane z innymi opiekunami. Każda osoba ma własny plik w tym samym folderze na dysku: aplikacja zapisuje do „Twojego pliku” tylko Twoje zmiany, a pliki współpracowników tylko czyta (przy otwarciu, przy powrocie do aplikacji, co 15 minut i po „Odśwież teraz”). Gdy ten sam wpis zmienią dwie osoby, zostaje nowsza wersja; usunięcia też przechodzą. Nowy współpracownik zaczyna od pustej aplikacji i dodaje Twój plik. W trybie współpracy przywracanie kopii i usuwanie wszystkich danych są wyłączone."
    ],
    [
     5,
+    "<b>Ciemny motyw</b> – włącz, wyłącz albo zostaw „jak w telefonie”."
+   ],
+   [
+    6,
     "Historia zmian aplikacji, podręcznik użytkownika i polityka prywatności."
    ]
   ]

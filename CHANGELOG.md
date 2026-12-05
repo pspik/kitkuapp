@@ -1,5 +1,9 @@
 # Historia zmian KitkuApp
 
+## 0.34.2 — 05.12.2026
+- Profil: dotknięcie numeru chipa kopiuje go do schowka.
+- Pulpit i lista zwierzaków: „Zaległe” tylko po terminie. Zadania i badania z terminem w najbliższych dniach mają żółty znacznik „Wkrótce”.
+
 ## 0.34.1 — 05.12.2026
 - Profil: pola „+ Kał” i „+1 Mocz” mają zawsze tę samą wysokość.
 - Historia objawów gastrycznych: sekcje Wymioty i Biegunka są domyślnie zwinięte – dotknij nagłówka, aby je rozwinąć.

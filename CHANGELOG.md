@@ -1,5 +1,9 @@
 # Historia zmian KitkuApp
 
+## 0.34.0 — 05.12.2026
+- Wykresy: przy liczbach komórek (WBC, NEU, LYM, MON, EOS, BAS, PLT, RBC, retikulocyty) jednostka „g/l” zapisana małą literą jest traktowana jak G/l (10⁹/l), więc wyniki z różnych laboratoriów trafiają na jeden wykres.
+- Nowy przycisk „Połącz z innym parametrem…” pod listą pomiarów: dołącza wykres do właściwego parametru, także z przelicznikiem (× 1000, ÷ 1000). Kolejne wyniki trafiają już na wspólny wykres, a połączenie można rozłączyć.
+
 ## 0.33.0 — 05.12.2026
 - Tryb współpracy (Dane): wspólne dane z innymi opiekunami przez folder na dysku. Każda osoba ma własny plik – aplikacja zapisuje do niego tylko Twoje zmiany, a pliki współpracowników tylko czyta i scala.
 - Pliki współpracowników są wczytywane przy otwarciu, przy powrocie do aplikacji, co 15 minut i po „Odśwież teraz”. Przy zmianie tego samego wpisu zostaje nowsza wersja.

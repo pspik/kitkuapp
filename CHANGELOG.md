@@ -1,5 +1,9 @@
 # Historia zmian KitkuApp
 
+## 0.34.1 — 05.12.2026
+- Profil: pola „+ Kał” i „+1 Mocz” mają zawsze tę samą wysokość.
+- Historia objawów gastrycznych: sekcje Wymioty i Biegunka są domyślnie zwinięte – dotknij nagłówka, aby je rozwinąć.
+
 ## 0.34.0 — 05.12.2026
 - Wykresy: przy liczbach komórek (WBC, NEU, LYM, MON, EOS, BAS, PLT, RBC, retikulocyty) jednostka „g/l” zapisana małą literą jest traktowana jak G/l (10⁹/l), więc wyniki z różnych laboratoriów trafiają na jeden wykres.
 - Nowy przycisk „Połącz z innym parametrem…” pod listą pomiarów: dołącza wykres do właściwego parametru, także z przelicznikiem (× 1000, ÷ 1000). Kolejne wyniki trafiają już na wspólny wykres, a połączenie można rozłączyć.

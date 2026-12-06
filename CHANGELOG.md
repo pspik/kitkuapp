@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 0.38.3 — 06.12.2026
+- Folder z wynikami: po zmianie nazwy pliku „Sprawdź folder” rozpoznaje go po wizytach już zapisanych w historii. Wpisy przestawiają się na nową nazwę, więc „Otwórz plik” działa dalej, bez duplikatów.
+
 ## 0.38.2 — 06.12.2026
 - Wyniki we wpisie: dłuższe opisy (np. opis USG w jednym pliku z badaniami krwi) są pokazywane pod nazwą, na całą szerokość, a nie w wąskiej kolumnie litera pod literą.
 - Kody pól z kartoteki przychodni (np. „OPIS_ZM_US”) i zbędne nawiasy są usuwane z opisu.

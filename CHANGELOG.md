@@ -1,5 +1,12 @@
 # Historia zmian KitkuApp
 
+## 0.38.1 — 06.12.2026
+- T4 całkowita w ng/ml jest przeliczana na µg/dl (1 µg/dl = 10 ng/ml), razem z normą.
+- Albuminy, globuliny i białko całkowite w g/dl są przeliczane na g/l także przy innych nazwach (Albumina, ALB, TP).
+- BUN w mmol/l jest przeliczany na mg/dl (× 2,8).
+- Wykresy: gdy normy różnią się między laboratoriami, zielony pas normy zmienia wysokość – przy każdym wyniku jego własna norma.
+- Wyniki typu „< 0,5 < µg/dl 1 4” zapisane z bardzo małymi odstępami są teraz odczytywane jako wartość z jednostką i normą, także we wpisach już zapisanych.
+
 ## 0.38.0 — 06.12.2026
 - Wykresy: parametry moczu podane przez laboratorium razem z biochemią trafiają do sekcji „Badanie moczu”. „Białko całkowite” z krwi zostaje w biochemii.
 - Stosunek białko/kreatynina ma nowe nazwy: „Białko/Kreatynina: Białko”, „Białko/Kreatynina: Kreatynina” i „Białko/Kreatynina: Wynik”.

@@ -202,7 +202,7 @@ S.append(("import", "Import wyników", "Wyniki z PDF-ów i zdjęć z kliniki tra
  <div class="row"><span class="btn"{T(6)}>Wybierz plik</span><span class="btn o">Jak przygotować plik</span></div>
 </div>''', "Dane"), [
  (1, "<b>Wybierz PDF lub zdjęcia</b> – karty wizyt, wyniki z laboratorium, opisy USG, TK, echa serca, skany. Można wybrać wiele plików naraz."),
- (2, "<b>Folder z wynikami</b> – wskaż folder (np. pobrane z poczty), a „Sprawdź nowe” wczyta tylko pliki, których jeszcze nie było."),
+ (2, "<b>Folder z wynikami</b> – wskaż jeden stały folder (np. na Dysku Google), a „Sprawdź folder” wczyta tylko pliki, których jeszcze nie było. Pliki są rozpoznawane po nazwie i rozmiarze, więc przeniesienie ich do innego folderu niczego nie dubluje. Aplikacja może sprawdzać folder przy uruchomieniu – nowe pliki pojawiają się wtedy na Pulpicie do przejrzenia. Przy wpisach z pliku jest przycisk „Otwórz plik ↗”."),
  (3, "Gdy są wyniki poza normą, aplikacja może dodać przypomnienie o kontroli za miesiąc."),
  (4, "Sprawdź, czy zwierzak i data się zgadzają, i <b>dodaj do historii</b>. Duplikaty (ten sam zwierzak i dzień) są wykrywane."),
  (5, "<b>Dodaj wszystkie gotowe</b> zapisuje naraz wszystkie rozpoznane dokumenty."),

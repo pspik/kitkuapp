@@ -1,5 +1,11 @@
 # Historia zmian KitkuApp
 
+## 0.36.0 — 06.12.2026
+- Wpisy z pliku: przycisk „Otwórz plik ↗” przy źródle otwiera oryginalny PDF lub zdjęcie z folderu z wynikami. Przy kilku plikach o tej samej nazwie aplikacja pyta raz i zapamiętuje wybór.
+- Folder z wynikami: widać nazwę folderu, liczbę plików i godzinę ostatniego sprawdzenia. Po sprawdzeniu pojawia się podsumowanie: ile plików jest już w historii, ile nowych.
+- Pliki są rozpoznawane po nazwie i rozmiarze. Nowy wynik zapisany pod starą nazwą nie jest już pomijany, a przeniesienie plików do innego folderu niczego nie dubluje.
+- Nowa opcja „Sprawdzaj przy uruchomieniu”: nowe pliki pojawiają się na Pulpicie z przyciskiem „Przejrzyj”. Nic nie zapisuje się samo.
+
 ## 0.35.1 — 06.12.2026
 - Profil: przycisk „+1 Mocz” nazywa się teraz „+ Mocz” i ma krótki opis: dotknięcie od razu dolicza jedno oddanie moczu dziś, z możliwością cofnięcia.
 

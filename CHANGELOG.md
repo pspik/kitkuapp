@@ -1,5 +1,9 @@
 # Historia zmian KitkuApp
 
+## 0.36.1 — 06.12.2026
+- Folder z wynikami: kilka identycznych kopii tego samego pliku w różnych podfolderach jest rozpoznawanych jako plik już zaimportowany.
+- Pliki, w których wszystkie wizyty są już w historii, nie trafiają na listę importu. Pliki odrzucone lub usunięte z listy nie wracają przy kolejnym sprawdzeniu folderu.
+
 ## 0.36.0 — 06.12.2026
 - Wpisy z pliku: przycisk „Otwórz plik ↗” przy źródle otwiera oryginalny PDF lub zdjęcie z folderu z wynikami. Przy kilku plikach o tej samej nazwie aplikacja pyta raz i zapamiętuje wybór.
 - Folder z wynikami: widać nazwę folderu, liczbę plików i godzinę ostatniego sprawdzenia. Po sprawdzeniu pojawia się podsumowanie: ile plików jest już w historii, ile nowych.

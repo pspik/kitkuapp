@@ -1,5 +1,10 @@
 # Historia zmian KitkuApp
 
+## 0.37.0 — 06.12.2026
+- Import: aplikacja rozpoznaje wyniki badań histopatologicznych i cytologicznych z laboratorium (np. po usunięciu guzka).
+- Tytuł wpisu to rodzaj badania i przedmiot badania. Rozpoznanie trafia do interpretacji, a komentarz i nazwisko patologa do opisu. Stałe pouczenia laboratorium są pomijane.
+- Data wpisu to data zlecenia, czyli pobrania materiału. Nowa kategoria „Histopatologia / cytologia” (bez przypomnień o terminie).
+
 ## 0.36.1 — 06.12.2026
 - Folder z wynikami: kilka identycznych kopii tego samego pliku w różnych podfolderach jest rozpoznawanych jako plik już zaimportowany.
 - Pliki, w których wszystkie wizyty są już w historii, nie trafiają na listę importu. Pliki odrzucone lub usunięte z listy nie wracają przy kolejnym sprawdzeniu folderu.

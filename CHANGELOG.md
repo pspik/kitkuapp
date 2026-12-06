@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 0.35.1 — 06.12.2026
+- Profil: przycisk „+1 Mocz” nazywa się teraz „+ Mocz” i ma krótki opis: dotknięcie od razu dolicza jedno oddanie moczu dziś, z możliwością cofnięcia.
+
 ## 0.35.0 — 05.12.2026
 - Pomiary domowe: nowe formularze FIBDAI (kot) i CIBDAI (pies) do oceny aktywności nieswoistego zapalenia jelit przez opiekuna, bez wyników badań.
 - 6 pytań po 0–3 pkt: aktywność, apetyt, wymioty, konsystencja kału, częstość oddawania kału i utrata masy ciała. Wynik: 0–3 objawy nieistotne klinicznie, 4–5 łagodny, 6–8 umiarkowany, 9 i więcej ciężki przebieg.

@@ -1,5 +1,10 @@
 # Historia zmian KitkuApp
 
+## 0.38.0 — 06.12.2026
+- Wykresy: parametry moczu podane przez laboratorium razem z biochemią trafiają do sekcji „Badanie moczu”. „Białko całkowite” z krwi zostaje w biochemii.
+- Stosunek białko/kreatynina ma nowe nazwy: „Białko/Kreatynina: Białko”, „Białko/Kreatynina: Kreatynina” i „Białko/Kreatynina: Wynik”.
+- Białko z paska w badaniu ogólnym moczu to osobny wykres „Białko (badanie ogólne moczu)” w g/l. Wyniki podane tylko plusami są przeliczane umownie: ujemne 0, ślad 0,15, + 0,3, ++ 1, +++ 3, ++++ 20 g/l. Wartości w mg/dl są przeliczane na g/l.
+
 ## 0.37.2 — 06.12.2026
 - Wykresy: w sekcji „Morfologia krwi” są tylko parametry morfologii. Wyniki biochemiczne podane przez analizator w jednej tabeli z morfologią (ALT, ALP, białko, cholesterol, fruktozamina…) trafiają do biochemii.
 

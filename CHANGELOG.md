@@ -1,5 +1,9 @@
 # Historia zmian KitkuApp
 
+## 0.37.1 — 06.12.2026
+- Wykresy: liczby komórek z jednostką zapisaną niepełnie lub z błędem odczytu („G/”, „GI”, „G/I”) trafiają na ten sam wykres co wyniki w 10⁹/l.
+- W sekcji „Profil tarczycowy” są tylko parametry tarczycowe (T4, fT4, TSH). Pozostałe wyniki z takiego badania trafiają do biochemii.
+
 ## 0.37.0 — 06.12.2026
 - Import: aplikacja rozpoznaje wyniki badań histopatologicznych i cytologicznych z laboratorium (np. po usunięciu guzka).
 - Tytuł wpisu to rodzaj badania i przedmiot badania. Rozpoznanie trafia do interpretacji, a komentarz i nazwisko patologa do opisu. Stałe pouczenia laboratorium są pomijane.

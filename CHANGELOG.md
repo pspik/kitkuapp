@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 0.37.2 — 06.12.2026
+- Wykresy: w sekcji „Morfologia krwi” są tylko parametry morfologii. Wyniki biochemiczne podane przez analizator w jednej tabeli z morfologią (ALT, ALP, białko, cholesterol, fruktozamina…) trafiają do biochemii.
+
 ## 0.37.1 — 06.12.2026
 - Wykresy: liczby komórek z jednostką zapisaną niepełnie lub z błędem odczytu („G/”, „GI”, „G/I”) trafiają na ten sam wykres co wyniki w 10⁹/l.
 - W sekcji „Profil tarczycowy” są tylko parametry tarczycowe (T4, fT4, TSH). Pozostałe wyniki z takiego badania trafiają do biochemii.

@@ -1,5 +1,9 @@
 # Historia zmian KitkuApp
 
+## 0.38.2 — 06.12.2026
+- Wyniki we wpisie: dłuższe opisy (np. opis USG w jednym pliku z badaniami krwi) są pokazywane pod nazwą, na całą szerokość, a nie w wąskiej kolumnie litera pod literą.
+- Kody pól z kartoteki przychodni (np. „OPIS_ZM_US”) i zbędne nawiasy są usuwane z opisu.
+
 ## 0.38.1 — 06.12.2026
 - T4 całkowita w ng/ml jest przeliczana na µg/dl (1 µg/dl = 10 ng/ml), razem z normą.
 - Albuminy, globuliny i białko całkowite w g/dl są przeliczane na g/l także przy innych nazwach (Albumina, ALB, TP).

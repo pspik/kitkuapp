@@ -1,5 +1,10 @@
 # Historia zmian KitkuApp
 
+## 0.38.4 — 07.12.2026
+- Folder z wynikami: plik po zmianie nazwy jest rozpoznawany także po rozmiarze oraz po dniach wizyt (np. kartoteka z samymi opisami). Wpisy przestawiają się na nową nazwę, a do listy trafiają tylko wizyty, których naprawdę nie było.
+- „Wskaż plik…” przy wpisie zapamiętuje wybór dla wszystkich wpisów z tego samego pliku.
+- Nowy przycisk „Przeczytaj ponownie pominięte pliki” – pliki wcześniej odrzucone lub pominięte są sprawdzane jeszcze raz.
+
 ## 0.38.3 — 06.12.2026
 - Folder z wynikami: po zmianie nazwy pliku „Sprawdź folder” rozpoznaje go po wizytach już zapisanych w historii. Wpisy przestawiają się na nową nazwę, więc „Otwórz plik” działa dalej, bez duplikatów.
 

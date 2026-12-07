@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 0.38.11 — 07.12.2026
+- Wykres T4 całkowitej u kota: zakres wątpliwy 3–4 µg/dl jest zaznaczony jaśniejszym odcieniem zielonego pasa normy, z podpisem.
+
 ## 0.38.10 — 07.12.2026
 - Folder z wynikami: pliki pominięte samoczynnie (wszystkie wizyty już w historii, np. kopia pod inną nazwą) nie są już liczone w „Przeczytaj ponownie pominięte pliki”. Przycisk dotyczy tylko plików odrzuconych lub usuniętych z listy.
 - Ciśnienie skurczowe: norma 110–150 mmHg, także dla pomiarów zapisanych wcześniej z domyślną normą.

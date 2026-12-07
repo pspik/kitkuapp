@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 0.40.2 — 07.12.2026
+- Wykresy: systemowy przycisk lub gest „wstecz” przy oglądaniu wykresu wraca do listy parametrów, zamiast zamykać aplikację.
+
 ## 0.40.1 — 07.12.2026
 - Tryb współpracy: nagłówek pliku innej osoby to teraz „Plik współopiekuna”.
 - Import: usunięta zbędna ramka z opisem wyboru plików PDF.

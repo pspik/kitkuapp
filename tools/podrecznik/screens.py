@@ -88,7 +88,8 @@ S.append(("profil", "Profil zwierzaka", "Najważniejsze informacje o zdrowiu jed
  <h2><span class="mut">▸</span> Pomiary domowe – szybki wpis</h2>
  <div class="card"{T(12)}><div style="display:flex;gap:8px"><div style="flex:1;background:#0F6B5C;color:#fff;border-radius:16px;padding:10px 12px"><div class="b" style="font-size:16px">+ Kał</div><div class="sm" style="opacity:.85">dziś: 1 · ostatnio 7 h temu</div></div><div style="flex:1;background:#2F7FA6;color:#fff;border-radius:16px;padding:10px 12px"><div class="b" style="font-size:16px">+ Mocz</div><div class="sm" style="opacity:.85">dziś: 3</div><div class="sm" style="opacity:.75;font-size:11px">kliknięcie dodaje od razu +1 dziś, można cofnąć</div></div></div>
  <div class="row" style="margin:8px 0"{T(13)}><span class="btn o" style="flex:1;text-align:center">Statystyki</span><span class="btn o" style="flex:1;text-align:center">Inny dzień</span></div>
- <div style="display:flex;gap:6px;flex-wrap:wrap"><span class="chip">Oddechy w spoczynku</span><span class="chip">Ciśnienie skurczowe</span><span class="chip">Waga</span><span class="chip">FCEAI – formularz</span><span class="chip">FIBDAI – formularz</span></div></div>
+ <div style="display:flex;gap:6px;flex-wrap:wrap"><span class="chip">Oddechy w spoczynku</span><span class="chip">Ciśnienie skurczowe</span><span class="chip">Waga</span><span class="chip">FCEAI – formularz</span><span class="chip">FIBDAI – formularz</span></div>
+ <div class="mut sm" style="margin-top:8px">Pomiary domowe są na wykresach oznaczone fioletową kropką – odróżniają się od wyników od weterynarza i wpisów z wizyt.</div></div>
  <h2>Dieta <span class="tb"{T(4)}>+ Dieta</span></h2>
  <div class="card"><div class="row"><span class="b grow">Karma nerkowa</span>✎</div><div class="mut sm">01.09.2026 – na stałe</div><div class="mut sm" style="margin-top:6px">Reakcja na dietę</div><div>Je chętnie, kreatynina stabilna.</div></div>
  <div class="tb" style="margin:2px 4px 0"{T(6)}>Archiwum diet (2)</div>
@@ -141,6 +142,7 @@ S.append(("historia", "Historia zwierzaka", "Niżej w profilu jest pełna histor
 # 4b. Nowy wpis
 S.append(("wpis-nowy", "Nowy wpis", "Ręczny wpis wizyty lub badania – z wynikami, które trafią na wykresy i do stanu zdrowia.", page(f'''
 <div class="pad"><div class="top"><span class="back">←</span><span class="sp">Nowy wpis</span><span class="tb">Zapisz</span></div>
+ <div class="card" style="margin:0 0 8px;background:#E3EBFB;border:0;font-size:13px">Ten formularz służy do ręcznego wpisania informacji z wizyty u weterynarza (rozpoznanie, zalecenia, wyniki). Pomiary domowe dodawaj w profilu zwierzaka – przyciskami pomiarów domowych.</div>
  {petchips("Mruczek")}
  <div class="lab">Badania (resetują liczniki)</div>
  <div{T(1)}><div class="row" style="align-items:flex-start;margin-bottom:6px"><span class="mut sm" style="width:72px;padding-top:6px">Krew, mocz</span><div style="display:flex;gap:6px;flex-wrap:wrap;flex:1"><span class="chip">Morfologia</span><span class="chip on">✓ Biochemia</span><span class="chip">Tarczyca</span><span class="chip">Mocz</span></div></div>
@@ -363,7 +365,7 @@ S.append(("dane", "Kopia, wygląd i informacje", "Dalsza część karty „Dane 
  (1, "Wskaż plik kopii – nowy albo istniejący (np. na Dysku Google). Dane zostają na telefonie i w tym pliku, nigdzie indziej."),
  (2, "<b>Automatyczna kopia</b> zapisuje plik po każdej zmianie danych."),
  (3, "<b>Przywracanie</b> wczytuje dane z kopii – np. na nowym telefonie."),
- (4, "<b>Tryb współpracy</b> – wspólne dane z innymi opiekunami. Każda osoba ma własny plik w tym samym folderze na dysku: aplikacja zapisuje do „Twojego pliku” tylko Twoje zmiany, a pliki współpracowników tylko czyta (przy otwarciu, przy powrocie do aplikacji, co 15 minut i po „Odśwież teraz”). Gdy ten sam wpis zmienią dwie osoby, zostaje nowsza wersja; usunięcia też przechodzą. Nowy współpracownik zaczyna od pustej aplikacji i dodaje Twój plik. W trybie współpracy przywracanie kopii i usuwanie wszystkich danych są wyłączone."),
+ (4, "<b>Tryb współpracy</b> – wspólne dane z innymi opiekunami. Każda osoba ma własny plik w tym samym folderze na dysku: aplikacja zapisuje do „Twojego pliku” tylko Twoje zmiany, a pliki pozostałych opiekunów tylko czyta (przy otwarciu, przy powrocie do aplikacji, co 15 minut i po „Odśwież teraz”). Gdy ten sam wpis zmienią dwie osoby, zostaje nowsza wersja; usunięcia też przechodzą. Nowy opiekun zaczyna od pustej aplikacji i dodaje Twój plik. W trybie współpracy przywracanie kopii i usuwanie wszystkich danych są wyłączone."),
  (5, "<b>Ciemny motyw</b> – włącz, wyłącz albo zostaw „jak w telefonie”."),
  (6, "Historia zmian aplikacji, podręcznik użytkownika i polityka prywatności."),
 ]))

@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 0.39.1 — 07.12.2026
+- Wykresy: parametry w sekcjach wyników znów są ułożone alfabetycznie. Morfologia zostaje w kolejności wydruku analizatora.
+
 ## 0.39.0 — 07.12.2026
 - Wykresy: nowa szachownica badania moczu. Pokazuje wyniki opisowe bez norm: barwę, przejrzystość, pasek (krew, ketony, glukoza…) i osad (bakterie, kryształy, nabłonki, wałeczki, śluz).
 - Każde pole ma kolor poziomu: brak, śladowe, nieliczne, umiarkowane, liczne (z „!”). Różne zapisy laboratoriów („-”, „neg.”, „0–3 w pw”, „+2”, „nieliczne”) są sprowadzone do tej samej skali.

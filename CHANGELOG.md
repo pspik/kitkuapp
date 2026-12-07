@@ -1,5 +1,9 @@
 # Historia zmian KitkuApp
 
+## 0.38.8 — 07.12.2026
+- Import badania moczu: wyniki paska i osadu wpisane w „Uwagach” (np. „PRO - ślad”, „GLU - negatywny”, „WBC: 0/wpw”) są zapisywane jako osobne wyniki: białko, glukoza, ketony, urobilinogen, bilirubina, krew oraz osad (leukocyty, erytrocyty, bakterie, kryształy, nabłonki).
+- „Gęstość względna” to ten sam parametr co „Ciężar właściwy” – jeden wykres, bez jednostki g/ml.
+
 ## 0.38.7 — 07.12.2026
 - Wykresy wyników badań: nad kropką ostatniego wyniku jest jego data, więc od razu widać, kiedy było ostatnie badanie.
 

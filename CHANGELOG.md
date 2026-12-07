@@ -1,5 +1,9 @@
 # Historia zmian KitkuApp
 
+## 0.38.9 — 07.12.2026
+- BUN (także „BUN (Azot mocznika)”) w mmol/l jest przeliczany na mg/dl (× 2,8). Kwas moczowy (UA) w µmol/l – na mg/dl (÷ 59,48). Każdy z nich ma teraz jeden wykres.
+- Wpisy z pliku: nowy przycisk „Zmień przypisany plik” pozwala poprawić błędnie wybrany plik. Przy kilku plikach o tej samej nazwie pokazuje listę z podfolderem i rozmiarem, można też wskazać inny plik. Zmiana dotyczy tylko tego wpisu i można ją cofnąć.
+
 ## 0.38.8 — 07.12.2026
 - Import badania moczu: wyniki paska i osadu wpisane w „Uwagach” (np. „PRO - ślad”, „GLU - negatywny”, „WBC: 0/wpw”) są zapisywane jako osobne wyniki: białko, glukoza, ketony, urobilinogen, bilirubina, krew oraz osad (leukocyty, erytrocyty, bakterie, kryształy, nabłonki).
 - „Gęstość względna” to ten sam parametr co „Ciężar właściwy” – jeden wykres, bez jednostki g/ml.

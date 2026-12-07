@@ -1,5 +1,11 @@
 # Historia zmian KitkuApp
 
+## 0.39.0 — 07.12.2026
+- Wykresy: nowa szachownica badania moczu. Pokazuje wyniki opisowe bez norm: barwę, przejrzystość, pasek (krew, ketony, glukoza…) i osad (bakterie, kryształy, nabłonki, wałeczki, śluz).
+- Każde pole ma kolor poziomu: brak, śladowe, nieliczne, umiarkowane, liczne (z „!”). Różne zapisy laboratoriów („-”, „neg.”, „0–3 w pw”, „+2”, „nieliczne”) są sprowadzone do tej samej skali.
+- Kryształy mają literę rodzaju (S – struwity, Sz – szczawiany, M – moczany). Dotknięcie pola pokazuje oryginalny zapis i otwiera wpis. Przełącznik „Tylko z odchyleniami” zostawia parametry z wynikiem od „nieliczne” w górę.
+- Wyniki paska zapisane z plusami (np. „+3 (250 RBC/µl)”, „+2 100 mg/dl”) są czytane jako opis, a białko z takiego zapisu – jako g/l.
+
 ## 0.38.11 — 07.12.2026
 - Wykres T4 całkowitej u kota: zakres wątpliwy 3–4 µg/dl jest zaznaczony jaśniejszym odcieniem zielonego pasa normy, z podpisem.
 

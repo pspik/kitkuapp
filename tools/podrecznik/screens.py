@@ -296,6 +296,7 @@ S.append(("wykresy", "Wykresy", "Zmiany wyników w czasie – z zaznaczoną norm
  <div class="mut sm b" style="margin:8px 0 6px">POMIARY DOMOWE (OSTATNIE 2 TYGODNIE)</div>
  <div style="display:flex;gap:6px;flex-wrap:wrap"><span class="chip">Ciśnienie skurczowe ↑</span><span class="chip">Wymioty ↑</span></div></div>
  <div class="btn o" style="display:block;text-align:center;margin-top:10px"{T(6)}>Wszystkie parametry (38) – szukaj</div>
+ <div class="btn o" style="display:block;text-align:center;margin-top:8px">Badanie moczu – szachownica wyników opisowych</div>
  <h2>Ostatnio oglądany</h2>
  <div class="card"{T(7)}><div class="row"><div class="grow"><div class="b">Kreatynina ↑</div><div class="mut sm">ostatni wynik 2,3 mg/dl · 02.11.2026</div></div><span class="tb">›</span></div></div>
  <div class="mut sm b" style="margin:16px 0 6px">PO WYBRANIU PARAMETRU</div>
@@ -315,7 +316,7 @@ S.append(("wykresy", "Wykresy", "Zmiany wyników w czasie – z zaznaczoną norm
  (4, "Zielony pas to norma, czerwone punkty – wyniki poza normą. Punkty stoją według dat. Przeciągnij wykres w lewo lub w prawo, aby przesunąć widok w czasie; strzałki ‹ › w rogach oznaczają starsze lub nowsze pomiary poza widokiem."),
  (8, "Suwak przybliża wykres – od wszystkich pomiarów do 3 miesięcy. Domyślnie widać ostatnie 3 lata; „↺ Domyślny widok” wraca do tego ustawienia."),
  (5, "<b>Poza normą</b> – parametry z ostatnim wynikiem poza normą, w sekcjach jak badania (pod nimi przypięte gwiazdką). Kał, biegunka i wymioty są tu tylko wtedy, gdy nieprawidłowość była w ostatnich 2 tygodniach. Dotknięcie otwiera wykres parametru."),
- (6, "<b>Wszystkie parametry</b> – lista z wyszukiwarką (działa też na inne nazwy, np. „hematokryt” → HCT), pogrupowana jak badania (sekcje na początku zwinięte), z ostatnią wartością. Gwiazdka ☆ przypina parametr. Ten sam parametr z różnych laboratoriów jest na jednym wykresie."),
+ (6, "<b>Wszystkie parametry</b> – lista z wyszukiwarką (działa też na inne nazwy, np. „hematokryt” → HCT), pogrupowana jak badania (sekcje na początku zwinięte), z ostatnią wartością. Gwiazdka ☆ przypina parametr. Ten sam parametr z różnych laboratoriów jest na jednym wykresie. Pod spodem „Badanie moczu – szachownica”: wyniki opisowe bez norm (barwa, przejrzystość, pasek, osad) jako kolorowe pola w kolejnych badaniach – od „brak” do „liczne !”. Dotknięcie pola pokazuje oryginalny zapis."),
  (7, "<b>Ostatnio oglądany</b> parametr tego zwierzaka – jednym dotknięciem wracasz do jego wykresu. Widok wykresu pokazuje tylko ten parametr; „← Lista parametrów” wraca do listy. Pomiary domowe dodajesz w profilu zwierzaka (Pomiary domowe – szybki wpis). Gdy ten sam parametr z innego laboratorium tworzy osobny wykres, przycisk „Połącz z innym parametrem…” pod listą pomiarów dołącza go do właściwego (z przelicznikiem, jeśli jednostki się różnią). W pomiarach domowych jest też „Mocz (razy/dzień)” – słupki z liczbą oddań moczu w każdym dniu (z przycisku „+ Mocz”), bez normy."),
 ]))
 

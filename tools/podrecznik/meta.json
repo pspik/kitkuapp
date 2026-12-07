@@ -409,7 +409,7 @@
    ],
    [
     2,
-    "<b>Folder z wynikami</b> – wskaż folder (np. pobrane z poczty), a „Sprawdź nowe” wczyta tylko pliki, których jeszcze nie było."
+    "<b>Folder z wynikami</b> – wskaż jeden stały folder (np. na Dysku Google), a „Sprawdź folder” wczyta tylko pliki, których jeszcze nie było. Pliki są rozpoznawane po nazwie i rozmiarze, więc przeniesienie ich do innego folderu niczego nie dubluje. Aplikacja może sprawdzać folder przy uruchomieniu – nowe pliki pojawiają się wtedy na Pulpicie do przejrzenia. Przy wpisach z pliku jest przycisk „Otwórz plik ↗”."
    ],
    [
     3,
@@ -583,39 +583,39 @@
   "slug": "wykresy",
   "title": "Wykresy",
   "intro": "Zmiany wyników w czasie – z zaznaczoną normą.",
-  "h": 1116,
+  "h": 1162,
   "taps": {
    "1": [
     5.13,
-    6.72
+    6.45
    ],
    "5": [
     5.13,
-    22.04
+    21.17
    ],
    "6": [
     5.13,
-    32.62
+    31.33
    ],
    "7": [
     5.13,
-    40.77
+    43.12
    ],
    "3": [
     8.46,
-    53.05
+    54.91
    ],
    "2": [
     17.86,
-    52.69
+    54.56
    ],
    "4": [
     8.46,
-    56.27
+    58.0
    ],
    "8": [
     8.46,
-    73.75
+    74.78
    ]
   },
   "steps": [
@@ -645,7 +645,7 @@
    ],
    [
     6,
-    "<b>Wszystkie parametry</b> – lista z wyszukiwarką (działa też na inne nazwy, np. „hematokryt” → HCT), pogrupowana jak badania (sekcje na początku zwinięte), z ostatnią wartością. Gwiazdka ☆ przypina parametr. Ten sam parametr z różnych laboratoriów jest na jednym wykresie."
+    "<b>Wszystkie parametry</b> – lista z wyszukiwarką (działa też na inne nazwy, np. „hematokryt” → HCT), pogrupowana jak badania (sekcje na początku zwinięte), z ostatnią wartością. Gwiazdka ☆ przypina parametr. Ten sam parametr z różnych laboratoriów jest na jednym wykresie. Pod spodem „Badanie moczu – szachownica”: wyniki opisowe bez norm (barwa, przejrzystość, pasek, osad) jako kolorowe pola w kolejnych badaniach – od „brak” do „liczne !”. Dotknięcie pola pokazuje oryginalny zapis."
    ],
    [
     7,

@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 0.38.6 — 07.12.2026
+- Przeliczanie jednostek działa także wtedy, gdy nazwa lub jednostka w PDF zawiera niewidoczne znaki (twarde spacje, litery z innych alfabetów), np. TT4 w ng/ml.
+
 ## 0.38.5 — 07.12.2026
 - Przeliczanie jednostek (np. TT4 w ng/ml → T4 całkowita w µg/dl) działa także dla wpisów przyjętych od współpracownika ze starszą wersją aplikacji, na wykresach i przy wyświetlaniu wyników.
 

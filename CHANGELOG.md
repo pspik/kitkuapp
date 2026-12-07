@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 0.38.7 — 07.12.2026
+- Wykresy wyników badań: nad kropką ostatniego wyniku jest jego data, więc od razu widać, kiedy było ostatnie badanie.
+
 ## 0.38.6 — 07.12.2026
 - Przeliczanie jednostek działa także wtedy, gdy nazwa lub jednostka w PDF zawiera niewidoczne znaki (twarde spacje, litery z innych alfabetów), np. TT4 w ng/ml.
 

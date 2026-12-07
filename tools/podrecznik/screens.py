@@ -354,7 +354,7 @@ S.append(("dane", "Kopia, wygląd i informacje", "Dalsza część karty „Dane 
  <div style="height:1px;background:#E1E6E3;margin-top:24px"></div>
  <div class="row" style="margin-top:14px"{T(4)}><div class="grow"><div class="b" style="font-size:18px">Tryb współpracy</div><div class="mut sm">Wspólne dane z innymi opiekunami przez folder na dysku</div></div><span style="display:inline-block;width:44px;height:26px;border-radius:13px;background:#0F6B5C;position:relative"><i style="position:absolute;right:4px;top:4px;width:18px;height:18px;border-radius:50%;background:#fff"></i></span></div>
  <div class="card" style="margin-top:8px"><div class="mut sm">TWÓJ PLIK (ZAPISUJESZ TYLKO DO NIEGO)</div><div class="b">kitkuapp-ewa.json</div><div class="mut sm">zapis 11:52 · 12 Twoich zmian</div></div>
- <div class="card" style="margin-top:8px"><div class="mut sm">PLIK WSPÓŁPRACOWNIKA (TYLKO ODCZYT)</div><div class="b">kitkuapp-jan.json · Jan</div><div class="mut sm">zmieniony 11:48 · wczytany 11:55</div></div>
+ <div class="card" style="margin-top:8px"><div class="mut sm">PLIK WSPÓŁOPIEKUNA (TYLKO ODCZYT)</div><div class="b">kitkuapp-jan.json · Jan</div><div class="mut sm">zmieniony 11:48 · wczytany 11:55</div></div>
  <div class="card" style="margin-top:8px"><span class="btn o">Odśwież teraz</span><div class="mut sm" style="margin-top:6px">Ostatnie scalenie: 11:55 · nowe zmiany – Jan: 3 wpisy</div></div>
  <div style="height:1px;background:#E1E6E3;margin-top:24px"></div>
  <h2>Przywracanie</h2><div class="card"><span class="btn o"{T(3)}>Przywróć z pliku kopii…</span></div>

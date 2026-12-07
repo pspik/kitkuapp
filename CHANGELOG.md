@@ -1,5 +1,9 @@
 # Historia zmian KitkuApp
 
+## 0.40.1 — 07.12.2026
+- Tryb współpracy: nagłówek pliku innej osoby to teraz „Plik współopiekuna”.
+- Import: usunięta zbędna ramka z opisem wyboru plików PDF.
+
 ## 0.40.0 — 07.12.2026
 - Wykresy: pomiary domowe (waga, oddechy, ciśnienie, tętno, ocena bólu, formularze FCEAI/FIBDAI wypełnione samodzielnie) mają fioletowe kropki. Wyniki od weterynarza i wpisy z wizyt są zielone. Pod wykresem z oboma rodzajami jest legenda.
 - Pomiar domowy poza normą ma kolor odchylenia i fioletową obwódkę.

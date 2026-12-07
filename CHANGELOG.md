@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 0.38.5 — 07.12.2026
+- Przeliczanie jednostek (np. TT4 w ng/ml → T4 całkowita w µg/dl) działa także dla wpisów przyjętych od współpracownika ze starszą wersją aplikacji, na wykresach i przy wyświetlaniu wyników.
+
 ## 0.38.4 — 07.12.2026
 - Folder z wynikami: plik po zmianie nazwy jest rozpoznawany także po rozmiarze oraz po dniach wizyt (np. kartoteka z samymi opisami). Wpisy przestawiają się na nową nazwę, a do listy trafiają tylko wizyty, których naprawdę nie było.
 - „Wskaż plik…” przy wpisie zapamiętuje wybór dla wszystkich wpisów z tego samego pliku.

@@ -103,65 +103,73 @@
   "slug": "profil",
   "title": "Profil zwierzaka",
   "intro": "Najważniejsze informacje o zdrowiu jednego zwierzaka.",
-  "h": 2494,
+  "h": 2542,
   "taps": {
    "1": [
     93.05,
-    1.92
+    1.89
+   ],
+   "14": [
+    5.13,
+    10.35
    ],
    "2": [
     5.13,
-    12.27
+    13.93
    ],
    "3": [
     5.13,
-    19.01
+    20.54
    ],
    "9": [
     83.65,
-    23.24
+    24.69
    ],
    "11": [
     5.13,
-    37.85
+    39.02
    ],
    "10": [
     6.15,
-    50.12
+    51.06
    ],
    "12": [
     5.13,
-    52.89
+    53.78
    ],
    "13": [
     8.46,
-    56.78
+    57.59
    ],
    "4": [
     85.45,
-    66.18
+    66.82
    ],
    "6": [
     6.15,
-    71.61
+    72.15
    ],
    "7": [
     75.27,
-    73.2
+    73.7
    ],
    "8": [
     80.85,
-    83.02
+    83.34
    ],
    "5": [
     8.46,
-    88.85
+    89.06
    ]
   },
   "steps": [
    [
     1,
     "Ołówek otwiera <b>edycję danych</b> zwierzaka (imię, gatunek, data urodzenia, zdjęcie…) i usuwanie. Po przewinięciu profilu imię zwierzaka zostaje przypięte u góry ekranu."
+   ],
+   [
+    14,
+    "<b>Eksportuj kartotekę do PDF</b> – plik dla nowego lekarza: dane podstawowe (z wagą i chipem), podsumowanie stanu zdrowia, notatki, dieta (obecna i zakończone w ostatnich 6 miesiącach), przyjmowane leki z porami i dawkami, a z ostatnich 30 dni – kuweta (liczba wypróżnień, odstępy, skala bristolska, krew i śluz, mocz) i objawy gastryczne z datami. Wybierasz miejsce zapisu, potem możesz plik wysłać (e-mail, komunikator) albo otworzyć."
    ],
    [
     12,

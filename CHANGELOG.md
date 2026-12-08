@@ -1,5 +1,11 @@
 # Historia zmian KitkuApp
 
+## 0.41.0 — 08.12.2026
+- Profil zwierzaka: nowy przycisk „Eksportuj kartotekę do PDF”. Plik ułatwia przekazanie informacji nowemu lekarzowi.
+- Kartoteka zawiera dane podstawowe (z wagą i chipem), podsumowanie stanu zdrowia, notatki, dietę i przyjmowane leki.
+- Z ostatnich 30 dni: wypróżnienia (liczba, odstępy, skala bristolska, krew i śluz), mocz oraz wymioty i biegunki z datami.
+- Po zapisaniu pliku można go od razu wysłać albo otworzyć.
+
 ## 0.40.2 — 07.12.2026
 - Wykresy: systemowy przycisk lub gest „wstecz” przy oglądaniu wykresu wraca do listy parametrów, zamiast zamykać aplikację.
 

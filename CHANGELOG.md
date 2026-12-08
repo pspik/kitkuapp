@@ -1,5 +1,11 @@
 # Historia zmian KitkuApp
 
+## 0.43.1 — 08.12.2026
+- Import: nowy wydruk Vetlab z kilkoma badaniami na jednej stronie jest czytany poprawnie.
+- Stosunek białko/kreatynina (UPC) ma właściwą nazwę i normę dla gatunku podaną pod wynikiem (kot < 0,6, pies < 0,3).
+- Wyniki biochemii pod „Uwagami” trafiają do wyników, a nie do interpretacji.
+- Data badania jest brana z „Daty przyjęcia materiału”. Podpisy wykonujących badanie nie trafiają już do interpretacji ani do pola lekarza.
+
 ## 0.43.0 — 08.12.2026
 - Karta „Wykresy” nazywa się teraz „Wyniki”.
 - Nowy przycisk „Wyniki badań obrazowych”: USG, RTG, tomografia i echo serca od najnowszych, z wnioskami z opisu. Dotknięcie otwiera wpis.

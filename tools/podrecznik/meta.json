@@ -181,7 +181,7 @@
    ],
    [
     2,
-    "<b>Stan zdrowia</b> tworzy się sam z najnowszego wyniku każdego badania: na czerwono wartości poza normą (z normą w nawiasie), na zielono badania w normie. Zalecenia typu „kontrola za 12 miesięcy” nie są liczone jako problem. Dotknij pozycji, aby otworzyć badanie."
+    "<b>Stan zdrowia</b> tworzy się sam z najnowszego wyniku każdego badania: na czerwono wartości poza normą (z normą w nawiasie), na zielono badania w normie. Zalecenia typu „kontrola za 12 miesięcy” nie są liczone jako problem. Opis USG, echa serca (i innych badań opisowych) zaznaczony przy imporcie lub w edycji wpisu jako „Wynik OK” jest liczony jako w normie. Dotknij pozycji, aby otworzyć badanie."
    ],
    [
     3,

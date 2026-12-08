@@ -1,5 +1,9 @@
 # Historia zmian KitkuApp
 
+## 0.42.0 — 08.12.2026
+- Opisy badań (USG, echo serca, RTG, TK, stomatologia) można oznaczyć polem „Wynik OK” – przy imporcie i w edycji wpisu.
+- Tak oznaczony opis jest w Stanie zdrowia liczony jako w normie, bez przypadkowego fragmentu opisu wśród nieprawidłowości.
+
 ## 0.41.0 — 08.12.2026
 - Profil zwierzaka: nowy przycisk „Eksportuj kartotekę do PDF”. Plik ułatwia przekazanie informacji nowemu lekarzowi.
 - Kartoteka zawiera dane podstawowe (z wagą i chipem), podsumowanie stanu zdrowia, notatki, dietę i przyjmowane leki.

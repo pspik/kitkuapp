@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 0.43.2 — 08.12.2026
+- Kartoteka PDF: nowa sekcja „Do zrobienia” z niezrobionymi zadaniami z profilu (zaległe wyróżnione) i zaplanowanymi wizytami.
+
 ## 0.43.1 — 08.12.2026
 - Import: nowy wydruk Vetlab z kilkoma badaniami na jednej stronie jest czytany poprawnie.
 - Stosunek białko/kreatynina (UPC) ma właściwą nazwę i normę dla gatunku podaną pod wynikiem (kot < 0,6, pies < 0,3).

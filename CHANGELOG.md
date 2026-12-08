@@ -1,5 +1,11 @@
 # Historia zmian KitkuApp
 
+## 0.44.0 — 08.12.2026
+- Wyniki: pod wykresem stosunku białko/kreatynina (UPC) są przedziały interpretacji – osobno dla kota (zakres wątpliwy 0,2–0,4) i psa (0,2–0,5).
+- Import zapamiętuje wyjaśnienia pod wynikiem z wydruku laboratorium (np. przedziały T4, ocena współczynnika K). Pokazują się pod wykresem danego parametru.
+- Norma podana samodzielnie pod wynikiem (np. „>24” przy stosunku Na/K) jest teraz odczytywana.
+- Nagłówek kolejnej strony wydruku nie trafia już do wyników.
+
 ## 0.43.3 — 08.12.2026
 - Wykres T4 całkowitej u kota: zakres wątpliwy to teraz 2,5–4,0 µg/dl.
 - Pod wykresem jest pełna interpretacja wyniku według laboratorium (od < 1,0 do > 4,0 µg/dl).

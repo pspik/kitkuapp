@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 0.45.0 — 08.12.2026
+- Aplikacja jest mniejsza i szybciej się uruchamia – kod jest teraz optymalizowany przy budowaniu wersji sklepowej.
+
 ## 0.44.0 — 08.12.2026
 - Wyniki: pod wykresem stosunku białko/kreatynina (UPC) są przedziały interpretacji – osobno dla kota (zakres wątpliwy 0,2–0,4) i psa (0,2–0,5).
 - Import zapamiętuje wyjaśnienia pod wynikiem z wydruku laboratorium (np. przedziały T4, ocena współczynnika K). Pokazują się pod wykresem danego parametru.

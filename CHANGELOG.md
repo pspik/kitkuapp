@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 0.45.1 — 08.12.2026
+- Dalsze zmniejszenie aplikacji dzięki dodatkowej optymalizacji kodu i zasobów.
+
 ## 0.45.0 — 08.12.2026
 - Aplikacja jest mniejsza i szybciej się uruchamia – kod jest teraz optymalizowany przy budowaniu wersji sklepowej.
 

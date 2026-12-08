@@ -1,5 +1,9 @@
 # Historia zmian KitkuApp
 
+## 0.43.3 — 08.12.2026
+- Wykres T4 całkowitej u kota: zakres wątpliwy to teraz 2,5–4,0 µg/dl.
+- Pod wykresem jest pełna interpretacja wyniku według laboratorium (od < 1,0 do > 4,0 µg/dl).
+
 ## 0.43.2 — 08.12.2026
 - Kartoteka PDF: nowa sekcja „Do zrobienia” z niezrobionymi zadaniami z profilu (zaległe wyróżnione) i zaplanowanymi wizytami.
 

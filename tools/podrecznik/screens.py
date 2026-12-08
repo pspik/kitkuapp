@@ -254,7 +254,7 @@ S.append(("leki", "Leki", "Leki podawane każdemu zwierzakowi, pogrupowane wedł
  <div class="card"{T(4)}><div class="row"><div class="grow"><div class="b">Gastricaid</div><div class="mut">zostało 22,5 ml · 4,5 ml/dzień</div></div><span class="pill over">5 dni</span></div><div class="mut sm">wystarczy do 28.11.2026</div><div class="bar"><i style="width:22%;background:#C2410C"></i></div><div class="mut sm" style="margin-top:6px">Wspólny zapas: Mruczek, Pestka</div></div>
  <h2>Historia leczenia</h2><div class="card"><div class="row"><div class="grow"><div class="b">Prednicortone</div><div class="mut sm">01.06–30.06.2026</div></div><span{T(7)}>✎</span></div></div>
 </div><div style="position:relative"><span class="fab" style="bottom:20px"{T(5)}>+ Dodaj lek</span></div>''', "Leki"), [
- (1, "Na górze zawsze widać, czyje leki oglądasz: zdjęcie, imię, gatunek i wiek. Niżej wybierasz innego zwierzaka. Wybór jest wspólny z Wykresami i zapamiętany; po przewinięciu imię zostaje przypięte u góry ekranu."),
+ (1, "Na górze zawsze widać, czyje leki oglądasz: zdjęcie, imię, gatunek i wiek. Niżej wybierasz innego zwierzaka. Wybór jest wspólny z Wynikami i zapamiętany; po przewinięciu imię zostaje przypięte u góry ekranu."),
  (2, "Ołówek: <b>edycja leku</b> (godzina, dawka, co ile dni, okres, zapas)."),
  (3, "<b>Zakończ podawanie</b> – lek przechodzi do historii leczenia."),
  (4, "<b>Zapasy</b>: ile zostało i na ile dni wystarczy, liczone ze wszystkich zwierzaków dostających ten lek. Dotknij, aby wpisać nową ilość po zakupie. Przy 7 dniach i mniej pojawi się alert na Pulpicie."),
@@ -291,8 +291,8 @@ def xy(i, v): return 20 + i * (W - 40) / 5, H - 20 - (v - 1.0) / 1.6 * (H - 40)
 poly = " ".join(f"{x:.0f},{y:.0f}" for x, y in (xy(i, v) for i, v in pts))
 band_top = xy(0, 2.0)[1]; band_bot = xy(0, 0.8 if False else 1.0)[1]
 circles = "".join(f'<circle cx="{xy(i,v)[0]:.0f}" cy="{xy(i,v)[1]:.0f}" r="4" fill="{"#C2410C" if v > 2.0 else "#0F6B5C"}"/>' for i, v in pts)
-S.append(("wykresy", "Wykresy", "Zmiany wyników w czasie – z zaznaczoną normą.", page(f'''
-<div class="pad"><div class="h1">Wykresy</div>
+S.append(("wykresy", "Wyniki", "Wykresy wyników w czasie – z zaznaczoną normą – oraz opisy badań obrazowych.", page(f'''
+<div class="pad"><div class="h1">Wyniki</div>
  <div{T(1)}>{petcard("Mruczek", "kot · 9 lat")}{petchips("Mruczek")}</div>
  <h2>Poza normą</h2>
  <div{T(5)}><div class="mut sm b" style="margin:4px 0 6px">BIOCHEMIA KRWI</div>
@@ -301,6 +301,7 @@ S.append(("wykresy", "Wykresy", "Zmiany wyników w czasie – z zaznaczoną norm
  <div style="display:flex;gap:6px;flex-wrap:wrap"><span class="chip">Ciśnienie skurczowe ↑</span><span class="chip">Wymioty ↑</span></div></div>
  <div class="btn o" style="display:block;text-align:center;margin-top:10px"{T(6)}>Wszystkie parametry (38) – szukaj</div>
  <div class="btn o" style="display:block;text-align:center;margin-top:8px">Badanie moczu – szachownica wyników opisowych</div>
+ <div class="btn o" style="display:block;text-align:center;margin-top:8px"{T(9)}>Wyniki badań obrazowych</div>
  <h2>Ostatnio oglądany</h2>
  <div class="card"{T(7)}><div class="row"><div class="grow"><div class="b">Kreatynina ↑</div><div class="mut sm">ostatni wynik 2,3 mg/dl · 02.11.2026</div></div><span class="tb">›</span></div></div>
  <div class="mut sm b" style="margin:16px 0 6px">PO WYBRANIU PARAMETRU</div>
@@ -313,7 +314,7 @@ S.append(("wykresy", "Wykresy", "Zmiany wyników w czasie – z zaznaczoną norm
   <div class="row mut sm" style="justify-content:space-between;padding:0 16px"><span>wszystko</span><span>3 mies.</span></div></div>
  <h2>Pomiary</h2>
  <div class="card"><table><tr><td>02.11.2026</td><td class="hi" style="text-align:right">2,3</td></tr><tr><td>14.06.2026</td><td class="hi" style="text-align:right">2,1</td></tr><tr><td>18.11.2025</td><td style="text-align:right">1,8</td></tr></table></div>
-</div>''', "Wykresy"), [
+</div>''', "Wyniki"), [
  (1, "Wizytówka wybranego zwierzaka i wybór innego – wspólny z kartą Leki i zapamiętany. Po przewinięciu imię zostaje przypięte u góry ekranu."),
  (2, "Nazwa parametru – dotknij, aby wybrać inny. Strzałka ↑/↓ oznacza ostatni wynik poza normą."),
  (3, "Strzałki ‹ › przechodzą do poprzedniego / następnego parametru z tej samej grupy (np. kolejne wyniki biochemii)."),
@@ -321,6 +322,7 @@ S.append(("wykresy", "Wykresy", "Zmiany wyników w czasie – z zaznaczoną norm
  (8, "Suwak przybliża wykres – od wszystkich pomiarów do 3 miesięcy. Domyślnie widać ostatnie 3 lata; „↺ Domyślny widok” wraca do tego ustawienia."),
  (5, "<b>Poza normą</b> – parametry z ostatnim wynikiem poza normą, w sekcjach jak badania (pod nimi przypięte gwiazdką). Kał, biegunka i wymioty są tu tylko wtedy, gdy nieprawidłowość była w ostatnich 2 tygodniach. Dotknięcie otwiera wykres parametru."),
  (6, "<b>Wszystkie parametry</b> – lista z wyszukiwarką (działa też na inne nazwy, np. „hematokryt” → HCT), pogrupowana jak badania (sekcje na początku zwinięte), z ostatnią wartością. Gwiazdka ☆ przypina parametr. Ten sam parametr z różnych laboratoriów jest na jednym wykresie. Pod spodem „Badanie moczu – szachownica”: wyniki opisowe bez norm (barwa, przejrzystość, pasek, osad) jako kolorowe pola w kolejnych badaniach – od „brak” do „liczne !”. Dotknięcie pola pokazuje oryginalny zapis."),
+ (9, "<b>Wyniki badań obrazowych</b> – USG, RTG, tomografia i echo serca od najnowszych, pogrupowane latami, z wnioskami z opisu (✓ przy opisach oznaczonych „Wynik OK”). Dotknięcie otwiera wpis. Pomiary nerek z opisów USG nie tworzą wykresów."),
  (7, "<b>Ostatnio oglądany</b> parametr tego zwierzaka – jednym dotknięciem wracasz do jego wykresu. Widok wykresu pokazuje tylko ten parametr; „← Lista parametrów” wraca do listy. Pomiary domowe dodajesz w profilu zwierzaka (Pomiary domowe – szybki wpis). Gdy ten sam parametr z innego laboratorium tworzy osobny wykres, przycisk „Połącz z innym parametrem…” pod listą pomiarów dołącza go do właściwego (z przelicznikiem, jeśli jednostki się różnią). W pomiarach domowych jest też „Mocz (razy/dzień)” – słupki z liczbą oddań moczu w każdym dniu (z przycisku „+ Mocz”), bez normy."),
 ]))
 

@@ -34,7 +34,7 @@ table{width:100%;border-collapse:collapse;font-size:13px}td{padding:7px 0;border
 .dlg{background:#fff;border-radius:26px;padding:22px 20px}
 .dlg .t{font-size:22px;margin-bottom:10px}
 """
-TABS = [("⌂", "Pulpit"), ("♥", "Zwierzaki"), ("⟋", "Wykresy"), ("✚", "Leki"), ("▦", "Kalendarz"), ("⇪", "Dane")]
+TABS = [("⌂", "Pulpit"), ("♥", "Zwierzaki"), ("⟋", "Wyniki"), ("✚", "Leki"), ("▦", "Kalendarz"), ("⇪", "Dane")]
 def nav(active):
     return '<div class="nav">' + "".join(f'<div class="{"a" if l == active else ""}" data-tab="{l}"><span>{i}</span>{l}</div>' for i, l in TABS) + "</div>"
 def page(body, active=None):

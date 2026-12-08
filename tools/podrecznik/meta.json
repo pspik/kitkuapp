@@ -513,7 +513,7 @@
   "steps": [
    [
     1,
-    "Na górze zawsze widać, czyje leki oglądasz: zdjęcie, imię, gatunek i wiek. Niżej wybierasz innego zwierzaka. Wybór jest wspólny z Wykresami i zapamiętany; po przewinięciu imię zostaje przypięte u góry ekranu."
+    "Na górze zawsze widać, czyje leki oglądasz: zdjęcie, imię, gatunek i wiek. Niżej wybierasz innego zwierzaka. Wybór jest wspólny z Wynikami i zapamiętany; po przewinięciu imię zostaje przypięte u góry ekranu."
    ],
    [
     2,
@@ -589,41 +589,45 @@
  },
  {
   "slug": "wykresy",
-  "title": "Wykresy",
-  "intro": "Zmiany wyników w czasie – z zaznaczoną normą.",
-  "h": 1162,
+  "title": "Wyniki",
+  "intro": "Wykresy wyników w czasie – z zaznaczoną normą – oraz opisy badań obrazowych.",
+  "h": 1208,
   "taps": {
    "1": [
     5.13,
-    6.45
+    6.21
    ],
    "5": [
     5.13,
-    21.17
+    20.36
    ],
    "6": [
     5.13,
-    31.33
+    30.13
+   ],
+   "9": [
+    5.13,
+    37.75
    ],
    "7": [
     5.13,
-    43.12
+    45.28
    ],
    "3": [
     8.46,
-    54.91
+    56.62
    ],
    "2": [
     17.86,
-    54.56
+    56.29
    ],
    "4": [
     8.46,
-    58.0
+    59.6
    ],
    "8": [
     8.46,
-    74.78
+    75.75
    ]
   },
   "steps": [
@@ -654,6 +658,10 @@
    [
     6,
     "<b>Wszystkie parametry</b> – lista z wyszukiwarką (działa też na inne nazwy, np. „hematokryt” → HCT), pogrupowana jak badania (sekcje na początku zwinięte), z ostatnią wartością. Gwiazdka ☆ przypina parametr. Ten sam parametr z różnych laboratoriów jest na jednym wykresie. Pod spodem „Badanie moczu – szachownica”: wyniki opisowe bez norm (barwa, przejrzystość, pasek, osad) jako kolorowe pola w kolejnych badaniach – od „brak” do „liczne !”. Dotknięcie pola pokazuje oryginalny zapis."
+   ],
+   [
+    9,
+    "<b>Wyniki badań obrazowych</b> – USG, RTG, tomografia i echo serca od najnowszych, pogrupowane latami, z wnioskami z opisu (✓ przy opisach oznaczonych „Wynik OK”). Dotknięcie otwiera wpis. Pomiary nerek z opisów USG nie tworzą wykresów."
    ],
    [
     7,

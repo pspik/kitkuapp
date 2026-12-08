@@ -1,5 +1,11 @@
 # Historia zmian KitkuApp
 
+## 0.43.0 — 08.12.2026
+- Karta „Wykresy” nazywa się teraz „Wyniki”.
+- Nowy przycisk „Wyniki badań obrazowych”: USG, RTG, tomografia i echo serca od najnowszych, z wnioskami z opisu. Dotknięcie otwiera wpis.
+- Ciśnienie skurczowe nie powtarza się w Pomiarach domowych – domowe odczyty są na wspólnym wykresie, oznaczone fioletową kropką.
+- Pomiary nerek z opisów USG nie tworzą już wykresów (zostają w opisie badania).
+
 ## 0.42.0 — 08.12.2026
 - Opisy badań (USG, echo serca, RTG, TK, stomatologia) można oznaczyć polem „Wynik OK” – przy imporcie i w edycji wpisu.
 - Tak oznaczony opis jest w Stanie zdrowia liczony jako w normie, bez przypadkowego fragmentu opisu wśród nieprawidłowości.

@@ -1,5 +1,9 @@
 # Historia zmian KitkuApp
 
+## 0.46.0 — 09.12.2026
+- Import: opisowy rozmaz krwi (np. z Vetlab) jest zapisywany jako pełny opis – z barwieniem, oceną krwinek, wzorem białokrwinkowym i komentarzem. Procenty z rozmazu nie tworzą osobnych wykresów.
+- Wyniki → Wszystkie parametry: na końcu sekcji morfologii jest pozycja „Rozmazy krwi”. Otwiera listę opisów od najnowszych. Dotknięcie rozwija cały opis, „Otwórz wpis” prowadzi do badania.
+
 ## 0.45.1 — 08.12.2026
 - Dalsze zmniejszenie aplikacji dzięki dodatkowej optymalizacji kodu i zasobów.
 

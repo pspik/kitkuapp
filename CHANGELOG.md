@@ -1,5 +1,10 @@
 # Historia zmian KitkuApp
 
+## 0.47.0 — 12.12.2026
+- Profil zwierzaka: sekcja „Pomiary domowe” (wcześniej „Pomiary domowe – szybki wpis”) jest teraz na górze, nad Stanem zdrowia.
+- Nowa opcja „Ustaw kolejność i widoczność sekcji…” pod sekcjami profilu. Strzałki zmieniają kolejność, a pole wyboru ukrywa nieużywane sekcje.
+- Ustawienie dotyczy wszystkich zwierzaków na tym telefonie. Nie zmienia danych ani widoku u współopiekunów.
+
 ## 0.46.0 — 09.12.2026
 - Import: opisowy rozmaz krwi (np. z Vetlab) jest zapisywany jako pełny opis – z barwieniem, oceną krwinek, wzorem białokrwinkowym i komentarzem. Procenty z rozmazu nie tworzą osobnych wykresów.
 - Wyniki → Wszystkie parametry: na końcu sekcji morfologii jest pozycja „Rozmazy krwi”. Otwiera listę opisów od najnowszych. Dotknięcie rozwija cały opis, „Otwórz wpis” prowadzi do badania.

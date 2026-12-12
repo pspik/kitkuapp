@@ -103,63 +103,67 @@
   "slug": "profil",
   "title": "Profil zwierzaka",
   "intro": "Najważniejsze informacje o zdrowiu jednego zwierzaka.",
-  "h": 2542,
+  "h": 2566,
   "taps": {
    "1": [
     93.05,
-    1.89
+    1.87
    ],
    "14": [
     5.13,
-    10.35
-   ],
-   "2": [
-    5.13,
-    13.93
-   ],
-   "3": [
-    5.13,
-    20.54
-   ],
-   "9": [
-    83.65,
-    24.69
-   ],
-   "11": [
-    5.13,
-    39.02
-   ],
-   "10": [
-    6.15,
-    51.06
+    10.25
    ],
    "12": [
     5.13,
-    53.78
+    13.8
    ],
    "13": [
     8.46,
-    57.59
+    17.58
+   ],
+   "2": [
+    5.13,
+    27.86
+   ],
+   "3": [
+    5.13,
+    34.41
+   ],
+   "9": [
+    83.65,
+    38.52
+   ],
+   "11": [
+    5.13,
+    52.73
+   ],
+   "10": [
+    6.15,
+    64.65
    ],
    "4": [
     85.45,
-    66.82
+    66.19
    ],
    "6": [
     6.15,
-    72.15
+    71.47
    ],
    "7": [
     75.27,
-    73.7
+    73.01
    ],
    "8": [
     80.85,
-    83.34
+    82.56
    ],
    "5": [
     8.46,
-    89.06
+    88.23
+   ],
+   "15": [
+    3.59,
+    97.12
    ]
   },
   "steps": [
@@ -168,12 +172,16 @@
     "Ołówek otwiera <b>edycję danych</b> zwierzaka (imię, gatunek, data urodzenia, zdjęcie…) i usuwanie. Po przewinięciu profilu imię zwierzaka zostaje przypięte u góry ekranu."
    ],
    [
+    15,
+    "<b>Ustaw kolejność i widoczność sekcji…</b> (pod sekcjami profilu) – strzałkami zmieniasz kolejność sekcji (Pomiary domowe, Stan zdrowia, Objawy gastryczne, Dieta, Fizjoterapia, Do zrobienia, Terminy badań), polem wyboru ukrywasz te, których nie używasz. Ustawienie dotyczy wszystkich zwierzaków na tym telefonie i nie zmienia nic u współopiekunów."
+   ],
+   [
     14,
     "<b>Eksportuj kartotekę do PDF</b> – plik dla nowego lekarza: dane podstawowe (z wagą i chipem), podsumowanie stanu zdrowia, notatki, dieta (obecna i zakończone w ostatnich 6 miesiącach), przyjmowane leki z porami i dawkami, zadania do zrobienia i zaplanowane wizyty, a z ostatnich 30 dni – kuweta (liczba wypróżnień, odstępy, skala bristolska, krew i śluz, mocz) i objawy gastryczne z datami. Wybierasz miejsce zapisu, potem możesz plik wysłać (e-mail, komunikator) albo otworzyć."
    ],
    [
     12,
-    "<b>Pomiary domowe – szybki wpis</b> (domyślnie zwinięta – dotknij nagłówka): „+ Kał” otwiera krótki formularz (godzina ustawiona na teraz, typ w skali bristolskiej, krew/śluz); „+ Mocz” dolicza kolejne oddanie moczu w danym dniu, z opcją Cofnij. Przyciski pomiarów (oddechy, ciśnienie, tętno, waga, ocena bólu) otwierają okno z datą i wartością; FCEAI/CCECAI – także formularz opiekuna. FIBDAI (kot) i CIBDAI (pies) to formularze bez wyników badań: 6 pytań po 0–3 pkt (aktywność, apetyt, wymioty, konsystencja i częstość kału, utrata masy), z podpowiedziami z wpisów kału, wymiotów i wagi. Wymioty i biegunkę zapisujesz w Objawach gastrycznych. Sekcje profilu (poza „Do zrobienia” i „Terminami badań”) zwijasz strzałką ▾/▸ przy nagłówku; aplikacja pamięta to osobno dla każdego zwierzaka."
+    "<b>Pomiary domowe</b> (domyślnie zwinięta – dotknij nagłówka): „+ Kał” otwiera krótki formularz (godzina ustawiona na teraz, typ w skali bristolskiej, krew/śluz); „+ Mocz” dolicza kolejne oddanie moczu w danym dniu, z opcją Cofnij. Przyciski pomiarów (oddechy, ciśnienie, tętno, waga, ocena bólu) otwierają okno z datą i wartością; FCEAI/CCECAI – także formularz opiekuna. FIBDAI (kot) i CIBDAI (pies) to formularze bez wyników badań: 6 pytań po 0–3 pkt (aktywność, apetyt, wymioty, konsystencja i częstość kału, utrata masy), z podpowiedziami z wpisów kału, wymiotów i wagi. Wymioty i biegunkę zapisujesz w Objawach gastrycznych. Sekcje profilu (poza „Do zrobienia” i „Terminami badań”) zwijasz strzałką ▾/▸ przy nagłówku; aplikacja pamięta to osobno dla każdego zwierzaka."
    ],
    [
     13,

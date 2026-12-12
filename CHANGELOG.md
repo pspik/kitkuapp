@@ -263,7 +263,7 @@
 - Nowy pomiar domowy: kał w skali bristolskiej (1–7, norma 3–4) z krótkim opisem typów. Biegunka dodaje ocenę 7, a przy kilku wynikach jednego dnia wykres pokazuje ten najdalszy od normy.
 - Leki z historii leczenia można edytować, a dodatkowe informacje w objawach gastrycznych same się aktualizują.
 
-## 0.25.0 — 28.11.2026
+## 0.25.0 — 28.11.2026 (na prośbę użytkownika)
 - Nowa sekcja **Objawy gastryczne** w profilu zwierzaka (pod dietą): zapis biegunki lub wymiotów z datą, liczbą razy w ciągu dnia i komentarzem.
 - Kafelki „od ostatniej biegunki” i „od ostatnich wymiotów” pokazują, ile dni minęło od objawu.
 - Przy zapisie aplikacja dopisuje odstęp od poprzedniego takiego objawu oraz zmiany leków z ostatnich 2 tygodni i diety z ostatniego miesiąca.
@@ -465,7 +465,7 @@
 - Psy obok kotów, z typowymi wartościami tętna, oddechów i ciśnienia dla psa.
 - Przypomnienia jednorazowe z zaleceń w wypisie (np. „powtórzyć USG za miesiąc”) i po wynikach poza normą.
 
-## 0.8.0 — 17.11.2026
+## 0.8.0 — 17.11.2026 (na prośbę użytkownika)
 - Zdjęcia zwierząt z przesuwaniem i kadrowaniem.
 - Ciśnienie skurczowe, rozkurczowe i tętno w pomiarach domowych i z wypisów.
 
@@ -477,7 +477,7 @@
 - Nowa nazwa: KitkuApp, przycisk „Postaw kotkom karmę”.
 - Przypomnienie o echu serca (co 24 miesiące) i własne przypomnienia.
 
-## 0.5 — 17.11.2026
+## 0.5 — 17.11.2026 (na prośbę użytkownika)
 - Odczyt skanów PDF i zdjęć wypisów (rozpoznawanie tekstu w telefonie).
 - Pomiary domowe: oddechy w spoczynku, biegunka, wymioty; zwijane kategorie wykresów.
 - Zakładka Dane z importem i kopią zapasową, dzwonek do ustawień przypomnień, do 6 zwierzaków widocznych bez przewijania.

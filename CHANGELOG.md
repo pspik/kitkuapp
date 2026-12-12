@@ -1,5 +1,15 @@
 # Historia zmian KitkuApp
 
+## 0.48.0 — 12.12.2026
+- Profil zwierzaka: nowa sekcja „Objawy behawioralne”, domyślnie pod Objawami gastrycznymi.
+- Kot: mocz i kał poza kuwetą, znakowanie moczem, wylizywanie / wygryzanie, epizody falującej skóry, nocne miauczenie.
+- Pies: lizanie łap, drapanie się, potrząsanie głową, załatwianie się w domu, nocny niepokój, wycie przy rozłące.
+- Kafelek otwiera krótki formularz: data i godzina oraz szczegóły zależne od rodzaju (miejsce, czas trwania, wyzwalacz, okolica ciała) i notatka.
+- Pod kafelkami: zdarzenia z ostatnich 14 dni, liczba z 30 dni i ostatnie wpisy z historią.
+- Ocena świądu 0–10 (u kota lizanie i drapanie osobno) trafia na wykres jako pomiar domowy.
+- „Rodzaje…” ukrywa nieobserwowane zdarzenia. Sekcję można też przesunąć lub ukryć w ustawieniach sekcji profilu.
+- Kartoteka PDF zawiera objawy behawioralne z ostatnich 30 dni.
+
 ## 0.47.0 — 12.12.2026
 - Profil zwierzaka: sekcja „Pomiary domowe” (wcześniej „Pomiary domowe – szybki wpis”) jest teraz na górze, nad Stanem zdrowia.
 - Nowa opcja „Ustaw kolejność i widoczność sekcji…” pod sekcjami profilu. Strzałki zmieniają kolejność, a pole wyboru ukrywa nieużywane sekcje.

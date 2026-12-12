@@ -343,7 +343,7 @@
 - Przesunięcie profilu w lewo lub w prawo przechodzi do kolejnego zwierzaka.
 - Kategorie badań przy dodawaniu wpisu pogrupowane (krew i mocz, obrazowe, wizyty) i zajmują mniej miejsca.
 
-## 0.17.0 — 23.11.2026
+## 0.17.0 — 23.11.2026 (na prośbę użytkownika)
 - Ręczny wpis: osobne pola Opis i Zalecenia (zalecenia tworzą przypomnienia), wyniki wpisywane wierszami – z podpowiedzią parametru, jednostką, normą i strzałką poza normą. Badanie z wynikami wymaga co najmniej jednego wyniku. Wyniki trafiają na wykresy i do stanu zdrowia.
 - Nowa kategoria: Fizjoterapia (opis zabiegów i zalecenia).
 - Stan zdrowia: dotknięcie pozycji otwiera badanie, przy wartościach poza normą widać normę, a zalecenia typu „kontrola za 12 miesięcy” nie są liczone jako problem.

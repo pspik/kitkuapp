@@ -1,6 +1,6 @@
 # Historia zmian KitkuApp
 
-## 0.48.0 — 12.12.2026
+## 0.48.0 — 12.12.2026 (na prośbę użytkownika)
 - Profil zwierzaka: nowa sekcja „Objawy behawioralne”, domyślnie pod Objawami gastrycznymi.
 - Kot: mocz i kał poza kuwetą, znakowanie moczem, wylizywanie / wygryzanie, epizody falującej skóry, nocne miauczenie.
 - Pies: lizanie łap, drapanie się, potrząsanie głową, załatwianie się w domu, nocny niepokój, wycie przy rozłące.
@@ -10,7 +10,7 @@
 - „Rodzaje…” ukrywa nieobserwowane zdarzenia. Sekcję można też przesunąć lub ukryć w ustawieniach sekcji profilu.
 - Kartoteka PDF zawiera objawy behawioralne z ostatnich 30 dni.
 
-## 0.47.0 — 12.12.2026
+## 0.47.0 — 12.12.2026 (na prośbę użytkownika)
 - Profil zwierzaka: sekcja „Pomiary domowe” (wcześniej „Pomiary domowe – szybki wpis”) jest teraz na górze, nad Stanem zdrowia.
 - Nowa opcja „Ustaw kolejność i widoczność sekcji…” pod sekcjami profilu. Strzałki zmieniają kolejność, a pole wyboru ukrywa nieużywane sekcje.
 - Ustawienie dotyczy wszystkich zwierzaków na tym telefonie. Nie zmienia danych ani widoku u współopiekunów.
@@ -44,7 +44,7 @@
 - Wyniki biochemii pod „Uwagami” trafiają do wyników, a nie do interpretacji.
 - Data badania jest brana z „Daty przyjęcia materiału”. Podpisy wykonujących badanie nie trafiają już do interpretacji ani do pola lekarza.
 
-## 0.43.0 — 08.12.2026
+## 0.43.0 — 08.12.2026 (na prośbę użytkownika)
 - Karta „Wykresy” nazywa się teraz „Wyniki”.
 - Nowy przycisk „Wyniki badań obrazowych”: USG, RTG, tomografia i echo serca od najnowszych, z wnioskami z opisu. Dotknięcie otwiera wpis.
 - Ciśnienie skurczowe nie powtarza się w Pomiarach domowych – domowe odczyty są na wspólnym wykresie, oznaczone fioletową kropką.
@@ -67,7 +67,7 @@
 - Tryb współpracy: nagłówek pliku innej osoby to teraz „Plik współopiekuna”.
 - Import: usunięta zbędna ramka z opisem wyboru plików PDF.
 
-## 0.40.0 — 07.12.2026
+## 0.40.0 — 07.12.2026 (na prośbę użytkownika)
 - Wykresy: pomiary domowe (waga, oddechy, ciśnienie, tętno, ocena bólu, formularze FCEAI/FIBDAI wypełnione samodzielnie) mają fioletowe kropki. Wyniki od weterynarza i wpisy z wizyt są zielone. Pod wykresem z oboma rodzajami jest legenda.
 - Pomiar domowy poza normą ma kolor odchylenia i fioletową obwódkę.
 - Pod przyciskami pomiarów domowych jest informacja o oznaczeniu na wykresach.
@@ -77,7 +77,7 @@
 ## 0.39.1 — 07.12.2026
 - Wykresy: parametry w sekcjach wyników znów są ułożone alfabetycznie. Morfologia zostaje w kolejności wydruku analizatora.
 
-## 0.39.0 — 07.12.2026
+## 0.39.0 — 07.12.2026 (na prośbę użytkownika)
 - Wykresy: nowa szachownica badania moczu. Pokazuje wyniki opisowe bez norm: barwę, przejrzystość, pasek (krew, ketony, glukoza…) i osad (bakterie, kryształy, nabłonki, wałeczki, śluz).
 - Każde pole ma kolor poziomu: brak, śladowe, nieliczne, umiarkowane, liczne (z „!”). Różne zapisy laboratoriów („-”, „neg.”, „0–3 w pw”, „+2”, „nieliczne”) są sprowadzone do tej samej skali.
 - Kryształy mają literę rodzaju (S – struwity, Sz – szczawiany, M – moczany). Dotknięcie pola pokazuje oryginalny zapis i otwiera wpis. Przełącznik „Tylko z odchyleniami” zostawia parametry z wynikiem od „nieliczne” w górę.
@@ -147,7 +147,7 @@
 - Folder z wynikami: kilka identycznych kopii tego samego pliku w różnych podfolderach jest rozpoznawanych jako plik już zaimportowany.
 - Pliki, w których wszystkie wizyty są już w historii, nie trafiają na listę importu. Pliki odrzucone lub usunięte z listy nie wracają przy kolejnym sprawdzeniu folderu.
 
-## 0.36.0 — 06.12.2026
+## 0.36.0 — 06.12.2026 (na prośbę użytkownika)
 - Wpisy z pliku: przycisk „Otwórz plik ↗” przy źródle otwiera oryginalny PDF lub zdjęcie z folderu z wynikami. Przy kilku plikach o tej samej nazwie aplikacja pyta raz i zapamiętuje wybór.
 - Folder z wynikami: widać nazwę folderu, liczbę plików i godzinę ostatniego sprawdzenia. Po sprawdzeniu pojawia się podsumowanie: ile plików jest już w historii, ile nowych.
 - Pliki są rozpoznawane po nazwie i rozmiarze. Nowy wynik zapisany pod starą nazwą nie jest już pomijany, a przeniesienie plików do innego folderu niczego nie dubluje.
@@ -156,7 +156,7 @@
 ## 0.35.1 — 06.12.2026
 - Profil: przycisk „+1 Mocz” nazywa się teraz „+ Mocz” i ma krótki opis: dotknięcie od razu dolicza jedno oddanie moczu dziś, z możliwością cofnięcia.
 
-## 0.35.0 — 05.12.2026
+## 0.35.0 — 05.12.2026 (na prośbę użytkownika)
 - Pomiary domowe: nowe formularze FIBDAI (kot) i CIBDAI (pies) do oceny aktywności nieswoistego zapalenia jelit przez opiekuna, bez wyników badań.
 - 6 pytań po 0–3 pkt: aktywność, apetyt, wymioty, konsystencja kału, częstość oddawania kału i utrata masy ciała. Wynik: 0–3 objawy nieistotne klinicznie, 4–5 łagodny, 6–8 umiarkowany, 9 i więcej ciężki przebieg.
 - Podpowiedzi z danych z ostatnich 3 tygodni: wymioty, skala bristolska, krew/śluz i liczba wypróżnień dziennie z wpisów „+ Kał”, utrata masy od poprzedniego formularza. W CCECAI aplikacja podpowiada teraz też częstość oddawania kału.
@@ -165,7 +165,7 @@
 - Profil: dotknięcie numeru chipa kopiuje go do schowka.
 - Pulpit i lista zwierzaków: „Zaległe” tylko po terminie. Zadania i badania z terminem w najbliższych dniach mają żółty znacznik „Wkrótce”.
 
-## 0.34.1 — 05.12.2026
+## 0.34.1 — 05.12.2026 (na prośbę użytkownika)
 - Profil: pola „+ Kał” i „+1 Mocz” mają zawsze tę samą wysokość.
 - Historia objawów gastrycznych: sekcje Wymioty i Biegunka są domyślnie zwinięte – dotknij nagłówka, aby je rozwinąć.
 
@@ -173,13 +173,13 @@
 - Wykresy: przy liczbach komórek (WBC, NEU, LYM, MON, EOS, BAS, PLT, RBC, retikulocyty) jednostka „g/l” zapisana małą literą jest traktowana jak G/l (10⁹/l), więc wyniki z różnych laboratoriów trafiają na jeden wykres.
 - Nowy przycisk „Połącz z innym parametrem…” pod listą pomiarów: dołącza wykres do właściwego parametru, także z przelicznikiem (× 1000, ÷ 1000). Kolejne wyniki trafiają już na wspólny wykres, a połączenie można rozłączyć.
 
-## 0.33.0 — 05.12.2026
+## 0.33.0 — 05.12.2026 (na prośbę użytkownika)
 - Tryb współpracy (Dane): wspólne dane z innymi opiekunami przez folder na dysku. Każda osoba ma własny plik – aplikacja zapisuje do niego tylko Twoje zmiany, a pliki współpracowników tylko czyta i scala.
 - Pliki współpracowników są wczytywane przy otwarciu, przy powrocie do aplikacji, co 15 minut i po „Odśwież teraz”. Przy zmianie tego samego wpisu zostaje nowsza wersja.
 - Wykresy: nowy pomiar domowy „Mocz (razy/dzień)” – słupki z liczbą oddań moczu w każdym dniu.
 - Profil zwierzaka: przycisk „Odstępy i dziennik” nazywa się teraz „Statystyki”. Sekcja „Wykresy” ma trzy opcje: „Kał (odstęp w h)”, „Kał (skala Bristolska)” i „Mocz”.
 
-## 0.32.0 — 04.12.2026
+## 0.32.0 — 04.12.2026 (na prośbę użytkownika)
 - Kał i mocz: dotknięcie karty z porównaniem miesięcy pokazuje średni odstęp dla wszystkich 30-dniowych okresów od początku zapisów.
 - Dziennik kuwety nie jest już ograniczony do 14 dni – „Pokaż wcześniejsze dni” dokłada kolejne.
 - Wykresy: „Witamina B12” i „B12” (oraz warianty nazwy kwasu foliowego) to jeden parametr; jednostki G/l, 10⁹/l i 10³/µl (oraz T/l, 10¹²/l, 10⁶/µl) są traktowane jako te same.
@@ -187,13 +187,13 @@
 - Wyniki wizyty pokazują domyślnie wszystkie pozycje; przycisk „Ukryj prawidłowe” zostawia tylko te poza normą.
 - Dotknięcie punktu na wykresie otwiera wpis (wizytę), z którego pochodzi wynik.
 
-## 0.31.6 — 03.12.2026
+## 0.31.6 — 03.12.2026 (na prośbę użytkownika)
 - Kalendarz i kalendarz objawów gastrycznych nie pokazują już kropek wpisów kału i moczu (ani oceny kału) – zostają biegunka i wymioty.
 
-## 0.31.5 — 03.12.2026
+## 0.31.5 — 03.12.2026 (na prośbę użytkownika)
 - Karta Leki nie pokazuje już historii diet – zakończone diety są w profilu zwierzaka (Dieta → archiwum diet).
 
-## 0.31.4 — 03.12.2026
+## 0.31.4 — 03.12.2026 (na prośbę użytkownika)
 - Wpisy kału i moczu nie pojawiają się już w „Ostatnich wpisach” na Pulpicie ani w historii profilu – są w dzienniku kuwety (Kał i mocz) i na wykresach.
 
 ## 0.31.3 — 03.12.2026
@@ -206,57 +206,57 @@
 ## 0.31.1 — 03.12.2026
 - Nowa kolejność przycisków w dolnym menu: Pulpit, Zwierzaki, Wykresy, Leki, Kalendarz, Dane.
 
-## 0.31.0 — 03.12.2026
+## 0.31.0 — 03.12.2026 (na prośbę użytkownika)
 - Wykresy: na górze parametry poza normą pogrupowane w sekcje, pod nimi „Wszystkie parametry” i skrót do ostatnio oglądanego parametru danego zwierzaka. Dotknięcie parametru otwiera sam jego wykres; „← Lista parametrów” wraca.
 - „Wszystkie parametry” otwierają się ze zwiniętymi sekcjami. Kał, biegunka i wymioty są „poza normą” tylko przy nieprawidłowości w ostatnich 2 tygodniach.
 - Szybki wpis (kał, mocz, pomiary domowe) przeniesiony do profilu zwierzaka jako zwijana sekcja; pomiary domowe dodaje się w małym oknie. Wymioty i biegunka – w Objawach gastrycznych.
 - Profil: nowa kolejność sekcji (stan zdrowia, objawy gastryczne, szybki wpis, dieta, fizjoterapia, do zrobienia, terminy, historia). Sekcje można zwijać – aplikacja pamięta to dla każdego zwierzaka.
 - Wizyta zaplanowana (data w przyszłości): formularz pokazuje tylko zwierzaka, datę i zaplanowane badania; opis, zalecenia i wyniki uzupełnia się po wizycie.
 
-## 0.30.4 — 02.12.2026
+## 0.30.4 — 02.12.2026 (na prośbę użytkownika)
 - Dziennik kuwety: przy każdym wpisie kału widać, ile czasu minęło od poprzedniego wypróżnienia.
 
-## 0.30.3 — 01.12.2026
+## 0.30.3 — 01.12.2026 (na prośbę użytkownika)
 - Pod przyciskami „+ Kał” i „+1 Mocz” linki zamienione na przyciski: „Odstępy i dziennik” oraz „Inny dzień”.
 - Kalendarz objawów gastrycznych: wyraźniej rozróżnione kolory – biegunka ceglasta, wymioty żółte.
 - Historia objawów gastrycznych pokazuje osobno wymioty i biegunkę.
 
-## 0.30.2 — 01.12.2026
+## 0.30.2 — 01.12.2026 (poprawka po opinii od użytkownika)
 - Kał i mocz: kafelki „Od ostatniego wypróżnienia” i „Średni odstęp” mają równą wysokość.
 - Do średniego odstępu między wypróżnieniami wlicza się pierwsza biegunka danego dnia (kolejne biegunki tego dnia nadal są pomijane).
 
-## 0.30.1 — 01.12.2026
+## 0.30.1 — 01.12.2026 (na prośbę użytkownika)
 - Kał i mocz: średni odstęp między wypróżnieniami porównany dla ostatnich 30 dni, poprzednich 30 dni i jeszcze wcześniejszych, ze strzałkami trendu.
 - Wykres kału można przesuwać wstecz przeciąganiem i powiększać suwakiem (od całej historii do 7 dni), jak wykresy wyników.
 
-## 0.30.0 — 01.12.2026
+## 0.30.0 — 01.12.2026 (na prośbę użytkownika)
 - Import zapisów kału, moczu, wymiotów i biegunki z pliku CSV albo Excel (.xlsx) – w zakładce Dane, z krótkim opisem wymaganego układu pliku.
 - Przed zapisem widać podsumowanie i uwagi do nieczytelnych wierszy, a imiona z pliku przypisujesz do zwierzaków. Wpisy już zapisane są pomijane, a cały import można cofnąć.
 - Kał można zapisać bez godziny (np. z importu) – takie wpisy nie wchodzą do liczenia odstępów.
 
-## 0.29.1 — 01.12.2026
+## 0.29.1 — 01.12.2026 (poprawka po opinii od użytkownika)
 - Poprawka: gdy aplikacja była otwarta przez północ, nadal traktowała poprzedni dzień jako „dziś” (domyślna data wpisów, licznik moczu, dziennik kuwety). Teraz data zmienia się sama.
 
-## 0.29.0 — 01.12.2026
+## 0.29.0 — 01.12.2026 (na prośbę użytkownika)
 - Kolejność zwierzaków ustawiasz sam w panelu Zwierzaki („Zmień kolejność”). Pulpit, Wykresy, Leki i przesuwanie profili trzymają się tej kolejności, a nie liczby badań do zrobienia.
 - W profilu zwierzaka po przewinięciu imię zostaje przypięte u góry ekranu.
 - Mocz: każde dotknięcie „+1 Mocz” dolicza kolejne oddanie w danym dniu, bez godziny. Liczbę z dowolnego dnia można poprawić.
 - Kał i mocz można dopisać na inny dzień niż dzisiejszy („Inny dzień…”).
 - Na wykresie wagi wyniki z zaimportowanych wypisów są lekko wyszarzone.
 
-## 0.28.0 — 30.11.2026
+## 0.28.0 — 30.11.2026 (na prośbę użytkownika)
 - Pomiary domowe są teraz na górze Wykresów, z szybkim wpisem: „+ Kał” (godzina, typ w skali bristolskiej, krew lub śluz) i „+1 Mocz” jednym dotknięciem.
 - Nowy ekran Kał i mocz: czas od ostatniego wypróżnienia, średni odstęp z 14 dni (bez biegunek) w porównaniu z poprzednimi 14 dniami, ostrzeżenie przy wydłużających się odstępach, wykres i dziennik dni.
 - Kał typu 7 zapisuje się też jako biegunka w objawach gastrycznych.
 - W Wykresach i Lekach na górze zawsze widać imię i zdjęcie wybranego zwierzaka, także po przewinięciu. Wybór jest wspólny dla obu kart i nie wraca już do pierwszego zwierzaka.
 
-## 0.27.0 — 29.11.2026
+## 0.27.0 — 29.11.2026 (na prośbę użytkownika)
 - Nowe pomiary domowe: FCEAI u kotów i CCECAI u psów – wskaźniki aktywności przewlekłej enteropatii. Tło wykresu pokazuje stopień aktywności choroby.
 - Wynik można wpisać od lekarza albo policzyć samodzielnie w formularzu z 9 pytaniami o ostatnie 3 tygodnie.
 - Formularz podpowiada odpowiedzi z danych zwierzaka: wymioty i ocenę kału z ostatnich 3 tygodni, utratę masy od poprzedniego formularza oraz wyniki krwi nie starsze niż 3 miesiące.
 - Ocena opiekuna ma na wykresie pustą kropkę; zapisane odpowiedzi można poprawić z poziomu wpisu.
 
-## 0.26.0 — 29.11.2026
+## 0.26.0 — 29.11.2026 (na prośbę użytkownika)
 - Objawy gastryczne: w profilu widać naraz ostatnie wymioty i ostatnią biegunkę, a kalendarz pokazuje, którego dnia co się działo.
 - Rodzaje wymiotów: piana, trawa, po jedzeniu, przetrawione jedzenie, kłak albo inne (wpisywane ręcznie).
 - Kolejne wymioty lub biegunka z tego samego dnia trafiają do wspólnego wpisu, np. „Wymioty: 2 razy (piana, kłak)”.
@@ -269,19 +269,19 @@
 - Przy zapisie aplikacja dopisuje odstęp od poprzedniego takiego objawu oraz zmiany leków z ostatnich 2 tygodni i diety z ostatniego miesiąca.
 - Objawy trafiają do historii wpisów i na wykres w Pomiarach domowych; w profilu widać ostatni objaw, starsze są w historii objawów.
 
-## 0.24.1 — 28.11.2026
+## 0.24.1 — 28.11.2026 (na prośbę użytkownika)
 - Do zrobienia: dotknięcie zadania pozwala zmienić jego opis i termin (zmianę można cofnąć).
 
-## 0.24.0 — 28.11.2026
+## 0.24.0 — 28.11.2026 (na prośbę użytkownika)
 - Profil: nowa sekcja „Do zrobienia” – zadania i przypomnienia konkretnego zwierzaka (np. „USG nerek pod koniec grudnia”), dodawane przyciskiem „+ Zadanie”, odhaczane po wykonaniu. Nie zmieniają terminów badań.
 - Terminy badań: dotknięcie badania pozwala ustawić, co ile badać tego zwierzaka (np. tarczyca co 6 miesięcy) albo wyłączyć badanie („nie dotyczy”). Stąd też „Pokaż w historii” i „Dodaj wpis”.
 - Zaplanowana wizyta jest widoczna przy każdym badaniu, które obejmuje – także gdy jego termin jeszcze nie minął.
 - Badanie: dotknięcie wyniku liczbowego (np. kreatyniny) otwiera jego wykres; edycja wyniku – ołówkiem.
 
-## 0.23.0 — 26.11.2026
+## 0.23.0 — 26.11.2026 (na prośbę użytkownika)
 - Ocena bólu kota: zamiast ekranu z ilustracjami wpisujesz w Wykresach wynik od 0 do 10 z aplikacji Feline Grimace Scale. Od 4/10 wynik jest poza normą.
 
-## 0.22.2 — 25.11.2026
+## 0.22.2 — 25.11.2026 (na prośbę użytkownika)
 - Profil: w sekcji Fizjoterapia, nad zabiegami, jest pole „Opis przypadku” – działa jak „Moje notatki”: można je edytować, nie trafia do historii.
 
 ## 0.22.1 — 25.11.2026
@@ -291,14 +291,14 @@
 - Pulpit: przy zaległym przypomnieniu jest przycisk „Przesuń” – przypomni ponownie za 1, 2, 3 albo 6 miesięcy. Każdy zaległy termin można przesunąć raz; nowy wpis z tym badaniem liczy termin od nowa.
 - Przesunięty termin jest oznaczony w profilu zwierzaka i w opisie przypomnienia.
 
-## 0.21.2 — 25.11.2026
+## 0.21.2 — 25.11.2026 (poprawka po opinii od użytkownika)
 - Ocena bólu otwiera się jako zwykły ekran aplikacji – przycisk „Zapisz” jest zawsze nad dolnym paskiem i nie chowa się pod przyciskami telefonu.
 - Skrót „Oceń ból z mimiki pyszczka” w profilu kota i w Wykresach.
 
-## 0.21.1 — 25.11.2026
+## 0.21.1 — 25.11.2026 (poprawka po opinii od użytkownika)
 - Ocena bólu: ekran mieści się nad paskiem nawigacji telefonu – przycisk „Zapisz” jest zawsze dostępny; krótszy komunikat o progu bólu.
 
-## 0.21.0 — 25.11.2026
+## 0.21.0 — 25.11.2026 (na prośbę użytkownika)
 - Nowy pomiar domowy dla kotów: „Ocena bólu (mimika)” według Feline Grimace Scale – 5 cech pyszczka (uszy, oczy, pyszczek, wąsy, głowa) z ilustracjami 0 / 1 / 2.
 - Cechę, której nie widać, można pominąć (najwyżej 2) – wynik przeliczy się do skali 0–10.
 - Wynik trafia na wykres; od 4/10 jest poza normą, a aplikacja przypomina o kontakcie z lekarzem weterynarii.
@@ -306,7 +306,7 @@
 ## 0.20.2 — 25.11.2026
 - O aplikacji: pod linkiem do listy zmian jest link do podręcznika użytkownika.
 
-## 0.20.1 — 24.11.2026
+## 0.20.1 — 24.11.2026 (na prośbę użytkownika)
 - Wykresy: „Dodaj pomiar” jest teraz nad listą wcześniejszych pomiarów.
 - Pomiary domowe: usunięte ciśnienie rozkurczowe (u kotów ocenia się głównie skurczowe). Wartości rozkurczowe z wypisów nadal są na wykresach.
 
@@ -330,13 +330,13 @@
 - „Wszystkie parametry” – lista z wyszukiwarką (także po innych nazwach, np. „hematokryt”), pogrupowana jak badania, z ostatnią wartością.
 - Ten sam parametr z różnych laboratoriów (np. HCT i Hematokryt, PLT i Płytki krwi) oraz nazwy rozbite przy odczycie PDF trafiają na jeden wykres.
 
-## 0.18.2 — 24.11.2026
+## 0.18.2 — 24.11.2026 (na prośbę użytkownika)
 - Profil: „Archiwum diet” i „Historia fizjoterapii” przeniesione pod karty – przycisk dodawania w nagłówku nie łamie się już na wąskich ekranach.
 
 ## 0.18.1 — 23.11.2026
 - Poprawka: po przesunięciu profilu na innego zwierzaka „Terminy badań” pokazywały daty poprzednio oglądanego zwierzaka.
 
-## 0.18.0 — 23.11.2026
+## 0.18.0 — 23.11.2026 (na prośbę użytkownika)
 - Wizyta z datą w przyszłości wymaga tylko tytułu. Gdy termin minie, jest wyróżniona w historii i na Pulpicie z prośbą o wyniki – „Uzupełnij” albo „Dodaj skan” (skan z tego dnia uzupełni ten wpis).
 - Dieta: w profilu tylko trwające diety, zakończone w „Archiwum diet”. „Zakończ dietę” od razu przenosi ją do archiwum.
 - Fizjoterapia przeniesiona z kategorii badań do profilu zwierzaka – sekcja pod dietą, z własną historią.
@@ -350,7 +350,7 @@
 - Wybór zwierzaka ze zdjęciem i kolorem zwierzaka w tle (kalendarz, leki, wykresy, wpisy).
 - Leki: sekcja „Historia diet” nad historią leczenia.
 
-## 0.16.0 — 23.11.2026
+## 0.16.0 — 23.11.2026 (na prośbę użytkownika)
 - Profil zwierzaka: sekcja „Dieta” (nazwa, od–do lub na stałe, reakcja na dietę). Po zakończeniu dieta przechodzi do historii.
 - Wyszukiwanie w historii zwierzaka – w tytułach i opisach wpisów, na bieżąco podczas pisania.
 - Historia podzielona na roczniki – kreska z rokiem na granicy lat.
@@ -370,7 +370,7 @@
 - Wyniki opisowe (glukoza, ketony, krew, bilirubina, bakterie, wałeczki, nabłonki, liczne kryształy) oznaczane jako nieprawidłowe, z normą słowną obok. Białko z paska u kota – tylko informacyjnie.
 - Nieprawidłowe wyniki moczu trafiają do podsumowania stanu zdrowia.
 
-## 0.14.0 — 22.11.2026
+## 0.14.0 — 22.11.2026 (na prośbę użytkownika)
 - Ciemny motyw: przełącznik w zakładce Dane (sekcja „Wygląd”). Domyślnie aplikacja dopasowuje się do ustawień telefonu.
 
 ## 0.13.1 — 22.11.2026

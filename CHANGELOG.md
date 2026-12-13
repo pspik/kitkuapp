@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 0.48.3 — 13.12.2026 (poprawka po opinii od użytkownika)
+- Okna formularzy (np. dodawanie leku, przypomnienia, objawu): komunikat o brakującym lub błędnym polu pojawia się teraz na samym formularzu, w czerwonej ramce u góry. Wcześniej był za oknem i nie dało się go przeczytać.
+
 ## 0.48.2 — 13.12.2026
 - Dane → O aplikacji: większy nagłówek. „Podręcznik użytkownika” i „Polityka prywatności” są obok siebie, w jednej linii.
 - Nowy opis aplikacji – o kotach i psach – z linkiem do oceny w sklepie Google Play.

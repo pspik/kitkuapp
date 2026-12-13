@@ -1,6 +1,6 @@
 # Historia zmian KitkuApp
 
-## 0.48.1 — 13.12.2026 (na prośbę użytkownika)
+## 0.48.1 — 13.12.2026
 - Objawy behawioralne: nowy kafelek „Inne…” do wpisania własnego objawu (np. agresja wobec drugiego kota), z czasem trwania i notatką.
 - Wpisane wcześniej własne objawy są podpowiadane przy kolejnym zapisie.
 

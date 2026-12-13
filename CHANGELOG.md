@@ -1,5 +1,10 @@
 # Historia zmian KitkuApp
 
+## 0.48.2 — 13.12.2026
+- Dane → O aplikacji: większy nagłówek. „Podręcznik użytkownika” i „Polityka prywatności” są obok siebie, w jednej linii.
+- Nowy opis aplikacji – o kotach i psach – z linkiem do oceny w sklepie Google Play.
+- Pod przyciskiem wsparcia: adres do uwag i pomysłów (kitkuapp@gmail.com, dotknięcie otwiera pocztę) oraz liczba ulepszeń aplikacji po uwagach użytkowników.
+
 ## 0.48.1 — 13.12.2026 (na prośbę użytkownika)
 - Objawy behawioralne: nowy kafelek „Inne…” do wpisania własnego objawu (np. agresja wobec drugiego kota), z czasem trwania i notatką.
 - Wpisane wcześniej własne objawy są podpowiadane przy kolejnym zapisie.

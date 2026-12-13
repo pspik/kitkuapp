@@ -1,5 +1,9 @@
 # Historia zmian KitkuApp
 
+## 0.48.1 — 13.12.2026 (na prośbę użytkownika)
+- Objawy behawioralne: nowy kafelek „Inne…” do wpisania własnego objawu (np. agresja wobec drugiego kota), z czasem trwania i notatką.
+- Wpisane wcześniej własne objawy są podpowiadane przy kolejnym zapisie.
+
 ## 0.48.0 — 12.12.2026 (na prośbę użytkownika)
 - Profil zwierzaka: nowa sekcja „Objawy behawioralne”, domyślnie pod Objawami gastrycznymi.
 - Kot: mocz i kał poza kuwetą, znakowanie moczem, wylizywanie / wygryzanie, epizody falującej skóry, nocne miauczenie.

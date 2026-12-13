@@ -1,5 +1,9 @@
 # Historia zmian KitkuApp
 
+## 0.49.0 — 13.12.2026
+- Objawy behawioralne: kalendarz miesiąca jak przy objawach gastrycznych – kolorowe kropki rodzajów, legenda, dotknięcie dnia pokazuje zdarzenia z godziną i szczegółami.
+- Historia objawów behawioralnych podzielona na rodzaje, ze zwijanymi sekcjami (domyślnie zwinięte).
+
 ## 0.48.3 — 13.12.2026 (poprawka po opinii od użytkownika)
 - Okna formularzy (np. dodawanie leku, przypomnienia, objawu): komunikat o brakującym lub błędnym polu pojawia się teraz na samym formularzu, w czerwonej ramce u góry. Wcześniej był za oknem i nie dało się go przeczytać.
 

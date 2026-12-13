@@ -1,5 +1,13 @@
 # Historia zmian KitkuApp
 
+## 0.50.0 — 14.12.2026
+- Objawy behawioralne: przycisk „+ Objaw” w nagłówku, jak w objawach gastrycznych. Otwiera listę wszystkich rodzajów; kafelki zostają jako skróty. Ukrywanie rodzajów jest pod sekcją.
+- Godzinę objawu wybiera się zegarem, tak jak przy kale i lekach.
+- Profil: wszystkie sekcje są domyślnie rozwinięte. Zwijać można teraz także „Do zrobienia” i „Terminy badań”.
+- Dane: ekran podzielony na grupy – Import, Kopia i współpraca, Wygląd, O aplikacji – z jednakowymi nagłówkami.
+- Po zapisie objawu, kału, pomiaru, oceny świądu, zadania i formularza FCEAI/FIBDAI można go cofnąć („Cofnij” w komunikacie).
+- Formularze w oknach podświetlają na czerwono pole z błędem (np. brak nazwy leku, niezaznaczona godzina). Podświetlenie znika po poprawieniu pola.
+
 ## 0.49.0 — 13.12.2026
 - Objawy behawioralne: kalendarz miesiąca jak przy objawach gastrycznych – kolorowe kropki rodzajów, legenda, dotknięcie dnia pokazuje zdarzenia z godziną i szczegółami.
 - Historia objawów behawioralnych podzielona na rodzaje, ze zwijanymi sekcjami (domyślnie zwinięte).

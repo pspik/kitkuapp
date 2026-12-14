@@ -49,14 +49,14 @@ def catcard(n, sub1, sub2, pill, cls, l, c, tap="", ptap=""):
     return f'''<div class="card" style="padding:14px"{tap}><div class="row"><div class="grow"><div class="b" style="font-size:18px">{n}</div><div class="mut">{sub1}</div><div class="mut">{sub2}</div><div style="margin-top:8px"><span class="pill {cls}">{pill}</span></div></div>
 <div style="width:96px;height:96px;border-radius:16px;background:{c};color:#fff;display:flex;align-items:center;justify-content:center;font-size:40px;font-weight:600"{ptap}>{l}</div></div></div>'''
 S.append(("zwierzaki", "Zwierzaki", "Lista wszystkich zwierzaków – najpierw te, które pilnie potrzebują badań.", page(f'''
-<div class="pad"><div class="row"><div class="h1 grow">Zwierzaki</div><span class="btn"{T(3)}>+ Dodaj zwierzaka</span></div>
+<div class="pad"><div class="row"><div class="h1 grow">Zwierzaki</div><span class="btn"{T(3)}>+ Zwierzak</span></div>
  {catcard("Mruczek", "8 lat 6 mies. · ur. 05.2018", "europejski · samiec kastrowany · rudy", "2 do zrobienia", "over", *M, T(1), T(2))}
  {catcard("Pestka", "4 lata · ur. 2022", "syberyjska · samica · szylkretowa", "1 do zrobienia", "over", *P)}
  {catcard("Luna", "2 lata 3 mies. · ur. 08.2024", "pies · beagle · samica", "Aktualne", "ok", *L)}
 </div>''', "Zwierzaki"), [
  (1, "Dotknij zwierzaka, aby otworzyć jego <b>profil</b> z podsumowaniem zdrowia, dietą, terminami i historią. Kolejność ustawiasz sam: „Zmień kolejność” i strzałki ▲▼. Obowiązuje ona we wszystkich panelach."),
  (2, "Dotknij zdjęcia, aby <b>wgrać i wykadrować</b> nowe."),
- (3, "<b>+ Dodaj zwierzaka</b>: gatunek (kot albo pies), imię, data urodzenia (dokładna lub przybliżona), rasa, umaszczenie, waga, chip. Dla psa aplikacja stosuje psie normy i przypomnienia."),
+ (3, "<b>+ Zwierzak</b>: gatunek (kot albo pies), imię, data urodzenia (dokładna lub przybliżona), rasa, umaszczenie, waga, chip. Dla psa aplikacja stosuje psie normy i przypomnienia."),
 ]))
 
 # 3. Profil – góra
@@ -111,7 +111,7 @@ S.append(("profil", "Profil zwierzaka", "Najważniejsze informacje o zdrowiu jed
  <div class="tb" style="margin:8px 4px 0"{T(15)}>Ustaw kolejność i widoczność sekcji…</div>''', "Zwierzaki"), [
  (1, "Ołówek otwiera <b>edycję danych</b> zwierzaka (imię, gatunek, data urodzenia, zdjęcie…) i usuwanie. Po przewinięciu profilu imię zwierzaka zostaje przypięte u góry ekranu."),
  (15, "<b>Ustaw kolejność i widoczność sekcji…</b> (pod sekcjami profilu) – strzałkami zmieniasz kolejność sekcji (Pomiary domowe, Stan zdrowia, Objawy gastryczne, Objawy behawioralne, Dieta, Fizjoterapia, Do zrobienia, Terminy badań), polem wyboru ukrywasz te, których nie używasz. Ustawienie dotyczy wszystkich zwierzaków na tym telefonie i nie zmienia nic u współopiekunów."),
- (16, "<b>Objawy behawioralne</b> – kafelki zdarzeń: dotknięcie otwiera krótki formularz (data i godzina ustawione na teraz, szczegóły zależne od rodzaju – miejsce, czas trwania, wyzwalacz, okolica ciała – i notatka; wszystko poza datą opcjonalne). Pod kafelkami: kalendarz miesiąca (kropki w kolorach rodzajów, dotknięcie dnia pokazuje zdarzenia), liczba zdarzeń z 30 dni, „Ocena świądu” (0–10, u kota osobno lizanie i drapanie, u psa skala PVAS – wynik na wykresie w Pomiarach domowych) i ostatnie zdarzenia. Kafelek „Inne…” pozwala wpisać własny objaw – wcześniej wpisane są podpowiadane. „+ Objaw” w nagłówku otwiera listę wszystkich rodzajów; kafelki to szybkie skróty. „Rodzaje objawów na kafelkach…” (pod sekcją) ukrywa nieobserwowane. Po zapisie można go cofnąć. Pies ma własny zestaw: lizanie łap, drapanie się, potrząsanie głową, załatwianie się w domu, nocny niepokój, wycie przy rozłące."),
+ (16, "<b>Objawy behawioralne</b> – kafelki zdarzeń: dotknięcie otwiera krótki formularz (data i godzina ustawione na teraz, szczegóły zależne od rodzaju – miejsce, czas trwania, wyzwalacz, okolica ciała – i notatka; wszystko poza datą opcjonalne). Na górze „Od ostatniego epizodu” z rodzajem objawu. Pod kafelkami: ostatnie zdarzenia, liczba zdarzeń z 30 dni, „Ocena świądu” (0–10, u kota osobno lizanie i drapanie, u psa skala PVAS – wynik na wykresie w Pomiarach domowych) i ostatnie zdarzenia. Kafelek „Inne…” pozwala wpisać własny objaw – wcześniej wpisane są podpowiadane. „+ Objaw” w nagłówku otwiera listę wszystkich rodzajów; kafelki to szybkie skróty. „Rodzaje objawów na kafelkach…” (pod sekcją) ukrywa nieobserwowane. Po zapisie można go cofnąć. Pies ma własny zestaw: lizanie łap, drapanie się, potrząsanie głową, załatwianie się w domu, nocny niepokój, wycie przy rozłące."),
  (14, "<b>Eksportuj kartotekę do PDF</b> – plik dla nowego lekarza: dane podstawowe (z wagą i chipem), podsumowanie stanu zdrowia, notatki, dieta (obecna i zakończone w ostatnich 6 miesiącach), przyjmowane leki z porami i dawkami, zadania do zrobienia i zaplanowane wizyty, a z ostatnich 30 dni – kuweta (liczba wypróżnień, odstępy, skala bristolska, krew i śluz, mocz) i objawy gastryczne z datami. Wybierasz miejsce zapisu, potem możesz plik wysłać (e-mail, komunikator) albo otworzyć."),
  (12, "<b>Pomiary domowe</b> (domyślnie zwinięta – dotknij nagłówka): „+ Kał” otwiera krótki formularz (godzina ustawiona na teraz, typ w skali bristolskiej, krew/śluz); „+ Mocz” dolicza kolejne oddanie moczu w danym dniu, z opcją Cofnij. Przyciski pomiarów (oddechy, ciśnienie, tętno, waga, ocena bólu) otwierają okno z datą i wartością; FCEAI/CCECAI – także formularz opiekuna. FIBDAI (kot) i CIBDAI (pies) to formularze bez wyników badań: 6 pytań po 0–3 pkt (aktywność, apetyt, wymioty, konsystencja i częstość kału, utrata masy), z podpowiedziami z wpisów kału, wymiotów i wagi. Wymioty i biegunkę zapisujesz w Objawach gastrycznych. Sekcje profilu (poza „Do zrobienia” i „Terminami badań”) zwijasz strzałką ▾/▸ przy nagłówku; aplikacja pamięta to osobno dla każdego zwierzaka."),
  (13, "Ekran <b>Statystyki</b>: czas od ostatniego wypróżnienia, średni odstęp z 14 dni (z biegunek liczy się tylko pierwsza danego dnia), porównanie miesięcy, ostrzeżenie, gdy odstępy się wydłużają, i dziennik dni z czasem od poprzedniego wypróżnienia. Sekcja <b>Wykresy</b> ma trzy opcje: „Kał (odstęp w h)”, „Kał (skala Bristolska)” i „Mocz” (liczba oddań dziennie). „Inny dzień” – wpis kału albo moczu z wcześniejszego dnia."),
@@ -185,7 +185,7 @@ S.append(("wpis", "Szczegóły wpisu", "Pełny opis wizyty lub badania: wyniki z
   <tr{T(3)}><td>Kreatynina</td><td class="hi" style="text-align:right">↑ 2,3 mg/dl<div class="mut sm" style="font-weight:400">0,8–2,0</div></td><td style="width:28px;text-align:right">📈</td></tr>
   <tr><td>SDMA</td><td class="hi" style="text-align:right">↑ 18 µg/dl<div class="mut sm" style="font-weight:400">0–14</div></td><td style="text-align:right">📈</td></tr>
   <tr><td>ALT</td><td style="text-align:right">62 U/l<div class="mut sm">10–100</div></td><td style="text-align:right">📈</td></tr></table>
-  <div class="tb" style="margin-top:8px"{T(4)}>+ Dodaj brakujący wynik</div></div>
+  <div class="tb" style="margin-top:8px"{T(4)}>+ Brakujący wynik</div></div>
  <h2>Interpretacja</h2><div class="card">Podwyższona kreatynina i SDMA – obraz zgodny z przewlekłą chorobą nerek (IRIS 2).</div>
  <h2>Przypomnienia jednorazowe <span class="tb"{T(5)}>Zmień</span></h2>
  <div class="card"><div class="b">Kontrola biochemii za 3 miesiące</div><div class="mut">Termin: 02.02.2027</div></div>
@@ -193,7 +193,7 @@ S.append(("wpis", "Szczegóły wpisu", "Pełny opis wizyty lub badania: wyniki z
  (1, "Ołówek: <b>edycja wpisu</b> (data, tytuł, opis, waga) albo usunięcie."),
  (2, "Przełącznik pokazuje <b>tylko wyniki poza normą</b> – przydatne przy długich panelach."),
  (3, "Dotknij wyniku liczbowego, aby otworzyć jego <b>wykres</b> w czasie (np. ze Stanu zdrowia → badanie → kreatynina). Ołówek przy wyniku – <b>poprawa</b> wartości, jednostki, normy."),
- (4, "<b>+ Dodaj brakujący wynik</b> – gdy import pominął jakiś parametr."),
+ (4, "<b>+ Brakujący wynik</b> – gdy import pominął jakiś parametr."),
  (5, "Przypomnienia wykryte w zaleceniach (np. „kontrola za 3 miesiące”). <b>Zmień</b> prowadzi do ich edycji."),
 ]))
 
@@ -259,12 +259,12 @@ S.append(("leki", "Leki", "Leki podawane każdemu zwierzakowi, pogrupowane wedł
  <h2>Zapasy – wszystkie zwierzaki <span class="mut sm">stan na 23.11.2026</span></h2>
  <div class="card"{T(4)}><div class="row"><div class="grow"><div class="b">Gastricaid</div><div class="mut">zostało 22,5 ml · 4,5 ml/dzień</div></div><span class="pill over">5 dni</span></div><div class="mut sm">wystarczy do 28.11.2026</div><div class="bar"><i style="width:22%;background:#C2410C"></i></div><div class="mut sm" style="margin-top:6px">Wspólny zapas: Mruczek, Pestka</div></div>
  <h2>Historia leczenia</h2><div class="card"><div class="row"><div class="grow"><div class="b">Prednicortone</div><div class="mut sm">01.06–30.06.2026</div></div><span{T(7)}>✎</span></div></div>
-</div><div style="position:relative"><span class="fab" style="bottom:20px"{T(5)}>+ Dodaj lek</span></div>''', "Leki"), [
+</div><div style="position:relative"><span class="fab" style="bottom:20px"{T(5)}>+ Lek</span></div>''', "Leki"), [
  (1, "Na górze zawsze widać, czyje leki oglądasz: zdjęcie, imię, gatunek i wiek. Niżej wybierasz innego zwierzaka. Wybór jest wspólny z Wynikami i zapamiętany; po przewinięciu imię zostaje przypięte u góry ekranu."),
  (2, "Ołówek: <b>edycja leku</b> (godzina, dawka, co ile dni, okres, zapas)."),
  (3, "<b>Zakończ podawanie</b> – lek przechodzi do historii leczenia."),
  (4, "<b>Zapasy</b>: ile zostało i na ile dni wystarczy, liczone ze wszystkich zwierzaków dostających ten lek. Dotknij, aby wpisać nową ilość po zakupie. Przy 7 dniach i mniej pojawi się alert na Pulpicie."),
- (5, "<b>+ Dodaj lek</b> otwiera okno nowego leku (następny obrazek)."),
+ (5, "<b>+ Lek</b> otwiera okno nowego leku (następny obrazek)."),
  (7, "Ołówek w <b>Historii leczenia</b> pozwala poprawić zakończony lek (nazwę, dawkę, daty podawania). Aplikacja od razu przelicza dodatkowe informacje w objawach gastrycznych."),
 ]))
 
@@ -340,11 +340,11 @@ S.append(("przypomnienia", "Przypomnienia", "Co ile miesięcy które badanie i k
   <div class="row" style="padding:10px 0;border-bottom:1px solid #EDF0EE"><div class="grow"><div class="b">Biochemia krwi</div><div class="mut sm">co 6 mies. · śledzone</div></div>✎</div>
   <div class="row" style="padding:10px 0;border-bottom:1px solid #EDF0EE"><div class="grow"><div class="b">USG jamy brzusznej</div><div class="mut sm">co 12 mies. · śledzone</div></div>✎</div>
   <div class="row" style="padding:10px 0"><div class="grow"><div class="b">Pomiar ciśnienia</div><div class="mut sm">co 6 mies. · śledzone</div></div>✎</div></div>
- <div class="tb" style="margin:6px 0"{T(2)}>+ Dodaj własne przypomnienie</div>
- <div class="hint">Częstotliwość badań zależy od zdrowia kota, zweryfikuj zalecenia ze swoim weterynarzem</div>
+ <div class="tb" style="margin:6px 0"{T(2)}>+ Własne przypomnienie</div>
+ <div class="hint">Częstotliwość badań zależy od zdrowia kota lub psa, zweryfikuj zalecenia ze swoim weterynarzem</div>
  <h2>Przypomnienia jednorazowe</h2>
  <div class="card"><div class="row"><div class="grow"><div class="b">Mruczek · Kontrola biochemii za 3 miesiące</div><div class="mut sm">02.02.2027</div></div><span class="tb"{T(3)}>⋮</span></div></div>
- <div class="tb"{T(4)}>+ Dodaj jednorazowe przypomnienie</div>
+ <div class="tb"{T(4)}>+ Jednorazowe przypomnienie</div>
  <h2>Kiedy przypominać</h2><div class="card"><div class="row"{T(5)}><span class="chip">W dniu terminu</span><span class="chip on">7 dni przed</span><span class="chip">30 dni przed</span></div></div>
 </div>''', "Pulpit"), [
  (1, "Dotknij badania, aby zmienić <b>częstotliwość</b>, nazwę, śledzenie albo je usunąć."),

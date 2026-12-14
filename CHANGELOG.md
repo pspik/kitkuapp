@@ -1,5 +1,12 @@
 # Historia zmian KitkuApp
 
+## 0.51.0 — 14.12.2026
+- Profil: jeden wspólny kalendarz objawów na końcu sekcji „Objawy behawioralne”. Objawy gastryczne są oznaczone kółkami, behawioralne – trójkątami w kolorze rodzaju. Dotknięcie dnia pokazuje wszystkie objawy z tego dnia. Gdy sekcja behawioralna jest ukryta, kalendarz jest pod objawami gastrycznymi.
+- Objawy behawioralne: nowe pole „Od ostatniego epizodu” (jak „Od ostatnich wymiotów”), pod nim rodzaj ostatniego objawu.
+- Kolejność w objawach behawioralnych: epizody i kafelki, ostatnie wpisy, ocena świądu, wspólny kalendarz.
+- Przyciski dodawania w jednym stylu: „+ Lek”, „+ Zwierzak”, „+ Wpis”, „+ Skan”, „+ Wynik”, „+ Własne przypomnienie”…
+- Ustawienia przypomnień: podpowiedź mówi o zdrowiu kota lub psa.
+
 ## 0.50.1 — 14.12.2026 (poprawka po opinii od użytkownika)
 - Profil: po rozwinięciu sekcji jej tytuł zostaje w miejscu (wcześniej przeskakiwał w dół).
 - Większe trójkąty ▸ / ▾ przy zwijanych sekcjach.

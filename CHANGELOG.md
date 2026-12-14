@@ -1,5 +1,9 @@
 # Historia zmian KitkuApp
 
+## 0.50.1 — 14.12.2026 (poprawka po opinii od użytkownika)
+- Profil: po rozwinięciu sekcji jej tytuł zostaje w miejscu (wcześniej przeskakiwał w dół).
+- Większe trójkąty ▸ / ▾ przy zwijanych sekcjach.
+
 ## 0.50.0 — 14.12.2026
 - Objawy behawioralne: przycisk „+ Objaw” w nagłówku, jak w objawach gastrycznych. Otwiera listę wszystkich rodzajów; kafelki zostają jako skróty. Ukrywanie rodzajów jest pod sekcją.
 - Godzinę objawu wybiera się zegarem, tak jak przy kale i lekach.

@@ -1,5 +1,13 @@
 # Historia zmian KitkuApp
 
+## 0.55.0 — 15.12.2026
+- Najbliższe do podania: godzina i „jutro, za…” nie łamią się już w kilku wierszach.
+- Zapis „wszystkie” tylko wtedy, gdy lek dostają wszystkie zwierzaki. W pozostałych przypadkach (także w powiadomieniu) są wymienione imiona.
+- Objawy gastryczne i behawioralne: dotknięcie objawu w profilu otwiera formularz do poprawki, z przyciskiem „Usuń”. Odstępy między epizodami przeliczają się same.
+- Ciemny motyw: przygaszone kolory szachownicy moczu.
+- Spójne nazwy w Wynikach: „Badania obrazowe”, „Badanie moczu – szachownica”, „wyniki” zamiast „pomiarów” przy parametrach.
+- Klikalne objawy mają strzałkę „›”, jak inne pozycje, które coś otwierają.
+
 ## 0.54.0 — 15.12.2026 (na prośbę użytkownika)
 - Leki: nowa karta „Najbliższe do podania” – najbliższa pora i leki wszystkich zwierzaków na tę godzinę.
 - Kartę można zwinąć, a listę pogrupować po zwierzakach albo po lekach.

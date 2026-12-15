@@ -1,5 +1,10 @@
 # Historia zmian KitkuApp
 
+## 0.52.0 — 15.12.2026 (na prośbę użytkownika)
+- Tryb pomocy: znak „?” w nagłówku każdej karty i profilu zwierzaka. Po jego dotknięciu przy elementach ekranu pojawiają się kółka „?”.
+- Dotknięcie kółka rozwija pod elementem krótkie objaśnienie, do czego służy sekcja lub przycisk.
+- „Gotowe” albo systemowe „wstecz” wyłącza tryb pomocy.
+
 ## 0.51.0 — 14.12.2026
 - Profil: jeden wspólny kalendarz objawów na końcu sekcji „Objawy behawioralne”. Objawy gastryczne są oznaczone kółkami, behawioralne – trójkątami w kolorze rodzaju. Dotknięcie dnia pokazuje wszystkie objawy z tego dnia. Gdy sekcja behawioralna jest ukryta, kalendarz jest pod objawami gastrycznymi.
 - Objawy behawioralne: nowe pole „Od ostatniego epizodu” (jak „Od ostatnich wymiotów”), pod nim rodzaj ostatniego objawu.

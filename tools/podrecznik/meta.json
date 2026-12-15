@@ -5,6 +5,10 @@
   "intro": "Pulpit to ekran startowy. Od razu widać, które zwierzaki wymagają uwagi i co trzeba zrobić.",
   "h": 844,
   "taps": {
+   "8": [
+    78.21,
+    4.74
+   ],
    "1": [
     90.52,
     5.04
@@ -62,6 +66,10 @@
    [
     7,
     "<b>Przesuń</b> – przypomni o zaległym badaniu ponownie za 1, 2, 3 albo 6 miesięcy. Każdy zaległy termin można przesunąć raz; nowy wpis z tym badaniem liczy termin od nowa."
+   ],
+   [
+    8,
+    "<b>?</b> włącza <b>tryb pomocy</b>. Przy elementach ekranu pojawiają się kółka „?”, a dotknięcie kółka pokazuje pod elementem krótkie objaśnienie. „Gotowe” albo „wstecz” wyłącza tryb. Znak „?” jest na każdej karcie i w profilu zwierzaka."
    ]
   ]
  },

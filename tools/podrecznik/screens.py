@@ -20,7 +20,7 @@ S = []
 # 1. Pulpit
 S.append(("pulpit", "Pulpit", "Pulpit to ekran startowy. Od razu widać, które zwierzaki wymagają uwagi i co trzeba zrobić.", page(f'''
 <div class="pad">
- <div class="row"><div class="h1 grow">KitkuApp</div><span class="tb" style="font-size:20px"{T(1)}>🔔</span></div>
+ <div class="row"><div class="h1 grow">KitkuApp</div><span style="width:30px;height:30px;border-radius:15px;border:1.5px solid #0F6B5C;color:#0F6B5C;font-weight:700;display:inline-flex;align-items:center;justify-content:center;margin-right:10px"{T(8)}>?</span><span class="tb" style="font-size:20px"{T(1)}>🔔</span></div>
  <div class="mut">poniedziałek, 23 listopada 2026</div>
  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px">
   <div class="card" style="padding:10px;margin:0"{T(2)}><div class="row">{AV(*M,22)}<span class="b">Mruczek</span></div><div class="mut sm" style="margin:4px 0">8 lat 6 mies.</div><span class="pill over">Zaległe: 2</span></div>
@@ -42,6 +42,7 @@ S.append(("pulpit", "Pulpit", "Pulpit to ekran startowy. Od razu widać, które 
  (5, "Alert o kończącym się leku prowadzi do karty <b>Leki</b>, gdzie uzupełnisz zapas."),
  (6, "<b>Zalecenie</b> otwiera wpis z wizyty, z którego pochodzi przypomnienie."),
  (7, "<b>Przesuń</b> – przypomni o zaległym badaniu ponownie za 1, 2, 3 albo 6 miesięcy. Każdy zaległy termin można przesunąć raz; nowy wpis z tym badaniem liczy termin od nowa."),
+ (8, "<b>?</b> włącza <b>tryb pomocy</b>. Przy elementach ekranu pojawiają się kółka „?”, a dotknięcie kółka pokazuje pod elementem krótkie objaśnienie. „Gotowe” albo „wstecz” wyłącza tryb. Znak „?” jest na każdej karcie i w profilu zwierzaka."),
 ]))
 
 # 2. Zwierzaki

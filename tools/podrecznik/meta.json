@@ -507,31 +507,35 @@
   "slug": "leki",
   "title": "Leki",
   "intro": "Leki podawane każdemu zwierzakowi, pogrupowane według godzin, i zapasy.",
-  "h": 899,
+  "h": 1069,
   "taps": {
+   "6": [
+    5.13,
+    7.02
+   ],
    "1": [
     5.13,
-    8.34
+    22.92
    ],
    "2": [
     83.74,
-    30.7
+    41.72
    ],
    "3": [
     91.28,
-    30.65
+    41.67
    ],
    "4": [
     5.13,
-    66.85
+    72.12
    ],
    "7": [
     90.15,
-    86.54
+    88.68
    ],
    "5": [
     77.09,
-    85.76
+    88.03
    ]
   },
   "steps": [
@@ -554,6 +558,10 @@
    [
     5,
     "<b>+ Lek</b> otwiera okno nowego leku (następny obrazek)."
+   ],
+   [
+    6,
+    "<b>Najbliższe do podania</b> – najbliższa pora i leki wszystkich zwierzaków na tę godzinę. Lista zwija się dotknięciem nagłówka, a przełącznik „zwierzaki | leki” grupuje ją po zwierzakach albo po lekach (wygodne przy szykowaniu jednego leku dla kilku kotów). Przełącznik w rogu włącza <b>powiadomienia o lekach</b> – jedno na każdą porę podawania, 5–30 minut wcześniej. Przycisk „Podane, zamknij” w powiadomieniu je zamyka."
    ],
    [
     7,

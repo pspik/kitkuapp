@@ -1,5 +1,12 @@
 # Historia zmian KitkuApp
 
+## 0.54.0 — 15.12.2026 (na prośbę użytkownika)
+- Leki: nowa karta „Najbliższe do podania” – najbliższa pora i leki wszystkich zwierzaków na tę godzinę.
+- Kartę można zwinąć, a listę pogrupować po zwierzakach albo po lekach.
+- Powiadomienia o lekach: jedno na każdą porę podawania, 5, 10, 15, 20 lub 30 minut wcześniej. Włączasz je przełącznikiem na karcie.
+- W powiadomieniu: lista leków z dawkami i imionami oraz przycisk „Podane, zamknij”. Dotknięcie otwiera kartę Leki.
+- Poprawiony opis objawów gastrycznych w trybie pomocy i w pustej sekcji (wymioty i biegunki).
+
 ## 0.53.0 — 15.12.2026 (na prośbę użytkownika)
 - Powitanie przy pierwszym uruchomieniu: cztery krótkie ekrany o tym, czym jest aplikacja, skąd biorą się dane, gdzie są przechowywane i jak włączyć pomoc. Na końcu przycisk „+ Zwierzak”.
 - Powitanie można obejrzeć ponownie: Dane → O aplikacji → „Pokaż powitanie”.

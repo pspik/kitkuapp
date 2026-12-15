@@ -1,5 +1,11 @@
 # Historia zmian KitkuApp
 
+## 0.53.0 — 15.12.2026 (na prośbę użytkownika)
+- Powitanie przy pierwszym uruchomieniu: cztery krótkie ekrany o tym, czym jest aplikacja, skąd biorą się dane, gdzie są przechowywane i jak włączyć pomoc. Na końcu przycisk „+ Zwierzak”.
+- Powitanie można obejrzeć ponownie: Dane → O aplikacji → „Pokaż powitanie”.
+- Puste sekcje (m.in. objawy, dieta, fizjoterapia, do zrobienia, stan zdrowia, historia, leki) pokazują krótką podpowiedź, do czego służą, i przycisk pierwszego wpisu. Podpowiedź znika po dodaniu danych.
+- Pulpit: przycisk trybu pomocy „?” stoi teraz przed „Postaw kotkom karmę”.
+
 ## 0.52.0 — 15.12.2026 (na prośbę użytkownika)
 - Tryb pomocy: znak „?” w nagłówku każdej karty i profilu zwierzaka. Po jego dotknięciu przy elementach ekranu pojawiają się kółka „?”.
 - Dotknięcie kółka rozwija pod elementem krótkie objaśnienie, do czego służy sekcja lub przycisk.

@@ -747,31 +747,31 @@
   "slug": "dane",
   "title": "Kopia, wygląd i informacje",
   "intro": "Dalsza część karty „Dane i ustawienia”.",
-  "h": 1225,
+  "h": 1240,
   "taps": {
    "1": [
     8.46,
-    17.8
+    17.58
    ],
    "2": [
     8.46,
-    21.55
+    21.29
    ],
    "4": [
     5.13,
-    27.92
+    27.58
    ],
    "3": [
     8.46,
-    59.84
+    59.11
    ],
    "5": [
     82.31,
-    73.31
+    72.42
    ],
    "6": [
     34.96,
-    83.76
+    82.74
    ]
   },
   "steps": [
@@ -797,7 +797,7 @@
    ],
    [
     6,
-    "Historia zmian aplikacji, podręcznik użytkownika i polityka prywatności. Niżej adres do uwag i pomysłów – dotknięcie otwiera pocztę."
+    "Historia zmian aplikacji, podręcznik użytkownika i polityka prywatności. „Pokaż powitanie” otwiera ponownie ekran powitalny z pierwszego uruchomienia. Niżej adres do uwag i pomysłów – dotknięcie otwiera pocztę."
    ]
   ]
  }

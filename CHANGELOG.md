@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 0.56.1 — 16.12.2026
+- Skala bristolska: biegunki (typ 7) liczone osobno – w podsumowaniu z 30 dni i jako czerwona część słupków tygodniowych, w tych samych kolorach co kropki na siatce dni.
+
 ## 0.56.0 — 16.12.2026 (na prośbę użytkownika)
 - Wyniki → Kał (skala bristolska): nowy, czytelny widok zamiast wykresu liniowego.
 - Widok „Dni”: siatka 14 dni × typy 1–7. Każde wypróżnienie to kropka w kolorze grupy (twardy, norma, luźny, biegunka), cyfra pokazuje, ile razy tego dnia.

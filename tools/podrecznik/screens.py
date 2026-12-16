@@ -279,7 +279,7 @@ S.append(("lek-okno", "Nowy lek", "Jeden lek można dodać od razu kilku zwierza
  <div class="lab">Godziny podawania</div><div style="display:flex;gap:6px;flex-wrap:wrap"{T(2)}><span class="chip on">✓ 08:00</span><span class="chip">20:00</span><span class="chip">+ Inna godzina</span></div>
  <div class="in" style="margin-top:10px"{T(3)}>Spir</div>
  <div class="mut sm" style="margin-top:6px">Leki już używane:</div><div style="margin-top:4px"><span class="chip">Spirulina · 0,5 g · zapas 80 g</span></div>
- <div class="row" style="margin-top:10px"><div class="in grow">0,5</div><span class="chip">szt</span><span class="chip">ml</span><span class="chip on">g</span></div>
+ <div class="in" style="margin-top:10px">0,5</div><div class="row" style="margin-top:6px;gap:6px"{T(6)}><span class="chip">szt</span><span class="chip">ml</span><span class="chip on">g</span><span class="chip">opisowa</span></div>
  <div class="mut sm" style="margin-top:4px">Leki dozowane pompką mają zwykle dawkę 1,5 ml, zweryfikuj przed wpisaniem.</div>
  <div class="row" style="margin-top:10px"{T(4)}><span>Podawaj co</span><div class="in" style="width:60px;padding:8px">1</div><span>dzień</span></div>
  <div class="row" style="margin-top:10px"{T(5)}><span style="font-size:18px">☑</span><span>Monitoruj zużycie</span></div>
@@ -292,6 +292,7 @@ S.append(("lek-okno", "Nowy lek", "Jeden lek można dodać od razu kilku zwierza
  (3, "Przy wpisywaniu nazwy pojawiają się <b>podpowiedzi</b> leków już używanych (także przy literówce). Wybranie podpowiedzi wpisuje dawkę, jednostkę i aktualny zapas."),
  (4, "<b>Podawaj co X dni</b> – np. odrobaczanie co 90 dni."),
  (5, "<b>Monitoruj zużycie</b> – wpisz posiadaną ilość, a aplikacja policzy, na ile dni wystarczy."),
+ (6, "<b>Jednostka dawki</b>: szt, ml albo g – wtedy dawka jest liczbą i można liczyć zapas. <b>Opisowa</b> pozwala wpisać dawkę słowami, np. „1/3 małej strzykawki” (bez monitorowania zużycia)."),
 ]))
 
 # 10. Wykresy

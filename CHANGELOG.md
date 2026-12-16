@@ -1,5 +1,10 @@
 # Historia zmian KitkuApp
 
+## 0.55.2 — 16.12.2026 (poprawka po opinii od użytkownika)
+- Leki: nowa jednostka dawki „opisowa” – dawkę można wpisać słowami, np. „1/3 małej strzykawki”.
+- Leki dodane w starszych wersjach z dawką opisową otwierają się w tym trybie, więc można poprawić np. literówkę.
+- Dawka opisowa nie pozwala monitorować zużycia – do tego potrzebna jest liczba i jednostka (szt, ml, g).
+
 ## 0.55.1 — 16.12.2026 (poprawka po opinii od użytkownika)
 - Kał: zapisany wpis można poprawić w całości, także godzinę. Dotknięcie wpisu w dzienniku kuwety (albo „Edytuj wpis” w szczegółach) otwiera formularz kału z przyciskiem „Usuń”.
 

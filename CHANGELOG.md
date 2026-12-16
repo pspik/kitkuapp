@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 0.55.1 — 16.12.2026 (poprawka po opinii od użytkownika)
+- Kał: zapisany wpis można poprawić w całości, także godzinę. Dotknięcie wpisu w dzienniku kuwety (albo „Edytuj wpis” w szczegółach) otwiera formularz kału z przyciskiem „Usuń”.
+
 ## 0.55.0 — 15.12.2026
 - Najbliższe do podania: godzina i „jutro, za…” nie łamią się już w kilku wierszach.
 - Zapis „wszystkie” tylko wtedy, gdy lek dostają wszystkie zwierzaki. W pozostałych przypadkach (także w powiadomieniu) są wymienione imiona.

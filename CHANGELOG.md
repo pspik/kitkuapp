@@ -1,5 +1,12 @@
 # Historia zmian KitkuApp
 
+## 0.56.0 — 16.12.2026 (na prośbę użytkownika)
+- Wyniki → Kał (skala bristolska): nowy, czytelny widok zamiast wykresu liniowego.
+- Widok „Dni”: siatka 14 dni × typy 1–7. Każde wypróżnienie to kropka w kolorze grupy (twardy, norma, luźny, biegunka), cyfra pokazuje, ile razy tego dnia.
+- Dotknięcie dnia pokazuje jego wpisy z godziną; dotknięcie wpisu otwiera formularz do poprawki.
+- Widok „Tygodnie”: słupki z liczbą wypróżnień i udziałem twardych, w normie i luźnych.
+- Na górze podsumowanie z ostatnich 30 dni.
+
 ## 0.55.2 — 16.12.2026 (poprawka po opinii od użytkownika)
 - Leki: nowa jednostka dawki „opisowa” – dawkę można wpisać słowami, np. „1/3 małej strzykawki”.
 - Leki dodane w starszych wersjach z dawką opisową otwierają się w tym trybie, więc można poprawić np. literówkę.

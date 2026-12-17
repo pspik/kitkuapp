@@ -1,5 +1,10 @@
 # Historia zmian KitkuApp
 
+## 0.56.2 — 17.12.2026 (poprawka po opinii od użytkownika)
+- Skala bristolska: podsumowanie w jednym wierszu (cztery kafelki z liczbą), w legendzie dopisany „luźny” przy kolorze pomarańczowym.
+- Ten sam widok skali bristolskiej (dni, tygodnie, podsumowanie) jest teraz w Statystykach kuwety w profilu zwierzaka.
+- Wyniki: przesunięcie palcem w lewo lub w prawo (poza obszarem wykresu) pokazuje ten sam parametr u następnego lub poprzedniego zwierzaka. Zwierzaki bez wyników dla tego parametru są pomijane.
+
 ## 0.56.1 — 16.12.2026
 - Skala bristolska: biegunki (typ 7) liczone osobno – w podsumowaniu z 30 dni i jako czerwona część słupków tygodniowych, w tych samych kolorach co kropki na siatce dni.
 

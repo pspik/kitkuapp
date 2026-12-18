@@ -1,5 +1,10 @@
 # Historia zmian KitkuApp
 
+## 0.57.0 — 18.12.2026 (na prośbę użytkownika)
+- Objawy gastryczne: nowy objaw „Zmiana apetytu” (brak apetytu, zmniejszony, zwiększony, wybredność lub inne) – z licznikiem dni, historią, kalendarzem, wykresem i informacją o zmianach leków i diety, tak jak wymioty i biegunka.
+- Leki: przycisk „+ Jednorazowo” zapisuje lek podany raz (nazwa, dawka, data i godzina). Wpis trafia od razu do historii leczenia z oznaczeniem „podanie jednorazowe”.
+- Kartoteka PDF: pod lekami nowa sekcja „Dodatkowe leki podane w ciągu tygodnia” z lekami podanymi jednorazowo.
+
 ## 0.56.2 — 17.12.2026 (poprawka po opinii od użytkownika)
 - Skala bristolska: podsumowanie w jednym wierszu (cztery kafelki z liczbą), w legendzie dopisany „luźny” przy kolorze pomarańczowym.
 - Ten sam widok skali bristolskiej (dni, tygodnie, podsumowanie) jest teraz w Statystykach kuwety w profilu zwierzaka.

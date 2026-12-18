@@ -225,7 +225,7 @@
    ],
    [
     9,
-    "<b>+ Objaw</b>: data (domyślnie dziś), biegunka lub wymioty (przy wymiotach także rodzaj: piana, trawa, po jedzeniu, przetrawione jedzenie, kłak lub inne), ile razy i komentarz. Kolejny taki objaw z tego samego dnia dopisuje się do wspólnego wpisu – rośnie liczba, a rodzaje są w nawiasie. Biegunka dodaje też ocenę kału 7 w skali bristolskiej. Aplikacja sama liczy dni od poprzedniego takiego objawu (biegunki od biegunki, wymioty od wymiotów) i dopisuje zmiany leków z ostatnich 2 tygodni oraz diety z ostatniego miesiąca. Ilość trafia na wykres w Pomiarach domowych, a objaw – do historii wpisów. Kafelki na górze pokazują, ile dni minęło od ostatniej biegunki i ostatnich wymiotów. Dotknięcie objawu na liście otwiera ten sam formularz do poprawki, z przyciskiem „Usuń”."
+    "<b>+ Objaw</b>: data (domyślnie dziś), biegunka, wymioty lub zmiana apetytu (przy wymiotach także rodzaj: piana, trawa, po jedzeniu, przetrawione jedzenie, kłak lub inne; przy apetycie: brak, zmniejszony, zwiększony, wybredność lub inne), ile razy i komentarz. Kolejny taki objaw z tego samego dnia dopisuje się do wspólnego wpisu – rośnie liczba, a rodzaje są w nawiasie. Biegunka dodaje też ocenę kału 7 w skali bristolskiej. Aplikacja sama liczy dni od poprzedniego takiego objawu (biegunki od biegunki, wymioty od wymiotów) i dopisuje zmiany leków z ostatnich 2 tygodni oraz diety z ostatniego miesiąca. Ilość trafia na wykres w Pomiarach domowych, a objaw – do historii wpisów. Kafelki na górze pokazują, ile dni minęło od ostatniej biegunki i ostatnich wymiotów. Dotknięcie objawu na liście otwiera ten sam formularz do poprawki, z przyciskiem „Usuń”."
    ],
    [
     11,
@@ -533,6 +533,10 @@
     90.15,
     88.85
    ],
+   "8": [
+    36.34,
+    87.93
+   ],
    "5": [
     77.82,
     88.11
@@ -546,6 +550,10 @@
    [
     2,
     "Ołówek: <b>edycja leku</b> (godzina, dawka, co ile dni, okres, zapas)."
+   ],
+   [
+    8,
+    "<b>+ Jednorazowo</b> (obok „+ Lek”) zapisuje lek podany raz: nazwa, dawka, data i godzina. Trafia od razu do <b>Historii leczenia</b> z oznaczeniem „podanie jednorazowe”, a w kartotece PDF – do sekcji „Dodatkowe leki podane w ciągu tygodnia”."
    ],
    [
     3,
@@ -689,7 +697,7 @@
    ],
    [
     8,
-    "Suwak przybliża wykres – od wszystkich wyników do 3 miesięcy. Domyślnie widać ostatnie 3 lata; „↺ Domyślny widok” wraca do tego ustawienia."
+    "Suwak przybliża wykres – od wszystkich wyników do 3 miesięcy. Domyślnie widać ostatnie 3 lata; „↺ Domyślny widok” wraca do tego ustawienia. <b>Kał (skala bristolska)</b> ma własny widok zamiast linii: siatka dni × typów 1–7 (kropka = wypróżnienie, cyfra = ile razy), widok tygodni ze słupkami twardy / norma / luźny / biegunka i podsumowanie z 30 dni; dotknięcie dnia pokazuje jego wpisy (ten sam widok jest w Statystykach kuwety w profilu). Przesunięcie palcem w bok poza wykresem pokazuje ten sam parametr u kolejnego zwierzaka, który ma dla niego wyniki."
    ],
    [
     5,

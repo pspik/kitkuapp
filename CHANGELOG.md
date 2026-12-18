@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 0.59.4 — 18.12.2026
+- Stan zdrowia: najpierw wyniki poza normą z podaną normą, potem badania opisowe (USG, stomatologia itp.), w obu grupach od najnowszych. Nagłówki „wynik” i „norma” stoją teraz nad tabelą wyników.
+
 ## 0.59.3 — 18.12.2026
 - Szybsze przełączanie kart: terminy badań, alerty i kolejność zwierzaków są liczone od nowa tylko po zmianie danych.
 - Zapis leku lub diety nie czeka już na przeliczenie dodatkowych informacji w objawach gastrycznych. Aplikacja robi to w tle i tylko dla zwierzaka, którego dotyczy zmiana.

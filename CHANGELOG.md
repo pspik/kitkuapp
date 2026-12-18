@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 0.58.0 — 18.12.2026
+- Objawy gastryczne: w formularzu nowe pole „Zastosowano lek” (nazwa i dawka). Podany lek zapisuje się automatycznie jako lek jednorazowy w dniu objawu – trafia do historii leczenia i do kartoteki PDF.
+
 ## 0.57.0 — 18.12.2026 (na prośbę użytkownika)
 - Objawy gastryczne: nowy objaw „Zmiana apetytu” (brak apetytu, zmniejszony, zwiększony, wybredność lub inne) – z licznikiem dni, historią, kalendarzem, wykresem i informacją o zmianach leków i diety, tak jak wymioty i biegunka.
 - Leki: przycisk „+ Jednorazowo” zapisuje lek podany raz (nazwa, dawka, data i godzina). Wpis trafia od razu do historii leczenia z oznaczeniem „podanie jednorazowe”.

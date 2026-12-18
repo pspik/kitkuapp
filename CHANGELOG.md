@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 0.59.2 — 18.12.2026
+- Szybszy start: porządkowanie dodatkowych informacji w objawach gastrycznych sprawdzane jest w tle, a nie przy otwieraniu aplikacji.
+
 ## 0.59.1 — 18.12.2026
 - Poprawka wydajności: od 0.58.2 aplikacja przy dużej liczbie wyników uruchamiała się i przełączała karty bardzo wolno. Rozpoznawanie sekcji wyników działa teraz wielokrotnie szybciej.
 

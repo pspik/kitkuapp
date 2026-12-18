@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 0.59.1 — 18.12.2026
+- Poprawka wydajności: od 0.58.2 aplikacja przy dużej liczbie wyników uruchamiała się i przełączała karty bardzo wolno. Rozpoznawanie sekcji wyników działa teraz wielokrotnie szybciej.
+
 ## 0.59.0 — 18.12.2026
 - Stan zdrowia: wyniki poza normą w podziale na „powyżej normy” i „poniżej normy”, każdy w osobnym wierszu – nazwa, wynik ze strzałką i norma w równych kolumnach.
 - Kartoteka PDF: podsumowanie stanu zdrowia jako tabela (badanie, parametr, wynik, norma); w każdym badaniu najpierw wyniki powyżej, potem poniżej normy.

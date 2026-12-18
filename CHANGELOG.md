@@ -1,5 +1,9 @@
 # Historia zmian KitkuApp
 
+## 0.58.1 — 18.12.2026 (poprawka po opinii od użytkownika)
+- Objawy gastryczne: w „Dodatkowych informacjach” zmiany leków i diety są od najnowszych, każda w osobnym wierszu.
+- Wyniki: „Poza normą” i „Przypięte” to zwijane sekcje (jak w profilu zwierzaka). Stan zwinięcia jest zapamiętany osobno dla każdego zwierzaka.
+
 ## 0.58.0 — 18.12.2026
 - Objawy gastryczne: w formularzu nowe pole „Zastosowano lek” (nazwa i dawka). Podany lek zapisuje się automatycznie jako lek jednorazowy w dniu objawu – trafia do historii leczenia i do kartoteki PDF.
 

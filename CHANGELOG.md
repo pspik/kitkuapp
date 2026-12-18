@@ -1,5 +1,10 @@
 # Historia zmian KitkuApp
 
+## 0.59.3 — 18.12.2026
+- Szybsze przełączanie kart: terminy badań, alerty i kolejność zwierzaków są liczone od nowa tylko po zmianie danych.
+- Zapis leku lub diety nie czeka już na przeliczenie dodatkowych informacji w objawach gastrycznych. Aplikacja robi to w tle i tylko dla zwierzaka, którego dotyczy zmiana.
+- Przygotowanie na dużą bazę: aplikacja jest sprawdzana także na 25 000 wpisów.
+
 ## 0.59.2 — 18.12.2026
 - Szybszy start: porządkowanie dodatkowych informacji w objawach gastrycznych sprawdzane jest w tle, a nie przy otwieraniu aplikacji.
 

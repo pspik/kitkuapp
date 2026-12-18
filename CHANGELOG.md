@@ -1,5 +1,9 @@
 # Historia zmian KitkuApp
 
+## 0.58.2 — 18.12.2026
+- Stały katalog parametrów: wyniki morfologii, biochemii, profilu tarczycowego, badania moczu i witaminy B12 trafiają zawsze do swojej sekcji – w Stanie zdrowia, w Wynikach, w terminach badań i w kartotece PDF.
+- Naprawia np. cholesterol czy glukozę w „Profilu tarczycowym”, gdy w starszym imporcie wiersze trafiły do niewłaściwej grupy.
+
 ## 0.58.1 — 18.12.2026 (poprawka po opinii od użytkownika)
 - Objawy gastryczne: w „Dodatkowych informacjach” zmiany leków i diety są od najnowszych, każda w osobnym wierszu.
 - Wyniki: „Poza normą” i „Przypięte” to zwijane sekcje (jak w profilu zwierzaka). Stan zwinięcia jest zapamiętany osobno dla każdego zwierzaka.

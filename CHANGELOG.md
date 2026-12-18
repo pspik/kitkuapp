@@ -1,5 +1,9 @@
 # Historia zmian KitkuApp
 
+## 0.59.0 — 18.12.2026
+- Stan zdrowia: wyniki poza normą w podziale na „powyżej normy” i „poniżej normy”, każdy w osobnym wierszu – nazwa, wynik ze strzałką i norma w równych kolumnach.
+- Kartoteka PDF: podsumowanie stanu zdrowia jako tabela (badanie, parametr, wynik, norma); w każdym badaniu najpierw wyniki powyżej, potem poniżej normy.
+
 ## 0.58.2 — 18.12.2026
 - Stały katalog parametrów: wyniki morfologii, biochemii, profilu tarczycowego, badania moczu i witaminy B12 trafiają zawsze do swojej sekcji – w Stanie zdrowia, w Wynikach, w terminach badań i w kartotece PDF.
 - Naprawia np. cholesterol czy glukozę w „Profilu tarczycowym”, gdy w starszym imporcie wiersze trafiły do niewłaściwej grupy.

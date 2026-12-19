@@ -1,5 +1,9 @@
 # Historia zmian KitkuApp
 
+## 0.60.0 — 19.12.2026 (na prośbę użytkownika)
+- Objaw gastryczny: przy jednym objawie można zapisać kilka leków („+ Kolejny lek”), np. dwa leki podane razem przy biegunce.
+- Dla każdego leku można wybrać godzinę podania. Domyślnie przy objawie z dziś jest to bieżąca godzina.
+
 ## 0.59.4 — 18.12.2026
 - Stan zdrowia: najpierw wyniki poza normą z podaną normą, potem badania opisowe (USG, stomatologia itp.), w obu grupach od najnowszych. Nagłówki „wynik” i „norma” stoją teraz nad tabelą wyników.
 

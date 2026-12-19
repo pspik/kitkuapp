@@ -197,7 +197,7 @@
    ],
    [
     12,
-    "<b>Pomiary domowe</b> (domyślnie zwinięta – dotknij nagłówka): „+ Kał” otwiera krótki formularz (godzina ustawiona na teraz, typ w skali bristolskiej, krew/śluz); „+ Mocz” dolicza kolejne oddanie moczu w danym dniu, z opcją Cofnij. Przyciski pomiarów (oddechy, ciśnienie, tętno, waga, ocena bólu) otwierają okno z datą i wartością; FCEAI/CCECAI – także formularz opiekuna. FIBDAI (kot) i CIBDAI (pies) to formularze bez wyników badań: 6 pytań po 0–3 pkt (aktywność, apetyt, wymioty, konsystencja i częstość kału, utrata masy), z podpowiedziami z wpisów kału, wymiotów i wagi. Wymioty i biegunkę zapisujesz w Objawach gastrycznych. Sekcje profilu (poza „Do zrobienia” i „Terminami badań”) zwijasz strzałką ▾/▸ przy nagłówku; aplikacja pamięta to osobno dla każdego zwierzaka."
+    "<b>Pomiary domowe</b> (domyślnie zwinięta – dotknij nagłówka): „+ Kał” otwiera krótki formularz (godzina ustawiona na teraz, typ w skali bristolskiej, krew/śluz); „+ Mocz” dolicza kolejne oddanie moczu w danym dniu, z opcją Cofnij. Przyciski pomiarów (oddechy, ciśnienie, tętno, temperatura ciała, waga, ocena bólu) otwierają okno z datą i wartością; FCEAI/CCECAI – także formularz opiekuna. FIBDAI (kot) i CIBDAI (pies) to formularze bez wyników badań: 6 pytań po 0–3 pkt (aktywność, apetyt, wymioty, konsystencja i częstość kału, utrata masy), z podpowiedziami z wpisów kału, wymiotów i wagi. Wymioty i biegunkę zapisujesz w Objawach gastrycznych. Sekcje profilu (poza „Do zrobienia” i „Terminami badań”) zwijasz strzałką ▾/▸ przy nagłówku; aplikacja pamięta to osobno dla każdego zwierzaka."
    ],
    [
     13,
@@ -205,7 +205,7 @@
    ],
    [
     2,
-    "<b>Stan zdrowia</b> tworzy się sam z najnowszego wyniku każdego badania: na czerwono wartości poza normą (z normą w nawiasie), na zielono badania w normie. Zalecenia typu „kontrola za 12 miesięcy” nie są liczone jako problem. Opis USG, echa serca (i innych badań opisowych) zaznaczony przy imporcie lub w edycji wpisu jako „Wynik OK” jest liczony jako w normie. Dotknij pozycji, aby otworzyć badanie."
+    "<b>Stan zdrowia</b> tworzy się sam z najnowszego wyniku każdego badania: wyniki poza normą w podziale na „powyżej normy” i „poniżej normy”, każdy w osobnym wierszu z wartością i normą, na zielono badania w normie. Zalecenia typu „kontrola za 12 miesięcy” nie są liczone jako problem. Opis USG, echa serca (i innych badań opisowych) zaznaczony przy imporcie lub w edycji wpisu jako „Wynik OK” jest liczony jako w normie. Dotknij pozycji, aby otworzyć badanie."
    ],
    [
     3,
@@ -225,7 +225,7 @@
    ],
    [
     9,
-    "<b>+ Objaw</b>: data (domyślnie dziś), biegunka, wymioty lub zmiana apetytu (przy wymiotach także rodzaj: piana, trawa, po jedzeniu, przetrawione jedzenie, kłak lub inne; przy apetycie: brak, zmniejszony, zwiększony, wybredność lub inne), ile razy i komentarz. Kolejny taki objaw z tego samego dnia dopisuje się do wspólnego wpisu – rośnie liczba, a rodzaje są w nawiasie. Biegunka dodaje też ocenę kału 7 w skali bristolskiej. Aplikacja sama liczy dni od poprzedniego takiego objawu (biegunki od biegunki, wymioty od wymiotów) i dopisuje zmiany leków z ostatnich 2 tygodni oraz diety z ostatniego miesiąca. Ilość trafia na wykres w Pomiarach domowych, a objaw – do historii wpisów. Kafelki na górze pokazują, ile dni minęło od ostatniej biegunki i ostatnich wymiotów. Dotknięcie objawu na liście otwiera ten sam formularz do poprawki, z przyciskiem „Usuń”."
+    "<b>+ Objaw</b>: data (domyślnie dziś), biegunka, wymioty lub zmiana apetytu (przy wymiotach także rodzaj: piana, trawa, po jedzeniu, przetrawione jedzenie, kłak lub inne; przy apetycie: brak, zmniejszony, zwiększony, wybredność lub inne), opcjonalnie <b>zastosowany lek</b> z dawką (zapisze się jako lek podany jednorazowo w dniu objawu), ile razy i komentarz. Kolejny taki objaw z tego samego dnia dopisuje się do wspólnego wpisu – rośnie liczba, a rodzaje są w nawiasie. Biegunka dodaje też ocenę kału 7 w skali bristolskiej. Aplikacja sama liczy dni od poprzedniego takiego objawu (biegunki od biegunki, wymioty od wymiotów) i dopisuje zmiany leków z ostatnich 2 tygodni oraz diety z ostatniego miesiąca. Ilość trafia na wykres w Pomiarach domowych, a objaw – do historii wpisów. Kafelki na górze pokazują, ile dni minęło od ostatniej biegunki i ostatnich wymiotów. Dotknięcie objawu na liście otwiera ten sam formularz do poprawki, z przyciskiem „Usuń”."
    ],
    [
     11,

@@ -1,5 +1,9 @@
 # Historia zmian KitkuApp
 
+## 0.60.1 — 19.12.2026 (poprawka po opinii od użytkownika)
+- Objawy gastryczne: w dodatkowych informacjach przy lekach jednorazowych widać godzinę podania (np. „19.12.2026, 08:54 jednorazowo …”). Leki z tego samego dnia są ułożone od najpóźniejszego podania.
+- Zapisane wcześniej objawy uzupełniają się o godziny same po uruchomieniu aplikacji.
+
 ## 0.60.0 — 19.12.2026 (na prośbę użytkownika)
 - Objaw gastryczny: przy jednym objawie można zapisać kilka leków („+ Kolejny lek”), np. dwa leki podane razem przy biegunce.
 - Dla każdego leku można wybrać godzinę podania. Domyślnie przy objawie z dziś jest to bieżąca godzina.

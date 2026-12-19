@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 0.61.1 — 19.12.2026
+- Kartoteka PDF: przyjmowane leki w tabeli z kolumnami lek, dawka, ile razy (np. „2× dziennie” z porami podania) i od kiedy. Uwagi do leku są pod jego nazwą.
+
 ## 0.61.0 — 19.12.2026 (na prośbę użytkownika)
 - Pomiary domowe: nowy pomiar „Temperatura ciała” (°C) z normą dla kota 38,0–39,2 °C, a dla psa 37,5–39,2 °C. Wynik trafia na wykres w Pomiarach domowych.
 - Edycja wpisu: można poprawić wszystkie pola widoczne w szczegółach badania, także interpretację, leki, placówkę i lekarza z importu.

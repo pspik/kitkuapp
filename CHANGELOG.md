@@ -1,5 +1,9 @@
 # Historia zmian KitkuApp
 
+## 0.62.0 — 20.12.2026 (na prośbę użytkownika)
+- Formularz kału: każdy typ w skali bristolskiej ma krótki opis, np. „zwarty, ale nie twardy; nie brudzi przy podnoszeniu”.
+- Przy każdym typie widać odpowiednik w karcie Purina. Tam ideał to 2, a w skali bristolskiej typ 3.
+
 ## 0.61.1 — 19.12.2026
 - Kartoteka PDF: przyjmowane leki w tabeli z kolumnami lek, dawka, ile razy (np. „2× dziennie” z porami podania) i od kiedy. Uwagi do leku są pod jego nazwą.
 

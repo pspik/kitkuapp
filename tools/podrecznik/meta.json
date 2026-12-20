@@ -193,15 +193,15 @@
    ],
    [
     14,
-    "<b>Eksportuj kartotekę do PDF</b> – plik dla nowego lekarza: dane podstawowe (z wagą i chipem), podsumowanie stanu zdrowia, notatki, dieta (obecna i zakończone w ostatnich 6 miesiącach), przyjmowane leki z porami i dawkami, zadania do zrobienia i zaplanowane wizyty, a z ostatnich 30 dni – kuweta (liczba wypróżnień, odstępy, skala bristolska, krew i śluz, mocz) i objawy gastryczne z datami. Wybierasz miejsce zapisu, potem możesz plik wysłać (e-mail, komunikator) albo otworzyć."
+    "<b>Eksportuj kartotekę do PDF</b> – plik dla nowego lekarza: dane podstawowe (z wagą i chipem), podsumowanie stanu zdrowia, notatki, dieta (obecna i zakończone w ostatnich 6 miesiącach), przyjmowane leki z porami i dawkami, zadania do zrobienia i zaplanowane wizyty, a z ostatnich 30 dni – kuweta (liczba wypróżnień, odstępy, ocena w skali Purina, krew i śluz, mocz) i objawy gastryczne z datami. Wybierasz miejsce zapisu, potem możesz plik wysłać (e-mail, komunikator) albo otworzyć."
    ],
    [
     12,
-    "<b>Pomiary domowe</b> (domyślnie zwinięta – dotknij nagłówka): „+ Kał” otwiera krótki formularz (godzina ustawiona na teraz, typ w skali bristolskiej z krótkim opisem i odpowiednikiem w karcie Purina – tam ideał to 2, tutaj typ 3; krew/śluz); „+ Mocz” dolicza kolejne oddanie moczu w danym dniu, z opcją Cofnij. Przyciski pomiarów (oddechy, ciśnienie, tętno, temperatura ciała, waga, ocena bólu) otwierają okno z datą i wartością; FCEAI/CCECAI – także formularz opiekuna. FIBDAI (kot) i CIBDAI (pies) to formularze bez wyników badań: 6 pytań po 0–3 pkt (aktywność, apetyt, wymioty, konsystencja i częstość kału, utrata masy), z podpowiedziami z wpisów kału, wymiotów i wagi. Wymioty i biegunkę zapisujesz w Objawach gastrycznych. Sekcje profilu (poza „Do zrobienia” i „Terminami badań”) zwijasz strzałką ▾/▸ przy nagłówku; aplikacja pamięta to osobno dla każdego zwierzaka."
+    "<b>Pomiary domowe</b> (domyślnie zwinięta – dotknij nagłówka): „+ Kał” otwiera krótki formularz (godzina ustawiona na teraz, konsystencja w skali Purina 1–7 z krótkim opisem każdego typu – ideał to 2, norma 2–3, a 6–7 to biegunka i zapisze się też w objawach gastrycznych; krew/śluz); „+ Mocz” dolicza kolejne oddanie moczu w danym dniu, z opcją Cofnij. Przyciski pomiarów (oddechy, ciśnienie, tętno, temperatura ciała, waga, ocena bólu) otwierają okno z datą i wartością; FCEAI/CCECAI – także formularz opiekuna. FIBDAI (kot) i CIBDAI (pies) to formularze bez wyników badań: 6 pytań po 0–3 pkt (aktywność, apetyt, wymioty, konsystencja i częstość kału, utrata masy), z podpowiedziami z wpisów kału, wymiotów i wagi. Wymioty i biegunkę zapisujesz w Objawach gastrycznych. Sekcje profilu (poza „Do zrobienia” i „Terminami badań”) zwijasz strzałką ▾/▸ przy nagłówku; aplikacja pamięta to osobno dla każdego zwierzaka."
    ],
    [
     13,
-    "Ekran <b>Statystyki</b>: czas od ostatniego wypróżnienia, średni odstęp z 14 dni (z biegunek liczy się tylko pierwsza danego dnia), porównanie miesięcy, ostrzeżenie, gdy odstępy się wydłużają, i dziennik dni z czasem od poprzedniego wypróżnienia. Sekcja <b>Wykresy</b> ma trzy opcje: „Kał (odstęp w h)”, „Kał (skala Bristolska)” i „Mocz” (liczba oddań dziennie). „Inny dzień” – wpis kału albo moczu z wcześniejszego dnia."
+    "Ekran <b>Statystyki</b>: czas od ostatniego wypróżnienia, średni odstęp z 14 dni (z biegunek liczy się tylko pierwsza danego dnia), porównanie miesięcy, ostrzeżenie, gdy odstępy się wydłużają, i dziennik dni z czasem od poprzedniego wypróżnienia. Sekcja <b>Wykresy</b> ma trzy opcje: „Kał (odstęp w h)”, „Kał (skala Purina)” i „Mocz” (liczba oddań dziennie). „Inny dzień” – wpis kału albo moczu z wcześniejszego dnia."
    ],
    [
     2,
@@ -225,7 +225,7 @@
    ],
    [
     9,
-    "<b>+ Objaw</b>: data (domyślnie dziś), biegunka, wymioty lub zmiana apetytu (przy wymiotach także rodzaj: piana, trawa, po jedzeniu, przetrawione jedzenie, kłak lub inne; przy apetycie: brak, zmniejszony, zwiększony, wybredność lub inne), opcjonalnie <b>zastosowany lek</b> z dawką (zapisze się jako lek podany jednorazowo w dniu objawu), ile razy i komentarz. Kolejny taki objaw z tego samego dnia dopisuje się do wspólnego wpisu – rośnie liczba, a rodzaje są w nawiasie. Biegunka dodaje też ocenę kału 7 w skali bristolskiej. Aplikacja sama liczy dni od poprzedniego takiego objawu (biegunki od biegunki, wymioty od wymiotów) i dopisuje zmiany leków z ostatnich 2 tygodni oraz diety z ostatniego miesiąca. Ilość trafia na wykres w Pomiarach domowych, a objaw – do historii wpisów. Kafelki na górze pokazują, ile dni minęło od ostatniej biegunki i ostatnich wymiotów. Dotknięcie objawu na liście otwiera ten sam formularz do poprawki, z przyciskiem „Usuń”."
+    "<b>+ Objaw</b>: data (domyślnie dziś), biegunka, wymioty lub zmiana apetytu (przy wymiotach także rodzaj: piana, trawa, po jedzeniu, przetrawione jedzenie, kłak lub inne; przy apetycie: brak, zmniejszony, zwiększony, wybredność lub inne), opcjonalnie <b>zastosowany lek</b> z dawką (zapisze się jako lek podany jednorazowo w dniu objawu), ile razy i komentarz. Kolejny taki objaw z tego samego dnia dopisuje się do wspólnego wpisu – rośnie liczba, a rodzaje są w nawiasie. Biegunka dodaje też ocenę kału 7 w skali Purina. Aplikacja sama liczy dni od poprzedniego takiego objawu (biegunki od biegunki, wymioty od wymiotów) i dopisuje zmiany leków z ostatnich 2 tygodni oraz diety z ostatniego miesiąca. Ilość trafia na wykres w Pomiarach domowych, a objaw – do historii wpisów. Kafelki na górze pokazują, ile dni minęło od ostatniej biegunki i ostatnich wymiotów. Dotknięcie objawu na liście otwiera ten sam formularz do poprawki, z przyciskiem „Usuń”."
    ],
    [
     11,
@@ -457,7 +457,7 @@
    ],
    [
     6,
-    "<b>Kuweta i wymioty z arkusza</b> z pliku CSV albo Excel (.xlsx). Pierwszy wiersz to nagłówki: <b>Data</b>, <b>Zwierzak</b>, <b>Rodzaj</b> (kał, mocz, wymioty, biegunka) oraz opcjonalnie <b>Godzina</b>, <b>Typ</b> (kał 1–7 w skali bristolskiej; rodzaj wymiotów), <b>Liczba</b> i <b>Komentarz</b>. Jeden wiersz to jedno zdarzenie; mocz można wpisać jednym wierszem na dzień z liczbą. Przed zapisem przypisujesz imiona z pliku do zwierzaków. Wpisy już zapisane są pomijane, a cały import można cofnąć."
+    "<b>Kuweta i wymioty z arkusza</b> z pliku CSV albo Excel (.xlsx). Pierwszy wiersz to nagłówki: <b>Data</b>, <b>Zwierzak</b>, <b>Rodzaj</b> (kał, mocz, wymioty, biegunka) oraz opcjonalnie <b>Godzina</b>, <b>Typ</b> (kał 1–7 w skali Purina; kolumna nazwana „Skala bristolska” jest przeliczana na Purinę; rodzaj wymiotów), <b>Liczba</b> i <b>Komentarz</b>. Jeden wiersz to jedno zdarzenie; mocz można wpisać jednym wierszem na dzień z liczbą. Przed zapisem przypisujesz imiona z pliku do zwierzaków. Wpisy już zapisane są pomijane, a cały import można cofnąć."
    ]
   ]
  },
@@ -697,7 +697,7 @@
    ],
    [
     8,
-    "Suwak przybliża wykres – od wszystkich wyników do 3 miesięcy. Domyślnie widać ostatnie 3 lata; „↺ Domyślny widok” wraca do tego ustawienia. <b>Kał (skala bristolska)</b> ma własny widok zamiast linii: siatka dni × typów 1–7 (kropka = wypróżnienie, cyfra = ile razy), widok tygodni ze słupkami twardy / norma / luźny / biegunka i podsumowanie z 30 dni; dotknięcie dnia pokazuje jego wpisy (ten sam widok jest w Statystykach kuwety w profilu). Przesunięcie palcem w bok poza wykresem pokazuje ten sam parametr u kolejnego zwierzaka, który ma dla niego wyniki."
+    "Suwak przybliża wykres – od wszystkich wyników do 3 miesięcy. Domyślnie widać ostatnie 3 lata; „↺ Domyślny widok” wraca do tego ustawienia. <b>Kał (skala Purina)</b> ma własny widok zamiast linii: siatka dni × typów 1–7 (kropka = wypróżnienie, cyfra = ile razy), widok tygodni ze słupkami twardy (1) / norma (2–3) / luźny (4–5) / biegunka (6–7) i podsumowanie z 30 dni; dotknięcie dnia pokazuje jego wpisy (ten sam widok jest w Statystykach kuwety w profilu). Przesunięcie palcem w bok poza wykresem pokazuje ten sam parametr u kolejnego zwierzaka, który ma dla niego wyniki."
    ],
    [
     5,

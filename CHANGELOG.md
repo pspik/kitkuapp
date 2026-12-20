@@ -1,5 +1,13 @@
 # Historia zmian KitkuApp
 
+## 0.63.0 — 20.12.2026 (na prośbę użytkownika)
+- Konsystencję kału oceniasz teraz w skali Purina (1–7), której używa wielu weterynarzy. Ideał to 2, norma 2–3, 4–5 to kał luźny, a 6–7 biegunka.
+- Formularz kału opisuje każdy typ według karty Purina.
+- Typ 6 i 7 dodaje biegunkę w objawach gastrycznych.
+- Zapisane wpisy przeliczają się same: Bristol 1 i 2 → 1, 3 → 2, 4 → 3, 5 → 4, 6 → 6 (teraz biegunka), 7 → 7. Po aktualizacji aplikacja raz pokazuje tę tabelę.
+- Kopie zapasowe, pliki współopiekuna ze starszej wersji i arkusze z kolumną „Skala bristolska” też są przeliczane przy wczytaniu.
+- Wykresy, podsumowanie z 30 dni, kartoteka PDF i podpowiedzi w FIBDAI/CIBDAI liczą według nowej normy.
+
 ## 0.62.1 — 20.12.2026
 - Objawy gastryczne: w trzech licznikach („od ostatniej biegunki”, „od ostatnich wymiotów”, „od ostatniej zmiany apetytu”) liczba dni i data są zawsze na tym samym poziomie, nawet gdy opis zajmuje więcej wierszy.
 

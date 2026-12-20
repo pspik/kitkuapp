@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 0.62.1 — 20.12.2026
+- Objawy gastryczne: w trzech licznikach („od ostatniej biegunki”, „od ostatnich wymiotów”, „od ostatniej zmiany apetytu”) liczba dni i data są zawsze na tym samym poziomie, nawet gdy opis zajmuje więcej wierszy.
+
 ## 0.62.0 — 20.12.2026 (na prośbę użytkownika)
 - Formularz kału: każdy typ w skali bristolskiej ma krótki opis, np. „zwarty, ale nie twardy; nie brudzi przy podnoszeniu”.
 - Przy każdym typie widać odpowiednik w karcie Purina. Tam ideał to 2, a w skali bristolskiej typ 3.

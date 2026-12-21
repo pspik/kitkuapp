@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 0.65.1 — 21.12.2026 (poprawka po opinii od użytkownika)
+- Ocena świądu: na niektórych telefonach przesunięcie suwaka o jeden krok nadal pokazywało 0. Wynik jest teraz zaokrąglany do najbliższej wartości, więc pokazuje i zapisuje to, co zaznaczono na suwaku.
+
 ## 0.65.0 — 21.12.2026
 - Przygotowanie eksperymentalnego asystenta AI (Gemini Nano, działa w całości w telefonie). Na razie tylko w osobnej wersji testowej, poza Google Play.
 

@@ -1,5 +1,12 @@
 # Historia zmian KitkuApp
 
+## 0.64.0 — 21.12.2026 (na prośbę użytkownika)
+- Nowa sekcja „Pielęgnacja” w karcie Leki: mycie zębów, wyczesywanie, zabawa, pazury, uszy albo własna czynność.
+- W oknie „+ Pielęgnacja” wybierasz czynność, preparat (np. pastę), zwierzaki, częstotliwość i pory.
+- Pielęgnacja pojawia się w „Najbliższe do podania” i ma przypomnienia jak leki, ale w osobnym kanale powiadomień z przyciskiem „Zrobione, zamknij”.
+- Pielęgnacja nie trafia do kartoteki dla lekarza ani do dodatkowych informacji w objawach.
+- Leki mają ikonę kapsułki, a czynności pielęgnacyjne – własne ikony.
+
 ## 0.63.0 — 20.12.2026 (na prośbę użytkownika)
 - Konsystencję kału oceniasz teraz w skali Purina (1–7), której używa wielu weterynarzy. Ideał to 2, norma 2–3, 4–5 to kał luźny, a 6–7 biegunka.
 - Formularz kału opisuje każdy typ według karty Purina.

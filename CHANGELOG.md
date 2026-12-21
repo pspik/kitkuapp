@@ -1,5 +1,13 @@
 # Historia zmian KitkuApp
 
+## 0.69.0 — 21.12.2026 (na prośbę użytkownika)
+- Kalendarz przeniesiony na Pulpit, pod „Wymaga uwagi”. Osobna karta Kalendarz zniknęła z dolnego paska.
+- Kalendarz ma filtr rodzajów: wizyty i badania, terminy i przypomnienia, objawy gastryczne, objawy behawioralne. Filtr działa na kropki i listę pod kalendarzem.
+- Przypomnienia jednorazowe są teraz na Pulpicie: po terminie i z najbliższych 30 dni, reszta pod „Pokaż wszystkie”. Z ustawień przypomnień zniknęły.
+- „Wymaga uwagi” bez „+ Wpis” i dzwonka. „Przesuń” i „Nie przypominaj” stoją w jednym wierszu.
+- Sekcje „Przypomnienia jednorazowe” i „Kalendarz” można zwijać.
+- Z Pulpitu zniknęły sekcje „Zaplanowane” i „Ostatnie wpisy” – zaplanowane wizyty widać w kalendarzu.
+
 ## 0.68.2 — 21.12.2026 (poprawka po opinii od użytkownika)
 - Historia objawów gastrycznych jest stale widoczna pod objawami, bez dotykania nagłówka. Rodzaje (wymioty, biegunka) nadal się rozwijają.
 

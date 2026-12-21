@@ -2,70 +2,58 @@
  {
   "slug": "pulpit",
   "title": "Pulpit",
-  "intro": "Pulpit to ekran startowy. Od razu widać, które zwierzaki wymagają uwagi i co trzeba zrobić.",
-  "h": 844,
+  "intro": "Pulpit to ekran startowy. Od razu widać, które zwierzaki wymagają uwagi, co trzeba zrobić i co czeka w kalendarzu.",
+  "h": 867,
   "taps": {
    "8": [
     78.21,
-    4.92
+    4.79
    ],
    "1": [
     90.52,
-    5.27
+    5.13
    ],
    "2": [
     5.13,
-    12.32
-   ],
-   "3": [
-    21.79,
-    35.66
+    12.0
    ],
    "7": [
-    51.17,
-    35.55
-   ],
-   "4": [
     21.79,
-    40.52
+    34.6
    ],
    "9": [
-    33.2,
-    40.52
+    49.26,
+    35.52
    ],
    "5": [
     21.79,
-    56.16
+    51.67
+   ],
+   "4": [
+    71.09,
+    60.55
+   ],
+   "3": [
+    5.13,
+    66.32
    ],
    "6": [
-    21.79,
-    71.21
+    8.46,
+    87.2
    ]
   },
   "steps": [
    [
     1,
-    "Dzwonek otwiera <b>ustawienia przypomnień</b>: co ile miesięcy które badanie, przypomnienia jednorazowe i powiadomienia."
+    "Dzwonek otwiera <b>ustawienia przypomnień</b>: co ile miesięcy które badanie, kiedy przypominać i powiadomienia."
    ],
    [
     2,
     "Kafelek zwierzaka otwiera jego <b>profil</b>. Kafelki są ułożone od zwierzaka, który najpilniej wymaga uwagi. „Zaległe” to liczba badań po terminie."
    ],
    [
-    3,
-    "<b>Dodaj wpis</b> otwiera formularz wizyty od razu z właściwym zwierzakiem i badaniem."
-   ],
-   [
-    4,
-    "Dzwonek przy alercie pokazuje go od razu jako powiadomienie w telefonie – tak to będzie wyglądać."
-   ],
-   [
     5,
-    "Alert o kończącym się leku prowadzi do karty <b>Leki</b>, gdzie uzupełnisz zapas."
-   ],
-   [
-    6,
-    "<b>Zalecenie</b> otwiera wpis z wizyty, z którego pochodzi przypomnienie."
+    "Alert o kończącym się leku prowadzi do karty <b>Leki</b>, gdzie uzupełnisz zapas. „Uzupełnij wizytę” prowadzi do wizyty, która już się odbyła i czeka na wyniki."
    ],
    [
     7,
@@ -73,11 +61,73 @@
    ],
    [
     9,
-    "<b>Nie przypominaj</b> (przekreślony dzwonek): przy terminie badania wybierasz „Wyłącz dla zwierzaka” (np. gdy lekarz uznał badanie za zbędne; włączysz je w profilu w częstotliwości) albo „Ukryj do następnego terminu”. Przypomnienie z zalecenia albo własne po prostu usuwasz. Zaraz potem można to cofnąć."
+    "<b>Nie przypominaj</b> (przekreślony dzwonek): „Wyłącz dla zwierzaka” (np. gdy lekarz uznał badanie za zbędne; włączysz je w profilu w częstotliwości) albo „Ukryj do następnego terminu”. Zaraz potem można to cofnąć."
+   ],
+   [
+    3,
+    "<b>Przypomnienia jednorazowe</b> – z zaleceń w wypisie, po wynikach poza normą albo własne. Widać te po terminie (na czerwono) i z najbliższych 30 dni. Zamyka je późniejszy wpis z tym badaniem. Sekcję można zwinąć strzałką."
+   ],
+   [
+    4,
+    "<b>+ Przypomnienie</b> – nowe przypomnienie dla zwierzaka: co (badanie z listy albo własny opis) i kiedy (data albo „za N miesięcy”)."
+   ],
+   [
+    6,
+    "<b>Pokaż wszystkie</b> rozwija pełną listę, także dalsze terminy. „Zamknięte” pokazuje przypomnienia już załatwione; można je stamtąd usunąć."
    ],
    [
     8,
     "<b>?</b> włącza <b>tryb pomocy</b>. Przy elementach ekranu pojawiają się kółka „?”, a dotknięcie kółka pokazuje pod elementem krótkie objaśnienie. „Gotowe” albo „wstecz” wyłącza tryb. Znak „?” jest na każdej karcie i w profilu zwierzaka."
+   ]
+  ]
+ },
+ {
+  "slug": "kalendarz",
+  "title": "Kalendarz",
+  "intro": "Niżej na Pulpicie: wszystkie wizyty, badania, terminy i objawy w jednym miejscu.",
+  "h": 844,
+  "taps": {
+   "1": [
+    5.13,
+    8.77
+   ],
+   "5": [
+    5.13,
+    13.98
+   ],
+   "2": [
+    12.06,
+    24.41
+   ],
+   "3": [
+    69.27,
+    37.32
+   ],
+   "4": [
+    5.13,
+    62.56
+   ]
+  },
+  "steps": [
+   [
+    1,
+    "Filtr zwierzaka – pokaż wszystkie albo tylko jednego."
+   ],
+   [
+    5,
+    "Filtr rodzajów – wizyty i badania, terminy i przypomnienia, objawy gastryczne, objawy behawioralne. Można zaznaczyć kilka; działa na kropki i na listę pod kalendarzem. Pomiary domowe i kuweta nie trafiają do kalendarza."
+   ],
+   [
+    2,
+    "Dotknij nazwy miesiąca, aby od razu <b>wybrać miesiąc i rok</b>. Strzałki przesuwają o miesiąc."
+   ],
+   [
+    3,
+    "Dzień z kropką ma wpisy, kółko oznacza termin badania. Dotknięcie dnia pokazuje listę poniżej."
+   ],
+   [
+    4,
+    "Dotknij wpisu, aby go otworzyć. Po powrocie kalendarz pokaże ten sam miesiąc i dzień."
    ]
   ]
  },
@@ -470,48 +520,6 @@
   ]
  },
  {
-  "slug": "kalendarz",
-  "title": "Kalendarz",
-  "intro": "Wszystkie wpisy i terminy badań w jednym miejscu.",
-  "h": 844,
-  "taps": {
-   "1": [
-    5.13,
-    9.83
-   ],
-   "2": [
-    12.06,
-    16.71
-   ],
-   "3": [
-    69.27,
-    29.62
-   ],
-   "4": [
-    5.13,
-    54.86
-   ]
-  },
-  "steps": [
-   [
-    1,
-    "Filtr zwierzaka – pokaż wszystkie albo tylko jednego."
-   ],
-   [
-    2,
-    "Dotknij nazwy miesiąca, aby od razu <b>wybrać miesiąc i rok</b>. Strzałki przesuwają o miesiąc."
-   ],
-   [
-    3,
-    "Dzień z kropką ma wpisy, kółko oznacza termin badania. Dotknięcie dnia pokazuje listę poniżej."
-   ],
-   [
-    4,
-    "Dotknij wpisu, aby go otworzyć. Po powrocie kalendarz pokaże ten sam miesiąc i dzień."
-   ]
-  ]
- },
- {
   "slug": "leki",
   "title": "Leki i dobrostan",
   "intro": "Leki podawane każdemu zwierzakowi, pogrupowane według godzin, dobrostan i zapasy.",
@@ -748,16 +756,12 @@
     37.56
    ],
    "3": [
-    90.0,
-    56.1
-   ],
-   "4": [
     5.13,
-    62.68
+    52.49
    ],
    "5": [
     8.46,
-    72.51
+    72.27
    ]
   },
   "steps": [
@@ -771,11 +775,7 @@
    ],
    [
     3,
-    "Przypomnienie jednorazowe: zmień termin, edytuj, przenieś na innego zwierzaka albo usuń."
-   ],
-   [
-    4,
-    "Nowe przypomnienie jednorazowe – termin datą albo „Za N miesięcy”."
+    "Przypomnienia jednorazowe (z zaleceń, po wynikach poza normą i własne) przeniesiono na <b>Pulpit</b> – tam je dodasz, zmienisz i usuniesz."
    ],
    [
     5,

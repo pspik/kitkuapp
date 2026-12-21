@@ -18,7 +18,7 @@ def petcard(n, sub):
 S = []
 
 # 1. Pulpit
-S.append(("pulpit", "Pulpit", "Pulpit to ekran startowy. Od razu widać, które zwierzaki wymagają uwagi i co trzeba zrobić.", page(f'''
+S.append(("pulpit", "Pulpit", "Pulpit to ekran startowy. Od razu widać, które zwierzaki wymagają uwagi, co trzeba zrobić i co czeka w kalendarzu.", page(f'''
 <div class="pad">
  <div class="row"><div class="h1 grow">KitkuApp</div><span style="width:30px;height:30px;border-radius:15px;border:1.5px solid #0F6B5C;color:#0F6B5C;font-weight:700;display:inline-flex;align-items:center;justify-content:center;margin-right:10px"{T(8)}>?</span><span class="tb" style="font-size:20px"{T(1)}>🔔</span></div>
  <div class="mut">poniedziałek, 23 listopada 2026</div>
@@ -27,23 +27,56 @@ S.append(("pulpit", "Pulpit", "Pulpit to ekran startowy. Od razu widać, które 
   <div class="card" style="padding:10px;margin:0"><div class="row">{AV(*P,22)}<span class="b">Pestka</span></div><div class="mut sm" style="margin:4px 0">4 lata</div><span class="pill over">Zaległe: 1</span></div>
   <div class="card" style="padding:10px;margin:0"><div class="row">{AV(*L,22)}<span class="b">Luna</span></div><div class="mut sm" style="margin:4px 0">2 lata 3 mies.</div><span class="pill ok">OK</span></div>
  </div>
- <h2>Wymaga uwagi <span class="mut">3 pozycje</span></h2>
+ <h2>Wymaga uwagi <span class="mut">2 pozycje</span></h2>
  <div class="card"><div class="row" style="align-items:flex-start">{AV(*M)}<div class="grow"><div class="b">Morfologia krwi</div><div class="mut">Ostatnio 02.05.2026 · co 6 mies.</div>
-  <div class="row" style="margin-top:8px"><span class="btn"{T(3)}>Dodaj wpis</span><span class="btn o" style="margin-left:6px"{T(7)}>Przesuń</span></div><div class="row" style="margin-top:4px"><span style="font-size:18px;color:#56635D"{T(4)}>🔔</span><span style="font-size:18px;color:#56635D;margin-left:14px"{T(9)}>🔕</span></div></div><span class="pill over">po terminie</span></div></div>
+  <div class="row" style="margin-top:8px"><span class="btn o"{T(7)}>Przesuń</span><span style="font-size:18px;color:#56635D;margin-left:14px"{T(9)}>🔕</span></div></div><span class="pill over">po terminie</span></div></div>
  <div class="card"><div class="row" style="align-items:flex-start">{AV(*M)}<div class="grow"><div class="b">Kończy się Gastricaid – zapas na 5 dni</div><div class="mut">Zostało 22,5 ml · 4,5 ml dziennie · Mruczek, Pestka</div>
   <div class="row" style="margin-top:8px"><span class="btn"{T(5)}>Leki</span></div></div><span class="pill soon">wkrótce</span></div></div>
- <div class="card"><div class="row" style="align-items:flex-start">{AV(*P)}<div class="grow"><div class="b">Kontrola USG</div><div class="mut">Zalecenie z wizyty 20.05.2026 · termin 20.11.2026</div>
-  <div class="row" style="margin-top:8px"><span class="btn o"{T(6)}>Zalecenie</span><span class="btn">Dodaj wpis</span></div></div><span class="pill over">po terminie</span></div></div>
+ <h2>▾ Przypomnienia jednorazowe <span class="tb" style="font-size:14px"{T(4)}>+ Przypomnienie</span></h2>
+ <div class="card" style="padding:4px 12px"{T(3)}>
+  <div class="row" style="align-items:flex-start;padding:8px 0;border-bottom:1px solid #EDF0EE">{AV(*P,32)}<div class="grow"><div class="b">Pestka: Kontrola USG</div><div class="mut sm">Zalecenie z wizyty 20.05.2026</div><div class="b sm" style="color:#C2410C">termin minął 20.11.2026</div><div class="row tb sm" style="gap:14px;margin-top:4px"><span>Zmień termin</span><span>Edytuj</span><span style="color:#C2410C">Usuń</span></div></div></div>
+  <div class="row" style="align-items:flex-start;padding:8px 0;border-bottom:1px solid #EDF0EE">{AV(*M,32)}<div class="grow"><div class="b">Mruczek: mocz</div><div class="mut sm">Jednorazowe, dodane 01.11.2026</div><div class="b sm">termin 12.12.2026</div><div class="row tb sm" style="gap:14px;margin-top:4px"><span>Zmień termin</span><span>Edytuj</span><span style="color:#C2410C">Usuń</span></div></div></div>
+  <div class="row" style="padding:8px 0"><span class="tb sm grow"{T(6)}>Pokaż wszystkie (4)</span><span class="mut sm">Zamknięte: 1</span></div></div>
 </div>''', "Pulpit"), [
- (1, "Dzwonek otwiera <b>ustawienia przypomnień</b>: co ile miesięcy które badanie, przypomnienia jednorazowe i powiadomienia."),
+ (1, "Dzwonek otwiera <b>ustawienia przypomnień</b>: co ile miesięcy które badanie, kiedy przypominać i powiadomienia."),
  (2, "Kafelek zwierzaka otwiera jego <b>profil</b>. Kafelki są ułożone od zwierzaka, który najpilniej wymaga uwagi. „Zaległe” to liczba badań po terminie."),
- (3, "<b>Dodaj wpis</b> otwiera formularz wizyty od razu z właściwym zwierzakiem i badaniem."),
- (4, "Dzwonek przy alercie pokazuje go od razu jako powiadomienie w telefonie – tak to będzie wyglądać."),
- (5, "Alert o kończącym się leku prowadzi do karty <b>Leki</b>, gdzie uzupełnisz zapas."),
- (6, "<b>Zalecenie</b> otwiera wpis z wizyty, z którego pochodzi przypomnienie."),
+ (5, "Alert o kończącym się leku prowadzi do karty <b>Leki</b>, gdzie uzupełnisz zapas. „Uzupełnij wizytę” prowadzi do wizyty, która już się odbyła i czeka na wyniki."),
  (7, "<b>Przesuń</b> – przypomni o zaległym badaniu ponownie za 1, 2, 3 albo 6 miesięcy. Każdy zaległy termin można przesunąć raz; nowy wpis z tym badaniem liczy termin od nowa."),
- (9, "<b>Nie przypominaj</b> (przekreślony dzwonek): przy terminie badania wybierasz „Wyłącz dla zwierzaka” (np. gdy lekarz uznał badanie za zbędne; włączysz je w profilu w częstotliwości) albo „Ukryj do następnego terminu”. Przypomnienie z zalecenia albo własne po prostu usuwasz. Zaraz potem można to cofnąć."),
+ (9, "<b>Nie przypominaj</b> (przekreślony dzwonek): „Wyłącz dla zwierzaka” (np. gdy lekarz uznał badanie za zbędne; włączysz je w profilu w częstotliwości) albo „Ukryj do następnego terminu”. Zaraz potem można to cofnąć."),
+ (3, "<b>Przypomnienia jednorazowe</b> – z zaleceń w wypisie, po wynikach poza normą albo własne. Widać te po terminie (na czerwono) i z najbliższych 30 dni. Zamyka je późniejszy wpis z tym badaniem. Sekcję można zwinąć strzałką."),
+ (4, "<b>+ Przypomnienie</b> – nowe przypomnienie dla zwierzaka: co (badanie z listy albo własny opis) i kiedy (data albo „za N miesięcy”)."),
+ (6, "<b>Pokaż wszystkie</b> rozwija pełną listę, także dalsze terminy. „Zamknięte” pokazuje przypomnienia już załatwione; można je stamtąd usunąć."),
  (8, "<b>?</b> włącza <b>tryb pomocy</b>. Przy elementach ekranu pojawiają się kółka „?”, a dotknięcie kółka pokazuje pod elementem krótkie objaśnienie. „Gotowe” albo „wstecz” wyłącza tryb. Znak „?” jest na każdej karcie i w profilu zwierzaka."),
+]))
+
+# 1b. Kalendarz (na Pulpicie)
+days = ""
+import calendar
+for wk in calendar.Calendar(0).monthdayscalendar(2026, 11):
+    for dd in wk:
+        if dd == 0: days += "<div></div>"; continue
+        mark = ""
+        if dd in (2, 14): mark = '<i style="display:block;width:6px;height:6px;border-radius:50%;background:#0F6B5C;margin:2px auto 0"></i>'
+        if dd == 20: mark = '<i style="display:block;width:8px;height:8px;border-radius:50%;border:2px solid #C2410C;margin:1px auto 0"></i>'
+        st = "background:#0F6B5C;color:#fff;border-radius:50%;" if dd == 23 else ("background:#DCEBE7;border-radius:12px;" if dd == 14 else "")
+        tap = T(3) if dd == 14 else ""
+        days += f'<div style="text-align:center;padding:6px 0;{st}"{tap}>{dd}{mark}</div>'
+S.append(("kalendarz", "Kalendarz", "Niżej na Pulpicie: wszystkie wizyty, badania, terminy i objawy w jednym miejscu.", page(f'''
+<div class="pad"><h2 style="margin-top:4px">▾ Kalendarz</h2>
+ {petchips(None, tap=T(1))}
+ <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px"{T(5)}><span class="chip on">Wizyty i badania</span><span class="chip on">Terminy i przypomnienia</span><span class="chip">Objawy gastryczne</span><span class="chip">Objawy behawioralne</span></div>
+ <div class="card"><div class="row"><span style="font-size:20px">‹</span><span class="grow" style="text-align:center;font-size:18px;font-weight:600"{T(2)}>Listopad 2026 ▾</span><span style="font-size:20px">›</span></div>
+  <div style="display:grid;grid-template-columns:repeat(7,1fr);font-size:12px;color:#56635D;text-align:center;margin-top:8px"><div>pn</div><div>wt</div><div>śr</div><div>cz</div><div>pt</div><div>so</div><div>nd</div></div>
+  <div style="display:grid;grid-template-columns:repeat(7,1fr);font-size:14px">{days}</div>
+  <div class="row mut sm" style="margin-top:8px;gap:14px"><span>● wpis / wizyta</span><span>○ termin badania</span></div></div>
+ <h2 style="font-size:16px">14 listopada 2026</h2>
+ <div class="card"{T(4)}><div class="row">{AV(*P,32)}<div class="grow"><div class="b">Szczepienie</div><div class="mut sm">Pestka · Wizyta</div></div></div></div>
+</div>''', "Pulpit"), [
+ (1, "Filtr zwierzaka – pokaż wszystkie albo tylko jednego."),
+ (5, "Filtr rodzajów – wizyty i badania, terminy i przypomnienia, objawy gastryczne, objawy behawioralne. Można zaznaczyć kilka; działa na kropki i na listę pod kalendarzem. Pomiary domowe i kuweta nie trafiają do kalendarza."),
+ (2, "Dotknij nazwy miesiąca, aby od razu <b>wybrać miesiąc i rok</b>. Strzałki przesuwają o miesiąc."),
+ (3, "Dzień z kropką ma wpisy, kółko oznacza termin badania. Dotknięcie dnia pokazuje listę poniżej."),
+ (4, "Dotknij wpisu, aby go otworzyć. Po powrocie kalendarz pokaże ten sam miesiąc i dzień."),
 ]))
 
 # 2. Zwierzaki
@@ -221,34 +254,6 @@ S.append(("import", "Import wyników", "Wyniki z PDF-ów i zdjęć z kliniki tra
  (6, "<b>Kuweta i wymioty z arkusza</b> z pliku CSV albo Excel (.xlsx). Pierwszy wiersz to nagłówki: <b>Data</b>, <b>Zwierzak</b>, <b>Rodzaj</b> (kał, mocz, wymioty, biegunka) oraz opcjonalnie <b>Godzina</b>, <b>Typ</b> (kał 1–7 w skali Purina; kolumna nazwana „Skala bristolska” jest przeliczana na Purinę; rodzaj wymiotów), <b>Liczba</b> i <b>Komentarz</b>. Jeden wiersz to jedno zdarzenie; mocz można wpisać jednym wierszem na dzień z liczbą. Przed zapisem przypisujesz imiona z pliku do zwierzaków. Wpisy już zapisane są pomijane, a cały import można cofnąć."),
 ]))
 
-# 7. Kalendarz
-days = ""
-import calendar
-for wk in calendar.Calendar(0).monthdayscalendar(2026, 11):
-    for dd in wk:
-        if dd == 0: days += "<div></div>"; continue
-        mark = ""
-        if dd in (2, 14): mark = '<i style="display:block;width:6px;height:6px;border-radius:50%;background:#0F6B5C;margin:2px auto 0"></i>'
-        if dd == 20: mark = '<i style="display:block;width:8px;height:8px;border-radius:50%;border:2px solid #C2410C;margin:1px auto 0"></i>'
-        st = "background:#0F6B5C;color:#fff;border-radius:50%;" if dd == 23 else ("background:#DCEBE7;border-radius:12px;" if dd == 14 else "")
-        tap = T(3) if dd == 14 else ""
-        days += f'<div style="text-align:center;padding:6px 0;{st}"{tap}>{dd}{mark}</div>'
-S.append(("kalendarz", "Kalendarz", "Wszystkie wpisy i terminy badań w jednym miejscu.", page(f'''
-<div class="pad"><div class="h1">Kalendarz</div>
- {petchips(None, tap=T(1))}
- <div class="card"><div class="row"><span style="font-size:20px">‹</span><span class="grow" style="text-align:center;font-size:18px;font-weight:600"{T(2)}>Listopad 2026 ▾</span><span style="font-size:20px">›</span></div>
-  <div style="display:grid;grid-template-columns:repeat(7,1fr);font-size:12px;color:#56635D;text-align:center;margin-top:8px"><div>pn</div><div>wt</div><div>śr</div><div>cz</div><div>pt</div><div>so</div><div>nd</div></div>
-  <div style="display:grid;grid-template-columns:repeat(7,1fr);font-size:14px">{days}</div>
-  <div class="row mut sm" style="margin-top:8px;gap:14px"><span>● wpis / wizyta</span><span>○ termin badania</span></div></div>
- <h2 style="font-size:16px">14 listopada 2026</h2>
- <div class="card"{T(4)}><div class="row">{AV(*P,32)}<div class="grow"><div class="b">Szczepienie</div><div class="mut sm">Pestka · Wizyta</div></div></div></div>
-</div>''', "Kalendarz"), [
- (1, "Filtr zwierzaka – pokaż wszystkie albo tylko jednego."),
- (2, "Dotknij nazwy miesiąca, aby od razu <b>wybrać miesiąc i rok</b>. Strzałki przesuwają o miesiąc."),
- (3, "Dzień z kropką ma wpisy, kółko oznacza termin badania. Dotknięcie dnia pokazuje listę poniżej."),
- (4, "Dotknij wpisu, aby go otworzyć. Po powrocie kalendarz pokaże ten sam miesiąc i dzień."),
-]))
-
 # 8. Leki
 S.append(("leki", "Leki i dobrostan", "Leki podawane każdemu zwierzakowi, pogrupowane według godzin, dobrostan i zapasy.", page(f'''
 <div class="pad"><div class="h1">Leki i dobrostan</div>
@@ -353,14 +358,12 @@ S.append(("przypomnienia", "Przypomnienia", "Co ile miesięcy które badanie i k
  <div class="tb" style="margin:6px 0"{T(2)}>+ Własne przypomnienie</div>
  <div class="hint">Częstotliwość badań zależy od zdrowia kota lub psa, zweryfikuj zalecenia ze swoim weterynarzem</div>
  <h2>Przypomnienia jednorazowe</h2>
- <div class="card"><div class="row"><div class="grow"><div class="b">Mruczek · Kontrola biochemii za 3 miesiące</div><div class="mut sm">02.02.2027</div></div><span class="tb"{T(3)}>⋮</span></div></div>
- <div class="tb"{T(4)}>+ Jednorazowe przypomnienie</div>
+ <div class="card"{T(3)}><div class="sm">Przypomnienia jednorazowe są teraz na Pulpicie, pod „Wymaga uwagi”.</div><div style="margin-top:8px"><span class="btn o">Przejdź na Pulpit</span></div></div>
  <h2>Kiedy przypominać</h2><div class="card"><div class="row"{T(5)}><span class="chip">W dniu terminu</span><span class="chip on">7 dni przed</span><span class="chip">30 dni przed</span></div></div>
 </div>''', "Pulpit"), [
  (1, "Dotknij badania, aby zmienić <b>częstotliwość</b>, nazwę, śledzenie albo je usunąć."),
  (2, "Własne przypomnienia – np. odrobaczanie co 3 miesiące."),
- (3, "Przypomnienie jednorazowe: zmień termin, edytuj, przenieś na innego zwierzaka albo usuń."),
- (4, "Nowe przypomnienie jednorazowe – termin datą albo „Za N miesięcy”."),
+ (3, "Przypomnienia jednorazowe (z zaleceń, po wynikach poza normą i własne) przeniesiono na <b>Pulpit</b> – tam je dodasz, zmienisz i usuniesz."),
  (5, "Z jakim wyprzedzeniem badanie ma się pojawiać jako „wkrótce” i w powiadomieniach."),
 ]))
 

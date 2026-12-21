@@ -1,5 +1,9 @@
 # Historia zmian KitkuApp
 
+## 0.65.3 — 21.12.2026
+- Tylko testowa wersja z asystentem AI: pobieranie modelu jest śledzone po przejściu na inny ekran i po ponownym otwarciu aplikacji. Asystent włącza się sam, gdy model jest gotowy.
+- Aplikacja pokazuje przyczynę błędu pobierania, a przy braku postępu wolne miejsce i przycisk „Spróbuj ponownie”.
+
 ## 0.65.2 — 21.12.2026
 - Sekcja „Pielęgnacja” w karcie Leki nazywa się teraz „Dobrostan”, karta „Leki i dobrostan”. Kanał powiadomień w ustawieniach telefonu też nazywa się „Dobrostan”.
 

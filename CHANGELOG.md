@@ -1,5 +1,13 @@
 # Historia zmian KitkuApp
 
+## 0.70.0 — 21.12.2026 (na prośbę użytkownika)
+- Nowe Ustawienia otwierane kołem zębatym na Pulpicie (zamiast dzwonka). Mają karty u góry: Powiadomienia, Kopia zapasowa, Współpraca, Wygląd i informacje.
+- Powiadomienia: co ile badać, kiedy przypominać, a także włączniki leków, dobrostanu i zapasów (te same co w karcie Leki).
+- Częstotliwość badań ustawiana osobno „u kotów” i „u psów”. Wiersz psów pojawia się, gdy masz psa.
+- Karta Dane służy teraz tylko do importu wyników: pliki PDF i zdjęcia oraz folder z wynikami.
+- Usunięty import kuwety i wymiotów z arkusza. Wcześniej zaimportowane wpisy zostają.
+- Ujednolicone nazwy: „+ Wizyta” zamiast „+ Wpis”, „Nowa wizyta”, legenda kalendarza „wizyta lub badanie / termin lub przypomnienie”.
+
 ## 0.69.0 — 21.12.2026 (na prośbę użytkownika)
 - Kalendarz przeniesiony na Pulpit, pod „Wymaga uwagi”. Osobna karta Kalendarz zniknęła z dolnego paska.
 - Kalendarz ma filtr rodzajów: wizyty i badania, terminy i przypomnienia, objawy gastryczne, objawy behawioralne. Filtr działa na kropki i listę pod kalendarzem.

@@ -45,7 +45,7 @@
   "steps": [
    [
     1,
-    "Dzwonek otwiera <b>ustawienia przypomnień</b>: co ile miesięcy które badanie, kiedy przypominać i powiadomienia."
+    "Koło zębate otwiera <b>Ustawienia</b>: powiadomienia (co ile badać, kiedy przypominać, leki, dobrostan, zapasy), kopię zapasową, współpracę oraz wygląd i informacje o aplikacji."
    ],
    [
     2,
@@ -314,7 +314,7 @@
     5.92
    ],
    "2": [
-    77.89,
+    75.06,
     6.16
    ],
    "3": [
@@ -337,7 +337,7 @@
    ],
    [
     2,
-    "<b>+ Wpis</b> dodaje ręcznie wizytę lub wynik. Data w przyszłości tworzy zaplanowaną wizytę z przypomnieniem."
+    "<b>+ Wizyta</b> dodaje ręcznie wizytę z wynikami. Data w przyszłości tworzy zaplanowaną wizytę z przypomnieniem."
    ],
    [
     3,
@@ -355,8 +355,8 @@
  },
  {
   "slug": "wpis-nowy",
-  "title": "Nowy wpis",
-  "intro": "Ręczny wpis wizyty lub badania – z wynikami, które trafią na wykresy i do stanu zdrowia.",
+  "title": "Nowa wizyta",
+  "intro": "Ręczne dodanie wizyty – z wynikami, które trafią na wykresy i do stanu zdrowia.",
   "h": 947,
   "taps": {
    "1": [
@@ -463,33 +463,29 @@
  },
  {
   "slug": "import",
-  "title": "Import wyników",
-  "intro": "Wyniki z PDF-ów i zdjęć z kliniki trafiają do historii bez przepisywania.",
+  "title": "Dane – import wyników",
+  "intro": "Karta Dane: wyniki z PDF-ów i zdjęć z kliniki trafiają do historii bez przepisywania.",
   "h": 844,
   "taps": {
    "1": [
     5.13,
-    20.73
+    15.4
    ],
    "2": [
     53.8,
-    20.62
+    15.28
    ],
    "3": [
     8.46,
-    42.89
+    37.56
    ],
    "4": [
     59.25,
-    46.33
+    41.0
    ],
    "5": [
     5.13,
-    53.08
-   ],
-   "6": [
-    5.13,
-    64.1
+    47.75
    ]
   },
   "steps": [
@@ -512,10 +508,6 @@
    [
     5,
     "<b>Dodaj wszystkie gotowe</b> zapisuje naraz wszystkie rozpoznane dokumenty."
-   ],
-   [
-    6,
-    "<b>Kuweta i wymioty z arkusza</b> z pliku CSV albo Excel (.xlsx). Pierwszy wiersz to nagłówki: <b>Data</b>, <b>Zwierzak</b>, <b>Rodzaj</b> (kał, mocz, wymioty, biegunka) oraz opcjonalnie <b>Godzina</b>, <b>Typ</b> (kał 1–7 w skali Purina; kolumna nazwana „Skala bristolska” jest przeliczana na Purinę; rodzaj wymiotów), <b>Liczba</b> i <b>Komentarz</b>. Jeden wiersz to jedno zdarzenie; mocz można wpisać jednym wierszem na dzień z liczbą. Przed zapisem przypisujesz imiona z pliku do zwierzaków. Wpisy już zapisane są pomijane, a cały import można cofnąć."
    ]
   ]
  },
@@ -743,31 +735,31 @@
  },
  {
   "slug": "przypomnienia",
-  "title": "Przypomnienia",
-  "intro": "Co ile miesięcy które badanie i kiedy dostawać powiadomienia. Otwierane dzwonkiem na Pulpicie.",
-  "h": 844,
+  "title": "Ustawienia – powiadomienia",
+  "intro": "Ustawienia otwiera koło zębate na Pulpicie. Pierwsza karta: co ile badać, kiedy przypominać i powiadomienia o lekach, dobrostanie i zapasach.",
+  "h": 957,
   "taps": {
    "1": [
     8.46,
-    10.55
+    18.18
    ],
    "2": [
     5.13,
-    37.56
-   ],
-   "3": [
-    5.13,
-    52.49
+    51.72
    ],
    "5": [
     8.46,
-    72.27
+    66.25
+   ],
+   "3": [
+    5.13,
+    78.06
    ]
   },
   "steps": [
    [
     1,
-    "Dotknij badania, aby zmienić <b>częstotliwość</b>, nazwę, śledzenie albo je usunąć."
+    "Każde badanie ma przełącznik śledzenia i osobną <b>częstotliwość u kotów i u psów</b> (wiersz psów pojawia się, gdy masz psa). „edytuj” zmienia nazwę, „usuń” usuwa przypomnienie."
    ],
    [
     2,
@@ -775,7 +767,7 @@
    ],
    [
     3,
-    "Przypomnienia jednorazowe (z zaleceń, po wynikach poza normą i własne) przeniesiono na <b>Pulpit</b> – tam je dodasz, zmienisz i usuniesz."
+    "Powiadomienia o <b>lekach, dobrostanie i zapasach</b> – te same przełączniki co w karcie Leki. Przypomnienia jednorazowe są na Pulpicie."
    ],
    [
     5,
@@ -785,37 +777,37 @@
  },
  {
   "slug": "dane",
-  "title": "Kopia, wygląd i informacje",
-  "intro": "Dalsza część karty „Dane i ustawienia”.",
-  "h": 1409,
+  "title": "Ustawienia – kopia, współpraca, wygląd",
+  "intro": "Pozostałe karty Ustawień: Kopia zapasowa, Współpraca oraz Wygląd i informacje.",
+  "h": 1466,
   "taps": {
    "1": [
     8.46,
-    15.61
+    16.17
    ],
    "2": [
     8.46,
-    18.88
-   ],
-   "4": [
-    5.13,
-    24.41
-   ],
-   "7": [
-    5.13,
-    50.46
+    19.3
    ],
    "3": [
     8.46,
-    64.09
+    28.24
+   ],
+   "4": [
+    5.13,
+    35.74
+   ],
+   "7": [
+    5.13,
+    60.78
    ],
    "5": [
     82.31,
-    75.76
+    77.93
    ],
    "6": [
     34.5,
-    84.81
+    85.4
    ]
   },
   "steps": [

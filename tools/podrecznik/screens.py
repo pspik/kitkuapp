@@ -15,12 +15,16 @@ def petchips(sel, names=("Mruczek", "Pestka", "Luna"), tap=""):
 def petcard(n, sub):
     img, c = PHOTO[n]
     return f'<div class="card" style="display:flex;align-items:center;gap:12px;padding:10px 12px"><img src="{IMGBASE}{img}" style="width:52px;height:52px;border-radius:50%"><div><div class="b" style="font-size:22px">{n}</div><div class="mut sm">{sub}</div></div></div>'
+def stabs(active):
+    t = ["Powiadomienia", "Kopia zapasowa", "Współpraca", "Wygląd i informacje"]
+    return '<div style="display:flex;gap:2px;overflow:hidden;border-bottom:1px solid #DDE3E0;margin:6px -16px 8px;padding:0 10px;white-space:nowrap">' + "".join(
+        f'<span style="padding:9px 12px;font-size:14px;{"color:#0F6B5C;font-weight:600;border-bottom:2.5px solid #0F6B5C" if x == active else "color:#56635D"}">{x}</span>' for x in t) + "</div>"
 S = []
 
 # 1. Pulpit
 S.append(("pulpit", "Pulpit", "Pulpit to ekran startowy. Od razu widać, które zwierzaki wymagają uwagi, co trzeba zrobić i co czeka w kalendarzu.", page(f'''
 <div class="pad">
- <div class="row"><div class="h1 grow">KitkuApp</div><span style="width:30px;height:30px;border-radius:15px;border:1.5px solid #0F6B5C;color:#0F6B5C;font-weight:700;display:inline-flex;align-items:center;justify-content:center;margin-right:10px"{T(8)}>?</span><span class="tb" style="font-size:20px"{T(1)}>🔔</span></div>
+ <div class="row"><div class="h1 grow">KitkuApp</div><span style="width:30px;height:30px;border-radius:15px;border:1.5px solid #0F6B5C;color:#0F6B5C;font-weight:700;display:inline-flex;align-items:center;justify-content:center;margin-right:10px"{T(8)}>?</span><span class="tb" style="font-size:20px"{T(1)}>⚙️</span></div>
  <div class="mut">poniedziałek, 23 listopada 2026</div>
  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px">
   <div class="card" style="padding:10px;margin:0"{T(2)}><div class="row">{AV(*M,22)}<span class="b">Mruczek</span></div><div class="mut sm" style="margin:4px 0">8 lat 6 mies.</div><span class="pill over">Zaległe: 2</span></div>
@@ -38,7 +42,7 @@ S.append(("pulpit", "Pulpit", "Pulpit to ekran startowy. Od razu widać, które 
   <div class="row" style="align-items:flex-start;padding:8px 0;border-bottom:1px solid #EDF0EE">{AV(*M,32)}<div class="grow"><div class="b">Mruczek: mocz</div><div class="mut sm">Jednorazowe, dodane 01.11.2026</div><div class="b sm">termin 12.12.2026</div><div class="row tb sm" style="gap:14px;margin-top:4px"><span>Zmień termin</span><span>Edytuj</span><span style="color:#C2410C">Usuń</span></div></div></div>
   <div class="row" style="padding:8px 0"><span class="tb sm grow"{T(6)}>Pokaż wszystkie (4)</span><span class="mut sm">Zamknięte: 1</span></div></div>
 </div>''', "Pulpit"), [
- (1, "Dzwonek otwiera <b>ustawienia przypomnień</b>: co ile miesięcy które badanie, kiedy przypominać i powiadomienia."),
+ (1, "Koło zębate otwiera <b>Ustawienia</b>: powiadomienia (co ile badać, kiedy przypominać, leki, dobrostan, zapasy), kopię zapasową, współpracę oraz wygląd i informacje o aplikacji."),
  (2, "Kafelek zwierzaka otwiera jego <b>profil</b>. Kafelki są ułożone od zwierzaka, który najpilniej wymaga uwagi. „Zaległe” to liczba badań po terminie."),
  (5, "Alert o kończącym się leku prowadzi do karty <b>Leki</b>, gdzie uzupełnisz zapas. „Uzupełnij wizytę” prowadzi do wizyty, która już się odbyła i czeka na wyniki."),
  (7, "<b>Przesuń</b> – przypomni o zaległym badaniu ponownie za 1, 2, 3 albo 6 miesięcy. Każdy zaległy termin można przesunąć raz; nowy wpis z tym badaniem liczy termin od nowa."),
@@ -68,7 +72,7 @@ S.append(("kalendarz", "Kalendarz", "Niżej na Pulpicie: wszystkie wizyty, badan
  <div class="card"><div class="row"><span style="font-size:20px">‹</span><span class="grow" style="text-align:center;font-size:18px;font-weight:600"{T(2)}>Listopad 2026 ▾</span><span style="font-size:20px">›</span></div>
   <div style="display:grid;grid-template-columns:repeat(7,1fr);font-size:12px;color:#56635D;text-align:center;margin-top:8px"><div>pn</div><div>wt</div><div>śr</div><div>cz</div><div>pt</div><div>so</div><div>nd</div></div>
   <div style="display:grid;grid-template-columns:repeat(7,1fr);font-size:14px">{days}</div>
-  <div class="row mut sm" style="margin-top:8px;gap:14px"><span>● wpis / wizyta</span><span>○ termin badania</span></div></div>
+  <div class="row mut sm" style="margin-top:8px;gap:14px"><span>● wizyta lub badanie</span><span>○ termin lub przypomnienie</span></div></div>
  <h2 style="font-size:16px">14 listopada 2026</h2>
  <div class="card"{T(4)}><div class="row">{AV(*P,32)}<div class="grow"><div class="b">Szczepienie</div><div class="mut sm">Pestka · Wizyta</div></div></div></div>
 </div>''', "Pulpit"), [
@@ -166,7 +170,7 @@ S.append(("profil", "Profil zwierzaka", "Najważniejsze informacje o zdrowiu jed
 S.append(("historia", "Historia zwierzaka", "Niżej w profilu jest pełna historia wizyt, badań i diet.", page(f'''
 <div class="pad">
  <div class="row" style="margin:14px 0 10px"><span style="font-size:20px;font-weight:500">Historia</span>
-  <div class="in grow" style="margin:0 8px;padding:10px;color:#56635D"{T(1)}>🔍 kreat</div><span class="btn"{T(2)}>+ Wpis</span></div>
+  <div class="in grow" style="margin:0 8px;padding:10px;color:#56635D"{T(1)}>🔍 kreat</div><span class="btn"{T(2)}>+ Wizyta</span></div>
  <div class="mut sm" style="margin-bottom:8px">Znaleziono: 3</div>
  <div class="card"{T(3)}><div class="row" style="align-items:flex-start"><div style="width:56px"><div class="b">02 lis</div><div class="mut">2026</div></div><div class="grow"><div class="b">Biochemia krwi, Profil nerkowy</div><div class="mut">Badanie · wiek 8 lat 6 mies.</div><div style="margin-top:6px"><span class="pill over">2 poza normą</span></div></div></div></div>
  <div class="card" style="border:2px solid #CA8A04"{T(5)}><div class="row" style="align-items:flex-start"><div style="width:56px"><div class="b">20 lis</div><div class="mut">2026</div></div><div class="grow"><div class="b">Kontrola nerek</div><div class="mut">Wizyta · wiek 8 lat 6 mies.</div></div></div>
@@ -176,15 +180,15 @@ S.append(("historia", "Historia zwierzaka", "Niżej w profilu jest pełna histor
  <div class="card"><div class="row" style="align-items:flex-start"><div style="width:56px"><div class="b">18 lis</div><div class="mut">2025</div></div><div class="grow"><div class="b">Biochemia krwi</div><div class="mut">Badanie · wiek 7 lat 6 mies.</div><div style="margin-top:6px"><span class="pill over">1 poza normą</span></div></div></div></div>
 </div>''', "Zwierzaki"), [
  (1, "<b>Szukaj</b> filtruje historię na bieżąco – w tytułach, opisach, interpretacjach i lekach. Polskie znaki nie mają znaczenia."),
- (2, "<b>+ Wpis</b> dodaje ręcznie wizytę lub wynik. Data w przyszłości tworzy zaplanowaną wizytę z przypomnieniem."),
+ (2, "<b>+ Wizyta</b> dodaje ręcznie wizytę z wynikami. Data w przyszłości tworzy zaplanowaną wizytę z przypomnieniem."),
  (3, "Dotknij wpisu, aby zobaczyć <b>szczegóły i wyniki</b>. Po cofnięciu wrócisz w to samo miejsce listy."),
  (4, "Kreska z rokiem oddziela wpisy z kolejnych lat."),
  (5, "Wizyta dodana wcześniej z datą w przyszłości, która już się odbyła, jest wyróżniona: <b>Uzupełnij</b> wpisuje wyniki ręcznie, <b>Dodaj skan</b> otwiera import – skan z tego dnia uzupełni ten wpis."),
 ]))
 
 # 4b. Nowy wpis
-S.append(("wpis-nowy", "Nowy wpis", "Ręczny wpis wizyty lub badania – z wynikami, które trafią na wykresy i do stanu zdrowia.", page(f'''
-<div class="pad"><div class="top"><span class="back">←</span><span class="sp">Nowy wpis</span><span class="tb">Zapisz</span></div>
+S.append(("wpis-nowy", "Nowa wizyta", "Ręczne dodanie wizyty – z wynikami, które trafią na wykresy i do stanu zdrowia.", page(f'''
+<div class="pad"><div class="top"><span class="back">←</span><span class="sp">Nowa wizyta</span><span class="tb">Zapisz</span></div>
  <div class="card" style="margin:0 0 8px;background:#E3EBFB;border:0;font-size:13px">Ten formularz służy do ręcznego wpisania informacji z wizyty u weterynarza (rozpoznanie, zalecenia, wyniki). Pomiary domowe dodawaj w profilu zwierzaka – przyciskami pomiarów domowych.</div>
  {petchips("Mruczek")}
  <div class="lab">Badania (resetują liczniki)</div>
@@ -233,9 +237,9 @@ S.append(("wpis", "Szczegóły wpisu", "Pełny opis wizyty lub badania: wyniki z
 ]))
 
 # 6. Import
-S.append(("import", "Import wyników", "Wyniki z PDF-ów i zdjęć z kliniki trafiają do historii bez przepisywania.", page(f'''
-<div class="pad"><div class="h1">Dane i ustawienia</div>
- <h2 style="font-size:22px">Import</h2><h2>Wyniki badań</h2>
+S.append(("import", "Dane – import wyników", "Karta Dane: wyniki z PDF-ów i zdjęć z kliniki trafiają do historii bez przepisywania.", page(f'''
+<div class="pad"><div class="h1">Dane</div>
+ <h2>Wyniki badań</h2>
  <div class="row"><span class="btn"{T(1)}>Wybierz PDF lub zdjęcia</span><span class="btn o"{T(2)}>Folder z wynikami</span></div>
  <div class="card" style="margin-top:12px"><div class="row">{AV(*M,32)}<div class="grow"><div class="b">Mruczek · 02.11.2026</div><div class="mut sm">Wynik laboratoryjny Vetlab · Biochemia krwi</div></div></div>
   <div class="mut sm" style="margin-top:8px">Wyniki: Biochemia (12) · 2 poza normą</div>
@@ -243,15 +247,12 @@ S.append(("import", "Import wyników", "Wyniki z PDF-ów i zdjęć z kliniki tra
   <div class="row" style="margin-top:6px"{T(3)}><span>☑</span><span>Przypomnij o kontroli wyników poza normą</span></div>
   <div class="row" style="margin-top:10px;justify-content:flex-end"><span class="tb">Odrzuć</span><span class="btn"{T(4)}>Dodaj do historii</span></div></div>
  <div style="margin-top:4px"><span class="btn o"{T(5)}>Dodaj wszystkie gotowe (3)</span></div>
- <h2>Kuweta i wymioty z arkusza</h2>
- <div class="row"><span class="btn"{T(6)}>Wybierz plik</span><span class="btn o">Jak przygotować plik</span></div>
 </div>''', "Dane"), [
  (1, "<b>Wybierz PDF lub zdjęcia</b> – karty wizyt, wyniki z laboratorium, opisy USG, TK, echa serca, skany. Można wybrać wiele plików naraz."),
  (2, "<b>Folder z wynikami</b> – wskaż jeden stały folder (np. na Dysku Google), a „Sprawdź folder” wczyta tylko pliki, których jeszcze nie było. Pliki są rozpoznawane po nazwie i rozmiarze, więc przeniesienie ich do innego folderu niczego nie dubluje. Aplikacja może sprawdzać folder przy uruchomieniu – nowe pliki pojawiają się wtedy na Pulpicie do przejrzenia. Przy wpisach z pliku jest przycisk „Otwórz plik ↗”."),
  (3, "Gdy są wyniki poza normą, aplikacja może dodać przypomnienie o kontroli za miesiąc."),
  (4, "Sprawdź, czy zwierzak i data się zgadzają, i <b>dodaj do historii</b>. Duplikaty (ten sam zwierzak i dzień) są wykrywane."),
  (5, "<b>Dodaj wszystkie gotowe</b> zapisuje naraz wszystkie rozpoznane dokumenty."),
- (6, "<b>Kuweta i wymioty z arkusza</b> z pliku CSV albo Excel (.xlsx). Pierwszy wiersz to nagłówki: <b>Data</b>, <b>Zwierzak</b>, <b>Rodzaj</b> (kał, mocz, wymioty, biegunka) oraz opcjonalnie <b>Godzina</b>, <b>Typ</b> (kał 1–7 w skali Purina; kolumna nazwana „Skala bristolska” jest przeliczana na Purinę; rodzaj wymiotów), <b>Liczba</b> i <b>Komentarz</b>. Jeden wiersz to jedno zdarzenie; mocz można wpisać jednym wierszem na dzień z liczbą. Przed zapisem przypisujesz imiona z pliku do zwierzaków. Wpisy już zapisane są pomijane, a cały import można cofnąć."),
 ]))
 
 # 8. Leki
@@ -348,33 +349,34 @@ S.append(("wykresy", "Wyniki", "Wykresy wyników w czasie – z zaznaczoną norm
 ]))
 
 # 11. Przypomnienia
-S.append(("przypomnienia", "Przypomnienia", "Co ile miesięcy które badanie i kiedy dostawać powiadomienia. Otwierane dzwonkiem na Pulpicie.", page(f'''
-<div class="pad"><div class="top"><span class="back">←</span><span class="sp">Przypomnienia</span></div>
- <div class="card" style="padding:4px 12px">
-  <div class="row" style="padding:10px 0;border-bottom:1px solid #EDF0EE"{T(1)}><div class="grow"><div class="b">Morfologia krwi</div><div class="mut sm">co 6 mies. · śledzone</div></div>✎</div>
+S.append(("przypomnienia", "Ustawienia – powiadomienia", "Ustawienia otwiera koło zębate na Pulpicie. Pierwsza karta: co ile badać, kiedy przypominać i powiadomienia o lekach, dobrostanie i zapasach.", page(f'''
+<div class="pad"><div class="top"><span class="back">←</span><span class="sp">Ustawienia</span></div>{stabs("Powiadomienia")}
+ <h2 style="margin-top:4px">Co ile badać</h2><div class="card" style="padding:4px 12px">
+  <div style="padding:10px 0;border-bottom:1px solid #EDF0EE"{T(1)}><div class="row"><div class="grow"><div class="b">Kontrola gruczołów okołoodbytniczych</div><div class="tb sm">edytuj · <span style="color:#C2410C">usuń</span></div></div><span class="chip on">śledzone</span></div><div class="row sm" style="margin-top:6px"><span class="grow">u kotów</span><span class="chip">−</span><b style="margin:0 8px">co 12 mies.</b><span class="chip">+</span></div><div class="row sm" style="margin-top:6px"><span class="grow">u psów</span><span class="chip">−</span><b style="margin:0 8px">co 6 mies.</b><span class="chip">+</span></div></div>
   <div class="row" style="padding:10px 0;border-bottom:1px solid #EDF0EE"><div class="grow"><div class="b">Biochemia krwi</div><div class="mut sm">co 6 mies. · śledzone</div></div>✎</div>
   <div class="row" style="padding:10px 0;border-bottom:1px solid #EDF0EE"><div class="grow"><div class="b">USG jamy brzusznej</div><div class="mut sm">co 12 mies. · śledzone</div></div>✎</div>
   <div class="row" style="padding:10px 0"><div class="grow"><div class="b">Pomiar ciśnienia</div><div class="mut sm">co 6 mies. · śledzone</div></div>✎</div></div>
  <div class="tb" style="margin:6px 0"{T(2)}>+ Własne przypomnienie</div>
  <div class="hint">Częstotliwość badań zależy od zdrowia kota lub psa, zweryfikuj zalecenia ze swoim weterynarzem</div>
- <h2>Przypomnienia jednorazowe</h2>
- <div class="card"{T(3)}><div class="sm">Przypomnienia jednorazowe są teraz na Pulpicie, pod „Wymaga uwagi”.</div><div style="margin-top:8px"><span class="btn o">Przejdź na Pulpit</span></div></div>
  <h2>Kiedy przypominać</h2><div class="card"><div class="row"{T(5)}><span class="chip">W dniu terminu</span><span class="chip on">7 dni przed</span><span class="chip">30 dni przed</span></div></div>
+ <h2>Leki, dobrostan i zapasy</h2><div class="card"{T(3)}><div class="row"><span class="grow">Leki · 15 min przed</span><span class="chip on">wł.</span></div><div class="row" style="margin-top:6px"><span class="grow">Dobrostan</span><span class="chip on">wł.</span></div><div class="row" style="margin-top:6px"><span class="grow">Zapas mniejszy niż 7 dni</span><span class="chip">wył.</span></div></div>
 </div>''', "Pulpit"), [
- (1, "Dotknij badania, aby zmienić <b>częstotliwość</b>, nazwę, śledzenie albo je usunąć."),
+ (1, "Każde badanie ma przełącznik śledzenia i osobną <b>częstotliwość u kotów i u psów</b> (wiersz psów pojawia się, gdy masz psa). „edytuj” zmienia nazwę, „usuń” usuwa przypomnienie."),
  (2, "Własne przypomnienia – np. odrobaczanie co 3 miesiące."),
- (3, "Przypomnienia jednorazowe (z zaleceń, po wynikach poza normą i własne) przeniesiono na <b>Pulpit</b> – tam je dodasz, zmienisz i usuniesz."),
+ (3, "Powiadomienia o <b>lekach, dobrostanie i zapasach</b> – te same przełączniki co w karcie Leki. Przypomnienia jednorazowe są na Pulpicie."),
  (5, "Z jakim wyprzedzeniem badanie ma się pojawiać jako „wkrótce” i w powiadomieniach."),
 ]))
 
 # 12. Dane i ustawienia
-S.append(("dane", "Kopia, wygląd i informacje", "Dalsza część karty „Dane i ustawienia”.", page(f'''
+S.append(("dane", "Ustawienia – kopia, współpraca, wygląd", "Pozostałe karty Ustawień: Kopia zapasowa, Współpraca oraz Wygląd i informacje.", page(f'''
 <div class="pad">
- <h2 style="font-size:22px;border-top:1px solid #DDE3E0;padding-top:16px">Kopia i współpraca</h2><h2>Kopia zapasowa</h2>
+ <div class="top"><span class="back">←</span><span class="sp">Ustawienia</span></div>{stabs("Kopia zapasowa")}<h2 style="margin-top:4px">Kopia zapasowa</h2>
  <div class="card"><div class="mut sm">Plik kopii</div><div class="b">kitkuapp-kopia.json (Dysk Google)</div><div class="mut sm">Ostatnia kopia: dziś, 08:15</div>
   <div class="row" style="margin-top:8px"{T(1)}><span class="btn o">Nowy plik</span><span class="btn o">Istniejący plik</span></div>
   <div class="row" style="margin-top:8px"{T(2)}><span class="grow">Automatyczna kopia</span><span style="display:inline-block;width:44px;height:26px;border-radius:13px;background:#0F6B5C;position:relative"><i style="position:absolute;right:4px;top:4px;width:18px;height:18px;border-radius:50%;background:#fff"></i></span></div></div>
  <div style="height:1px;background:#E1E6E3;margin-top:24px"></div>
+ <h2>Przywracanie</h2><div class="card"><span class="btn o"{T(3)}>Przywróć z pliku kopii…</span></div>
+ {stabs("Współpraca")}
  <div class="row" style="margin-top:14px"{T(4)}><div class="grow"><div class="b" style="font-size:17px">Tryb współpracy</div><div class="mut sm">Wspólne dane z innymi opiekunami przez folder na dysku</div></div><span style="display:inline-block;width:44px;height:26px;border-radius:13px;background:#0F6B5C;position:relative"><i style="position:absolute;right:4px;top:4px;width:18px;height:18px;border-radius:50%;background:#fff"></i></span></div>
  <div class="card" style="margin-top:8px"><div class="mut sm">TWÓJ PLIK (ZAPISUJESZ TYLKO DO NIEGO)</div><div class="b">kitkuapp-ewa.json</div><div class="mut sm">zapis 11:52 · 12 Twoich zmian</div></div>
  <div class="card" style="margin-top:8px"><div class="mut sm">PLIK WSPÓŁOPIEKUNA (TYLKO ODCZYT)</div><div class="b">kitkuapp-jan.json · Jan</div><div class="mut sm">zmieniony 11:48 · wczytany 11:55</div></div>
@@ -382,11 +384,10 @@ S.append(("dane", "Kopia, wygląd i informacje", "Dalsza część karty „Dane 
  <div style="height:1px;background:#E1E6E3;margin-top:24px"></div>
  <h2>Udostępnij zwierzę</h2><div class="card"{T(7)}><div class="mut sm">Np. leki i diety dla petsittera albo komplet informacji dla nowego domu.</div><div class="row" style="margin-top:8px"><span class="btn">Eksportuj zwierzęta</span><span class="btn o">Importuj zwierzęta</span></div></div>
  <div style="height:1px;background:#E1E6E3;margin-top:24px"></div>
- <h2>Przywracanie</h2><div class="card"><span class="btn o"{T(3)}>Przywróć z pliku kopii…</span></div>
  <div style="height:1px;background:#E1E6E3;margin-top:24px"></div>
- <h2 style="font-size:22px;border-top:1px solid #DDE3E0;padding-top:16px">Wygląd</h2><div class="card"><div class="row"><div class="grow"><div class="b">Ciemny motyw</div><div class="mut sm">Jak w ustawieniach telefonu</div></div><span{T(5)} style="display:inline-block;width:44px;height:26px;border-radius:13px;border:2px solid #56635D;position:relative"><i style="position:absolute;left:4px;top:4px;width:14px;height:14px;border-radius:50%;background:#56635D"></i></span></div></div>
- <h2 style="font-size:22px;border-top:1px solid #DDE3E0;padding-top:16px">O aplikacji</h2><div class="card"><div class="mut">KitkuApp 0.50.0 · <u style="color:#0F6B5C"{T(6)}>lista zmian</u></div><div style="margin-top:4px;font-size:13px"><u style="color:#0F6B5C">Podręcznik użytkownika</u> <span class="mut">·</span> <u style="color:#0F6B5C">Polityka prywatności</u> <span class="mut">·</span> <u style="color:#0F6B5C">Pokaż powitanie</u></div><div style="margin-top:10px;font-size:13px">Jeśli masz jakieś uwagi lub pomysły, napisz na <u style="color:#0F6B5C">kitkuapp@gmail.com</u>, chętnie sprawdzę, czy da się je wprowadzić. Od początku rozwoju aplikacji uwagi użytkowników pomogły ją ulepszyć już 41 razy.</div></div>
-</div>''', "Dane"), [
+ {stabs("Wygląd i informacje")}<h2 style="margin-top:4px">Wygląd</h2><div class="card"><div class="row"><div class="grow"><div class="b">Ciemny motyw</div><div class="mut sm">Jak w ustawieniach telefonu</div></div><span{T(5)} style="display:inline-block;width:44px;height:26px;border-radius:13px;border:2px solid #56635D;position:relative"><i style="position:absolute;left:4px;top:4px;width:14px;height:14px;border-radius:50%;background:#56635D"></i></span></div></div>
+ <h2>O aplikacji</h2><div class="card"><div class="mut">KitkuApp 0.50.0 · <u style="color:#0F6B5C"{T(6)}>lista zmian</u></div><div style="margin-top:4px;font-size:13px"><u style="color:#0F6B5C">Podręcznik użytkownika</u> <span class="mut">·</span> <u style="color:#0F6B5C">Polityka prywatności</u> <span class="mut">·</span> <u style="color:#0F6B5C">Pokaż powitanie</u></div><div style="margin-top:10px;font-size:13px">Jeśli masz jakieś uwagi lub pomysły, napisz na <u style="color:#0F6B5C">kitkuapp@gmail.com</u>, chętnie sprawdzę, czy da się je wprowadzić. Od początku rozwoju aplikacji uwagi użytkowników pomogły ją ulepszyć już 41 razy.</div></div>
+</div>''', "Pulpit"), [
  (1, "Wskaż plik kopii – nowy albo istniejący (np. na Dysku Google). Dane zostają na telefonie i w tym pliku, nigdzie indziej."),
  (2, "<b>Automatyczna kopia</b> zapisuje plik po każdej zmianie danych."),
  (3, "<b>Przywracanie</b> wczytuje dane z kopii – np. na nowym telefonie."),

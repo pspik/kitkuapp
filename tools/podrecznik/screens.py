@@ -249,8 +249,8 @@ S.append(("kalendarz", "Kalendarz", "Wszystkie wpisy i terminy badań w jednym m
 ]))
 
 # 8. Leki
-S.append(("leki", "Leki i pielęgnacja", "Leki podawane każdemu zwierzakowi, pogrupowane według godzin, pielęgnacja i zapasy.", page(f'''
-<div class="pad"><div class="h1">Leki i pielęgnacja</div>
+S.append(("leki", "Leki i dobrostan", "Leki podawane każdemu zwierzakowi, pogrupowane według godzin, dobrostan i zapasy.", page(f'''
+<div class="pad"><div class="h1">Leki i dobrostan</div>
  <div class="card" style="border:1.5px solid #0F6B5C"{T(6)}><div class="row"><div class="grow"><div class="mut sm">NAJBLIŻSZE DO PODANIA</div><div><b style="font-size:24px;color:#0F6B5C">08:00</b> <span class="mut sm">dziś, za 1 h 10 min</span></div></div><div style="text-align:right;font-size:12px"><span style="display:inline-block;width:40px;height:22px;border-radius:11px;background:#0F6B5C;position:relative"><i style="position:absolute;right:3px;top:3px;width:16px;height:16px;border-radius:8px;background:#fff"></i></span><br>powiadamiaj <b>15 ▾</b> min przed</div></div>
  <div class="b" style="margin-top:6px;font-size:14px">▾ 2 zwierzaki · 3 leki <span class="mut sm" style="float:right">zwierzaki | leki</span></div><div style="font-size:14px;margin-top:4px"><b>Mruczek</b><br>Gastricaid 1,5 ml</div><div style="font-size:14px;margin-top:4px"><b>Pestka</b><br>Gastricaid 1,5 ml · Spirulina 0,5 g</div></div>
  <div{T(1)}>{petcard("Mruczek", "kot · 9 lat")}{petchips("Mruczek")}</div>
@@ -259,7 +259,7 @@ S.append(("leki", "Leki i pielęgnacja", "Leki podawane każdemu zwierzakowi, po
  <h2 style="font-size:16px">20:00</h2>
  <div class="card"><div class="row"><div class="grow"><div class="b">Gastricaid</div><div>1,5 ml</div></div><span>✎</span></div></div>
  <div class="card"><div class="row"><div class="grow"><div class="b">Milbemax</div><div>1 szt · co 90 dni</div><div class="sm" style="color:#56635D">następna dawka 12.01.2027</div></div><span>✎</span></div></div>
- <h2>Pielęgnacja <span class="sm" style="float:right;color:#5B3A91;border:1px solid #5B3A91;border-radius:14px;padding:2px 10px">+ Pielęgnacja</span></h2>
+ <h2>Dobrostan <span class="sm" style="float:right;color:#5B3A91;border:1px solid #5B3A91;border-radius:14px;padding:2px 10px">+ Dobrostan</span></h2>
  <div class="card"{T(9)}><div class="row"><div class="grow"><div class="b" style="color:#5B3A91">🪥 Mycie zębów</div><div>codziennie 21:00</div><div class="mut sm">pasta enzymatyczna</div></div><span>✎</span></div></div>
  <h2>Zapasy – wszystkie zwierzaki <span class="mut sm">stan na 23.11.2026</span></h2>
  <div class="card"{T(4)}><div class="row"><div class="grow"><div class="b">Gastricaid</div><div class="mut">zostało 22,5 ml · 4,5 ml/dzień</div></div><span class="pill over">5 dni</span></div><div class="mut sm">wystarczy do 28.11.2026</div><div class="bar"><i style="width:22%;background:#C2410C"></i></div><div class="mut sm" style="margin-top:6px">Wspólny zapas: Mruczek, Pestka</div></div>
@@ -272,7 +272,7 @@ S.append(("leki", "Leki i pielęgnacja", "Leki podawane każdemu zwierzakowi, po
  (4, "<b>Zapasy</b>: ile zostało i na ile dni wystarczy, liczone ze wszystkich zwierzaków dostających ten lek. Dotknij, aby wpisać nową ilość po zakupie. Przy 7 dniach i mniej pojawi się alert na Pulpicie."),
  (5, "<b>+ Lek</b> otwiera okno nowego leku (następny obrazek)."),
  (6, "<b>Najbliższe do podania</b> – najbliższa pora i leki wszystkich zwierzaków na tę godzinę. Lista zwija się dotknięciem nagłówka, a przełącznik „zwierzaki | leki” grupuje ją po zwierzakach albo po lekach (wygodne przy szykowaniu jednego leku dla kilku kotów). Przełącznik w rogu włącza <b>powiadomienia o lekach</b> – jedno na każdą porę podawania, 5–30 minut wcześniej. Przycisk „Podane, zamknij” w powiadomieniu je zamyka."),
- (9, "<b>Pielęgnacja</b> – mycie zębów, wyczesywanie, zabawa, pazury, uszy albo własna czynność. „+ Pielęgnacja” otwiera okno: co (podpowiedzi albo własna nazwa), preparat (opcjonalnie, np. pasta), zwierzaki, jak często (codziennie, co 2 dni, co 3 dni, co tydzień albo co ile dni) i pory. Przypomnienia działają jak przy lekach, ale w osobnym kanale powiadomień „Pielęgnacja” z przyciskiem „Zrobione, zamknij”. Pielęgnacja nie ma zapasu i nie trafia do kartoteki dla lekarza ani do dodatkowych informacji w objawach gastrycznych."),
+ (9, "<b>Dobrostan</b> – mycie zębów, wyczesywanie, zabawa, pazury, uszy albo własna czynność. „+ Dobrostan” otwiera okno: co (podpowiedzi albo własna nazwa), preparat (opcjonalnie, np. pasta), zwierzaki, jak często (codziennie, co 2 dni, co 3 dni, co tydzień albo co ile dni) i pory. Przypomnienia działają jak przy lekach, ale w osobnym kanale powiadomień „Dobrostan” z przyciskiem „Zrobione, zamknij”. Dobrostan nie ma zapasu i nie trafia do kartoteki dla lekarza ani do dodatkowych informacji w objawach gastrycznych."),
  (7, "Ołówek w <b>Historii leczenia</b> pozwala poprawić zakończony lek (nazwę, dawkę, daty podawania). Aplikacja od razu przelicza dodatkowe informacje w objawach gastrycznych."),
 ]))
 

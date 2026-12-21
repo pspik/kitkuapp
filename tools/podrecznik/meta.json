@@ -505,8 +505,8 @@
  },
  {
   "slug": "leki",
-  "title": "Leki i pielęgnacja",
-  "intro": "Leki podawane każdemu zwierzakowi, pogrupowane według godzin, pielęgnacja i zapasy.",
+  "title": "Leki i dobrostan",
+  "intro": "Leki podawane każdemu zwierzakowi, pogrupowane według godzin, dobrostan i zapasy.",
   "h": 1217,
   "taps": {
    "6": [
@@ -577,7 +577,7 @@
    ],
    [
     9,
-    "<b>Pielęgnacja</b> – mycie zębów, wyczesywanie, zabawa, pazury, uszy albo własna czynność. „+ Pielęgnacja” otwiera okno: co (podpowiedzi albo własna nazwa), preparat (opcjonalnie, np. pasta), zwierzaki, jak często (codziennie, co 2 dni, co 3 dni, co tydzień albo co ile dni) i pory. Przypomnienia działają jak przy lekach, ale w osobnym kanale powiadomień „Pielęgnacja” z przyciskiem „Zrobione, zamknij”. Pielęgnacja nie ma zapasu i nie trafia do kartoteki dla lekarza ani do dodatkowych informacji w objawach gastrycznych."
+    "<b>Dobrostan</b> – mycie zębów, wyczesywanie, zabawa, pazury, uszy albo własna czynność. „+ Dobrostan” otwiera okno: co (podpowiedzi albo własna nazwa), preparat (opcjonalnie, np. pasta), zwierzaki, jak często (codziennie, co 2 dni, co 3 dni, co tydzień albo co ile dni) i pory. Przypomnienia działają jak przy lekach, ale w osobnym kanale powiadomień „Dobrostan” z przyciskiem „Zrobione, zamknij”. Dobrostan nie ma zapasu i nie trafia do kartoteki dla lekarza ani do dodatkowych informacji w objawach gastrycznych."
    ],
    [
     7,

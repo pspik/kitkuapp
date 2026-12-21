@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 0.65.2 — 21.12.2026
+- Sekcja „Pielęgnacja” w karcie Leki nazywa się teraz „Dobrostan”, karta „Leki i dobrostan”. Kanał powiadomień w ustawieniach telefonu też nazywa się „Dobrostan”.
+
 ## 0.65.1 — 21.12.2026 (poprawka po opinii od użytkownika)
 - Ocena świądu: na niektórych telefonach przesunięcie suwaka o jeden krok nadal pokazywało 0. Wynik jest teraz zaokrąglany do najbliższej wartości, więc pokazuje i zapisuje to, co zaznaczono na suwaku.
 

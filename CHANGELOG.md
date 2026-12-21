@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 0.65.0 — 21.12.2026
+- Przygotowanie eksperymentalnego asystenta AI (Gemini Nano, działa w całości w telefonie). Na razie tylko w osobnej wersji testowej, poza Google Play.
+
 ## 0.64.0 — 21.12.2026 (na prośbę użytkownika)
 - Nowa sekcja „Pielęgnacja” w karcie Leki: mycie zębów, wyczesywanie, zabawa, pazury, uszy albo własna czynność.
 - W oknie „+ Pielęgnacja” wybierasz czynność, preparat (np. pastę), zwierzaki, częstotliwość i pory.

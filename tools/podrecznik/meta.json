@@ -713,11 +713,11 @@
    ],
    [
     8,
-    "Suwak przybliża wykres – od wszystkich wyników do 3 miesięcy. Domyślnie widać ostatnie 3 lata; „↺ Domyślny widok” wraca do tego ustawienia. <b>Kał (skala Purina)</b> ma własny widok zamiast linii: siatka dni × typów 1–7 (kropka = wypróżnienie, cyfra = ile razy), widok tygodni ze słupkami twardy (1) / norma (2–3) / luźny (4–5) / biegunka (6–7) i podsumowanie z 30 dni; dotknięcie dnia pokazuje jego wpisy (ten sam widok jest w Statystykach kuwety w profilu). Przesunięcie palcem w bok poza wykresem pokazuje ten sam parametr u kolejnego zwierzaka, który ma dla niego wyniki."
+    "Suwak przybliża wykres – od wszystkich wyników do 3 miesięcy. Domyślnie widać ostatnie 3 lata; „↺ Domyślny widok” wraca do tego ustawienia. <b>Kał (skala Purina)</b> ma własny widok zamiast linii: siatka dni × typów 1–7 (kropka = wypróżnienie, cyfra = ile razy), widok tygodni ze słupkami twardy (1) / norma (2–3) / luźny (4–5) / biegunka (6–7) i podsumowanie z 30 dni; dotknięcie dnia pokazuje jego wpisy (widok jest w Statystykach kuwety w profilu). Przesunięcie palcem w bok poza wykresem pokazuje ten sam parametr u kolejnego zwierzaka, który ma dla niego wyniki."
    ],
    [
     5,
-    "<b>Poza normą</b> – parametry z ostatnim wynikiem poza normą, w sekcjach jak badania (pod nimi przypięte gwiazdką). Kał, biegunka i wymioty są tu tylko wtedy, gdy nieprawidłowość była w ostatnich 2 tygodniach. Dotknięcie otwiera wykres parametru."
+    "<b>Poza normą</b> – parametry z ostatnim wynikiem poza normą, w sekcjach jak badania (pod nimi przypięte gwiazdką). Kał, wymioty, biegunka i zmiana apetytu nie są na liście Wyników – kał ma widok w Statystykach kuwety, a objawy są w profilu zwierzaka (sekcja Objawy gastryczne). Dotknięcie otwiera wykres parametru."
    ],
    [
     6,

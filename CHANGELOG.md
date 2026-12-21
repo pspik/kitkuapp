@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 0.68.2 — 21.12.2026 (poprawka po opinii od użytkownika)
+- Historia objawów gastrycznych jest stale widoczna pod objawami, bez dotykania nagłówka. Rodzaje (wymioty, biegunka) nadal się rozwijają.
+
 ## 0.68.1 — 21.12.2026 (poprawka po opinii od użytkownika)
 - Wyniki: kał, wymioty, biegunka i zmiana apetytu zniknęły z listy pomiarów domowych i z „Poza normą”. Kał jest w Statystykach kuwety, a objawy w profilu zwierzaka.
 - Pełne nazwy dla kolejnych skrótów z analizatorów, np. GRA – granulocyty, RETIC-HGB – hemoglobina w retikulocytach, CREA, ALKP, MID.

@@ -119,7 +119,7 @@
   "slug": "profil",
   "title": "Profil zwierzaka",
   "intro": "Najważniejsze informacje o zdrowiu jednego zwierzaka.",
-  "h": 2857,
+  "h": 2856,
   "taps": {
    "1": [
     93.05,
@@ -139,35 +139,35 @@
    ],
    "2": [
     5.13,
-    24.64
+    24.65
    ],
    "3": [
     5.13,
-    31.36
+    31.37
    ],
    "9": [
     84.05,
-    35.11
+    35.12
    ],
    "11": [
     5.13,
-    47.46
+    47.48
    ],
    "10": [
     6.15,
-    58.21
+    58.23
    ],
    "16": [
     5.13,
-    60.69
+    60.68
    ],
    "4": [
     85.73,
-    69.44
+    69.43
    ],
    "6": [
     6.15,
-    74.2
+    74.19
    ],
    "7": [
     75.28,
@@ -175,7 +175,7 @@
    ],
    "8": [
     81.14,
-    84.25
+    84.24
    ],
    "5": [
     8.46,
@@ -241,7 +241,7 @@
    ],
    [
     10,
-    "W profilu widać ostatnie wymioty i ostatnią biegunkę; wcześniejsze są w <b>Historii objawów gastrycznych</b> – rozwijanej od razu pod objawami, z podziałem na rodzaje. Dotknięcie objawu otwiera wpis, który można zmienić lub usunąć."
+    "W profilu widać ostatnie wymioty i ostatnią biegunkę; wcześniejsze są w <b>Historii objawów gastrycznych</b> – widocznej od razu pod objawami, z rodzajami do rozwinięcia. Dotknięcie objawu otwiera wpis, który można zmienić lub usunąć."
    ],
    [
     8,

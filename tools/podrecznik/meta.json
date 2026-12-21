@@ -837,7 +837,7 @@
    ],
    [
     7,
-    "<b>Udostępnij zwierzę</b> – „Eksportuj zwierzęta” pokazuje listę zwierzaków; zaznaczony zwierzak rozwija działy: Wszystkie dane, Profil (zawsze), Leki i dobrostan, Diety i fizjoterapia, Wyniki i badania, Pomiary domowe i objawy, Notatki i Do zrobienia. Plik dla KitkuApp odbiorca wczyta przyciskiem „Importuj zwierzę”, a PDF przeczyta ktoś bez aplikacji, np. petsitter. Zdjęcie zwierzaka jest w pliku, oryginały PDF i zdjęcia badań – nie (przechodzą odczytane wyniki). Import pokazuje zawartość pliku; gdy zwierzak już jest w aplikacji, wybierasz: uzupełnić go (nowe wpisy dochodzą, te same zastępuje wersja z pliku) albo dodać jako nowego. Import niczego nie usuwa i można go cofnąć."
+    "<b>Udostępnij zwierzę</b> – „Eksportuj zwierzęta” pokazuje listę zwierzaków; zaznaczony zwierzak rozwija działy: Wszystkie dane, Profil (zawsze), Leki i dobrostan, Diety i fizjoterapia, Wyniki i badania, Pomiary domowe i objawy, Notatki i Do zrobienia. Plik dla KitkuApp odbiorca wczyta przyciskiem „Importuj zwierzęta”, a PDF przeczyta ktoś bez aplikacji, np. petsitter. Zdjęcie zwierzaka jest w pliku, oryginały PDF i zdjęcia badań – nie (przechodzą odczytane wyniki). Import pokazuje zawartość pliku; gdy zwierzak już jest w aplikacji, wybierasz: uzupełnić go (nowe wpisy dochodzą, te same zastępuje wersja z pliku) albo dodać jako nowego. Import niczego nie usuwa i można go cofnąć."
    ],
    [
     5,

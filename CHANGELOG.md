@@ -6,6 +6,7 @@
 - Poprawiony napis „też:” przy parametrach bez innych nazw.
 - Pulpit: przycisk „Nie przypominaj” przy alertach. Termin badania można wyłączyć dla zwierzaka albo ukryć do następnego terminu, a przypomnienie jednorazowe usunąć.
 - Pulpit: ikony przy alercie w jednym, równym rzędzie.
+- Przycisk „Importuj zwierzęta” w dwóch wierszach, tak jak „Eksportuj zwierzęta”.
 
 ## 0.67.0 — 21.12.2026 (na prośbę użytkownika)
 - Zapasy leków: nad listą przełącznik „Powiadom, kiedy zapas jest mniejszy niż X dni”. Powiadomienie przychodzi raz po spadku poniżej progu i drugi raz przy 2 dniach zapasu.

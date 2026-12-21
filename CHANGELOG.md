@@ -1,5 +1,13 @@
 # Historia zmian KitkuApp
 
+## 0.66.0 — 21.12.2026 (na prośbę użytkownika)
+- Nowe w karcie Dane: „Przekaż zwierzę”. Zaznaczasz zwierzaki i działy: wszystkie dane, leki i dobrostan, diety i fizjoterapia, wyniki i badania, pomiary i objawy albo notatki i zadania.
+- Plik dla KitkuApp odbiorca wczyta przyciskiem „Importuj zwierzę”, np. dom tymczasowy przekazuje kartotekę nowemu domowi. Plik zawiera zdjęcie zwierzaka, bez oryginałów PDF.
+- Dla kogoś bez aplikacji, np. petsittera, możesz zapisać PDF z wybranymi działami, także z listą dobrostanu.
+- Import pokazuje zawartość pliku. Gdy zwierzak już jest w aplikacji, wybierasz, czy go uzupełnić, czy dodać jako nowego. Import niczego nie usuwa i można go cofnąć.
+- Dobrostan: data startu w formularzu, od której liczy się np. „co tydzień”.
+- Dobrostan ma własny przełącznik powiadomień, niezależny od leków.
+
 ## 0.65.3 — 21.12.2026
 - Tylko testowa wersja z asystentem AI: pobieranie modelu jest śledzone po przejściu na inny ekran i po ponownym otwarciu aplikacji. Asystent włącza się sam, gdy model jest gotowy.
 - Aplikacja pokazuje przyczynę błędu pobierania, a przy braku postępu wolne miejsce i przycisk „Spróbuj ponownie”.

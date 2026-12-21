@@ -577,7 +577,7 @@
    ],
    [
     9,
-    "<b>Dobrostan</b> – mycie zębów, wyczesywanie, zabawa, pazury, uszy albo własna czynność. „+ Dobrostan” otwiera okno: co (podpowiedzi albo własna nazwa), preparat (opcjonalnie, np. pasta), zwierzaki, jak często (codziennie, co 2 dni, co 3 dni, co tydzień albo co ile dni) i pory. Przypomnienia działają jak przy lekach, ale w osobnym kanale powiadomień „Dobrostan” z przyciskiem „Zrobione, zamknij”. Dobrostan nie ma zapasu i nie trafia do kartoteki dla lekarza ani do dodatkowych informacji w objawach gastrycznych."
+    "<b>Dobrostan</b> – mycie zębów, wyczesywanie, zabawa, pazury, uszy albo własna czynność. „+ Dobrostan” otwiera okno: co (podpowiedzi albo własna nazwa), preparat (opcjonalnie, np. pasta), zwierzaki, od kiedy (od tego dnia liczy się np. „co tydzień”), jak często (codziennie, co 2 dni, co 3 dni, co tydzień albo co ile dni) i pory. Przypomnienia mają własny przełącznik w sekcji Dobrostan – niezależny od leków – i osobny kanał powiadomień „Dobrostan” z przyciskiem „Zrobione, zamknij”. Dobrostan nie ma zapasu i nie trafia do kartoteki dla lekarza ani do dodatkowych informacji w objawach gastrycznych."
    ],
    [
     7,
@@ -779,31 +779,35 @@
   "slug": "dane",
   "title": "Kopia, wygląd i informacje",
   "intro": "Dalsza część karty „Dane i ustawienia”.",
-  "h": 1230,
+  "h": 1409,
   "taps": {
    "1": [
     8.46,
-    17.89
+    15.61
    ],
    "2": [
     8.46,
-    21.63
+    18.88
    ],
    "4": [
     5.13,
-    27.97
+    24.41
+   ],
+   "7": [
+    5.13,
+    50.46
    ],
    "3": [
     8.46,
-    58.86
+    64.09
    ],
    "5": [
     82.31,
-    72.24
+    75.76
    ],
    "6": [
     34.5,
-    82.6
+    84.81
    ]
   },
   "steps": [
@@ -822,6 +826,10 @@
    [
     4,
     "<b>Tryb współpracy</b> – wspólne dane z innymi opiekunami. Każda osoba ma własny plik w tym samym folderze na dysku: aplikacja zapisuje do „Twojego pliku” tylko Twoje zmiany, a pliki pozostałych opiekunów tylko czyta (przy otwarciu, przy powrocie do aplikacji, co 15 minut i po „Odśwież teraz”). Gdy ten sam wpis zmienią dwie osoby, zostaje nowsza wersja; usunięcia też przechodzą. Nowy opiekun zaczyna od pustej aplikacji i dodaje Twój plik. W trybie współpracy przywracanie kopii i usuwanie wszystkich danych są wyłączone."
+   ],
+   [
+    7,
+    "<b>Przekaż zwierzę</b> – „Eksportuj zwierzęta” pokazuje listę zwierzaków; zaznaczony zwierzak rozwija działy: Wszystkie dane, Profil (zawsze), Leki i dobrostan, Diety i fizjoterapia, Wyniki i badania, Pomiary domowe i objawy, Notatki i Do zrobienia. Plik dla KitkuApp odbiorca wczyta przyciskiem „Importuj zwierzę”, a PDF przeczyta ktoś bez aplikacji, np. petsitter. Zdjęcie zwierzaka jest w pliku, oryginały PDF i zdjęcia badań – nie (przechodzą odczytane wyniki). Import pokazuje zawartość pliku; gdy zwierzak już jest w aplikacji, wybierasz: uzupełnić go (nowe wpisy dochodzą, te same zastępuje wersja z pliku) albo dodać jako nowego. Import niczego nie usuwa i można go cofnąć."
    ],
    [
     5,

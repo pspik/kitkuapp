@@ -26,16 +26,20 @@
     35.55
    ],
    "4": [
-    76.58,
-    36.49
+    21.79,
+    40.52
+   ],
+   "9": [
+    33.2,
+    40.52
    ],
    "5": [
     21.79,
-    53.08
+    56.16
    ],
    "6": [
     21.79,
-    68.13
+    71.21
    ]
   },
   "steps": [
@@ -66,6 +70,10 @@
    [
     7,
     "<b>Przesuń</b> – przypomni o zaległym badaniu ponownie za 1, 2, 3 albo 6 miesięcy. Każdy zaległy termin można przesunąć raz; nowy wpis z tym badaniem liczy termin od nowa."
+   ],
+   [
+    9,
+    "<b>Nie przypominaj</b> (przekreślony dzwonek): przy terminie badania wybierasz „Wyłącz dla zwierzaka” (np. gdy lekarz uznał badanie za zbędne; włączysz je w profilu w częstotliwości) albo „Ukryj do następnego terminu”. Przypomnienie z zalecenia albo własne po prostu usuwasz. Zaraz potem można to cofnąć."
    ],
    [
     8,
@@ -111,7 +119,7 @@
   "slug": "profil",
   "title": "Profil zwierzaka",
   "intro": "Najważniejsze informacje o zdrowiu jednego zwierzaka.",
-  "h": 2856,
+  "h": 2857,
   "taps": {
    "1": [
     93.05,
@@ -131,35 +139,35 @@
    ],
    "2": [
     5.13,
-    24.65
+    24.64
    ],
    "3": [
     5.13,
-    31.37
+    31.36
    ],
    "9": [
     84.05,
-    35.12
+    35.11
    ],
    "11": [
     5.13,
-    47.48
+    47.46
    ],
    "10": [
     6.15,
-    58.23
+    58.21
    ],
    "16": [
     5.13,
-    60.68
+    60.69
    ],
    "4": [
     85.73,
-    69.43
+    69.44
    ],
    "6": [
     6.15,
-    74.19
+    74.2
    ],
    "7": [
     75.28,
@@ -167,7 +175,7 @@
    ],
    "8": [
     81.14,
-    84.24
+    84.25
    ],
    "5": [
     8.46,
@@ -233,7 +241,7 @@
    ],
    [
     10,
-    "W profilu widać ostatnie wymioty i ostatnią biegunkę; wcześniejsze są w <b>Historii objawów gastrycznych</b>. Dotknięcie objawu otwiera wpis, który można zmienić lub usunąć."
+    "W profilu widać ostatnie wymioty i ostatnią biegunkę; wcześniejsze są w <b>Historii objawów gastrycznych</b> – rozwijanej od razu pod objawami, z podziałem na rodzaje. Dotknięcie objawu otwiera wpis, który można zmienić lub usunąć."
    ],
    [
     8,
@@ -713,7 +721,7 @@
    ],
    [
     6,
-    "<b>Wszystkie parametry</b> – lista z wyszukiwarką (działa też na inne nazwy, np. „hematokryt” → HCT), pogrupowana jak badania (sekcje na początku zwinięte), z ostatnią wartością. Gwiazdka ☆ przypina parametr. Na końcu sekcji morfologii są „Rozmazy krwi” – opisy mikroskopowe od najnowszych. Ten sam parametr z różnych laboratoriów jest na jednym wykresie. Pod spodem „Badanie moczu – szachownica”: wyniki opisowe bez norm (barwa, przejrzystość, pasek, osad) jako kolorowe pola w kolejnych badaniach – od „brak” do „liczne !”. Dotknięcie pola pokazuje oryginalny zapis."
+    "<b>Wszystkie parametry</b> – lista z wyszukiwarką (działa też na inne nazwy, np. „hematokryt” → HCT). Pod skrótem stoi pełna nazwa, np. WBC – leukocyty (krwinki białe); widać ją też nad wykresem, pogrupowana jak badania (sekcje na początku zwinięte), z ostatnią wartością. Gwiazdka ☆ przypina parametr. Na końcu sekcji morfologii są „Rozmazy krwi” – opisy mikroskopowe od najnowszych. Ten sam parametr z różnych laboratoriów jest na jednym wykresie. Pod spodem „Badanie moczu – szachownica”: wyniki opisowe bez norm (barwa, przejrzystość, pasek, osad) jako kolorowe pola w kolejnych badaniach – od „brak” do „liczne !”. Dotknięcie pola pokazuje oryginalny zapis."
    ],
    [
     9,

@@ -1,5 +1,12 @@
 # Historia zmian KitkuApp
 
+## 0.68.0 — 21.12.2026 (na prośbę użytkownika)
+- Historia objawów gastrycznych rozwija się od razu pod objawami, bez osobnego okna.
+- Wyniki: pod skrótami parametrów pełne nazwy, np. WBC – leukocyty (krwinki białe). Widać je też nad wykresem, a wyszukiwarka je rozpoznaje.
+- Poprawiony napis „też:” przy parametrach bez innych nazw.
+- Pulpit: przycisk „Nie przypominaj” przy alertach. Termin badania można wyłączyć dla zwierzaka albo ukryć do następnego terminu, a przypomnienie jednorazowe usunąć.
+- Pulpit: ikony przy alercie w jednym, równym rzędzie.
+
 ## 0.67.0 — 21.12.2026 (na prośbę użytkownika)
 - Zapasy leków: nad listą przełącznik „Powiadom, kiedy zapas jest mniejszy niż X dni”. Powiadomienie przychodzi raz po spadku poniżej progu i drugi raz przy 2 dniach zapasu.
 - Przypomnienia: nowa kontrola gruczołów okołoodbytniczych. Domyślnie co 12 miesięcy u kotów i co 6 u psów, z podpowiedzią o częstszych kontrolach przy nawracających problemach.

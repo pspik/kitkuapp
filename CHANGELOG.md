@@ -1,5 +1,13 @@
 # Historia zmian KitkuApp
 
+## 0.67.0 — 21.12.2026 (na prośbę użytkownika)
+- Zapasy leków: nad listą przełącznik „Powiadom, kiedy zapas jest mniejszy niż X dni”. Powiadomienie przychodzi raz po spadku poniżej progu i drugi raz przy 2 dniach zapasu.
+- Przypomnienia: nowa kontrola gruczołów okołoodbytniczych. Domyślnie co 12 miesięcy u kotów i co 6 u psów, z podpowiedzią o częstszych kontrolach przy nawracających problemach.
+- Dobrostan: nowe czynności „Zakraplanie oczu” (z polem „Czym”) i „Smarowanie dziąseł”.
+- Karty dobrostanu wyglądają tak samo jak karty leków.
+- Ciemny ekran startowy w trybie ciemnym – także gdy ciemny motyw jest wybrany tylko w aplikacji (Android 12 i nowsze).
+- „Przekaż zwierzę” nazywa się teraz „Udostępnij zwierzę”. Wyśrodkowany napis na przycisku eksportu.
+
 ## 0.66.0 — 21.12.2026 (na prośbę użytkownika)
 - Nowe w karcie Dane: „Przekaż zwierzę”. Zaznaczasz zwierzaki i działy: wszystkie dane, leki i dobrostan, diety i fizjoterapia, wyniki i badania, pomiary i objawy albo notatki i zadania.
 - Plik dla KitkuApp odbiorca wczyta przyciskiem „Importuj zwierzę”, np. dom tymczasowy przekazuje kartotekę nowemu domowi. Plik zawiera zdjęcie zwierzaka, bez oryginałów PDF.

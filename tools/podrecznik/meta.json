@@ -565,7 +565,7 @@
    ],
    [
     4,
-    "<b>Zapasy</b>: ile zostało i na ile dni wystarczy, liczone ze wszystkich zwierzaków dostających ten lek. Dotknij, aby wpisać nową ilość po zakupie. Przy 7 dniach i mniej pojawi się alert na Pulpicie."
+    "<b>Zapasy</b>: ile zostało i na ile dni wystarczy, liczone ze wszystkich zwierzaków dostających ten lek. Dotknij, aby wpisać nową ilość po zakupie. Przy 7 dniach i mniej pojawi się alert na Pulpicie. Nad listą przełącznik „Powiadom, kiedy zapas jest mniejszy niż X dni” (3–14 dni): aplikacja sprawdza zapasy raz dziennie rano i wysyła powiadomienie, gdy zapas spadnie poniżej progu, a drugi raz przy 2 dniach lub mniej. Po uzupełnieniu zapasu licznik zaczyna się od nowa."
    ],
    [
     5,
@@ -577,7 +577,7 @@
    ],
    [
     9,
-    "<b>Dobrostan</b> – mycie zębów, wyczesywanie, zabawa, pazury, uszy albo własna czynność. „+ Dobrostan” otwiera okno: co (podpowiedzi albo własna nazwa), preparat (opcjonalnie, np. pasta), zwierzaki, od kiedy (od tego dnia liczy się np. „co tydzień”), jak często (codziennie, co 2 dni, co 3 dni, co tydzień albo co ile dni) i pory. Przypomnienia mają własny przełącznik w sekcji Dobrostan – niezależny od leków – i osobny kanał powiadomień „Dobrostan” z przyciskiem „Zrobione, zamknij”. Dobrostan nie ma zapasu i nie trafia do kartoteki dla lekarza ani do dodatkowych informacji w objawach gastrycznych."
+    "<b>Dobrostan</b> – mycie zębów, wyczesywanie, zabawa, pazury, uszy, zakraplanie oczu, smarowanie dziąseł albo własna czynność. „+ Dobrostan” otwiera okno: co (podpowiedzi albo własna nazwa), preparat (opcjonalnie, np. pasta; przy zakraplaniu oczu – czym, np. krople albo sól fizjologiczna), zwierzaki, od kiedy (od tego dnia liczy się np. „co tydzień”), jak często (codziennie, co 2 dni, co 3 dni, co tydzień albo co ile dni) i pory. Przypomnienia mają własny przełącznik w sekcji Dobrostan – niezależny od leków – i osobny kanał powiadomień „Dobrostan” z przyciskiem „Zrobione, zamknij”. Dobrostan nie ma zapasu i nie trafia do kartoteki dla lekarza ani do dodatkowych informacji w objawach gastrycznych."
    ],
    [
     7,
@@ -829,7 +829,7 @@
    ],
    [
     7,
-    "<b>Przekaż zwierzę</b> – „Eksportuj zwierzęta” pokazuje listę zwierzaków; zaznaczony zwierzak rozwija działy: Wszystkie dane, Profil (zawsze), Leki i dobrostan, Diety i fizjoterapia, Wyniki i badania, Pomiary domowe i objawy, Notatki i Do zrobienia. Plik dla KitkuApp odbiorca wczyta przyciskiem „Importuj zwierzę”, a PDF przeczyta ktoś bez aplikacji, np. petsitter. Zdjęcie zwierzaka jest w pliku, oryginały PDF i zdjęcia badań – nie (przechodzą odczytane wyniki). Import pokazuje zawartość pliku; gdy zwierzak już jest w aplikacji, wybierasz: uzupełnić go (nowe wpisy dochodzą, te same zastępuje wersja z pliku) albo dodać jako nowego. Import niczego nie usuwa i można go cofnąć."
+    "<b>Udostępnij zwierzę</b> – „Eksportuj zwierzęta” pokazuje listę zwierzaków; zaznaczony zwierzak rozwija działy: Wszystkie dane, Profil (zawsze), Leki i dobrostan, Diety i fizjoterapia, Wyniki i badania, Pomiary domowe i objawy, Notatki i Do zrobienia. Plik dla KitkuApp odbiorca wczyta przyciskiem „Importuj zwierzę”, a PDF przeczyta ktoś bez aplikacji, np. petsitter. Zdjęcie zwierzaka jest w pliku, oryginały PDF i zdjęcia badań – nie (przechodzą odczytane wyniki). Import pokazuje zawartość pliku; gdy zwierzak już jest w aplikacji, wybierasz: uzupełnić go (nowe wpisy dochodzą, te same zastępuje wersja z pliku) albo dodać jako nowego. Import niczego nie usuwa i można go cofnąć."
    ],
    [
     5,

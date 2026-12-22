@@ -1,5 +1,11 @@
 # Historia zmian KitkuApp
 
+## 0.75.0 — 22.12.2026 (na prośbę użytkownika)
+- Pulpit: do 6 zwierzaków mieści się w jednym wierszu (mniejsze kafelki z plakietką na zdjęciu), 7–12 w dwóch wyśrodkowanych wierszach, a dopiero przy większej liczbie kafelki przewijają się w bok.
+- Dobrostan: nowa czynność „Fizjoterapia w domu”.
+- Tryb grywalizacji we współpracy: w karcie Opiekun nowa sekcja Współpraca – kto ile odhaczył dziś i w ostatnich 7 dniach. W „Najbliższe do podania” przy odhaczonej pozycji widać inicjał osoby.
+- Nowa odznaka „Wspólny cel” – za tydzień z codziennie pełnymi kółkami osiągnięty razem ze współopiekunem.
+
 ## 0.74.0 — 22.12.2026 (na prośbę użytkownika)
 - Nowy, eksperymentalny tryb grywalizacji. Włączysz go w Ustawieniach, w karcie Wygląd; domyślnie jest wyłączony.
 - Na Pulpicie każdy zwierzak ma trzy kółka opieki: leki, dobrostan i obserwację. Najpierw widać zwierzaki, którym czegoś brakuje.

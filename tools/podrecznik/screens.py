@@ -16,9 +16,9 @@ def petcard(n, sub):
     img, c = PHOTO[n]
     return f'<div class="card" style="display:flex;align-items:center;gap:12px;padding:10px 12px"><img src="{IMGBASE}{img}" style="width:52px;height:52px;border-radius:50%"><div><div class="b" style="font-size:22px">{n}</div><div class="mut sm">{sub}</div></div></div>'
 def stabs(active):
-    t = ["Powiadomienia", "Kopia zapasowa", "Współpraca", "Wygląd i informacje"]
-    return '<div style="display:flex;gap:2px;overflow:hidden;border-bottom:1px solid #DDE3E0;margin:6px -16px 8px;padding:0 10px;white-space:nowrap">' + "".join(
-        f'<span style="padding:9px 12px;font-size:14px;{"color:#0F6B5C;font-weight:600;border-bottom:2.5px solid #0F6B5C" if x == active else "color:#56635D"}">{x}</span>' for x in t) + "</div>"
+    t = [("🔔", "Powiadomienia"), ("💾", "Kopia"), ("👥", "Współpraca"), ("🎨", "Wygląd")]
+    return '<div style="display:flex;border-bottom:1px solid #DDE3E0;margin:6px -16px 8px">' + "".join(
+        f'<div style="flex:1;text-align:center;padding:6px 0 7px;font-size:12px;{"color:#0F6B5C;font-weight:600;border-bottom:2.5px solid #0F6B5C" if n == active else "color:#56635D"}"><div style="font-size:17px">{i}</div>{n}</div>' for i, n in t) + "</div>"
 S = []
 
 # 1. Pulpit
@@ -368,9 +368,9 @@ S.append(("przypomnienia", "Ustawienia – powiadomienia", "Ustawienia otwiera k
 ]))
 
 # 12. Dane i ustawienia
-S.append(("dane", "Ustawienia – kopia, współpraca, wygląd", "Pozostałe karty Ustawień: Kopia zapasowa, Współpraca oraz Wygląd i informacje.", page(f'''
+S.append(("dane", "Ustawienia – kopia, współpraca, wygląd", "Pozostałe karty Ustawień: Kopia (zapasowa), Współpraca oraz Wygląd (i informacje).", page(f'''
 <div class="pad">
- <div class="top"><span class="back">←</span><span class="sp">Ustawienia</span></div>{stabs("Kopia zapasowa")}<h2 style="margin-top:4px">Kopia zapasowa</h2>
+ <div class="top"><span class="back">←</span><span class="sp">Ustawienia</span></div>{stabs("Kopia")}<h2 style="margin-top:4px">Kopia zapasowa</h2>
  <div class="card"><div class="mut sm">Plik kopii</div><div class="b">kitkuapp-kopia.json (Dysk Google)</div><div class="mut sm">Ostatnia kopia: dziś, 08:15</div>
   <div class="row" style="margin-top:8px"{T(1)}><span class="btn o">Nowy plik</span><span class="btn o">Istniejący plik</span></div>
   <div class="row" style="margin-top:8px"{T(2)}><span class="grow">Automatyczna kopia</span><span style="display:inline-block;width:44px;height:26px;border-radius:13px;background:#0F6B5C;position:relative"><i style="position:absolute;right:4px;top:4px;width:18px;height:18px;border-radius:50%;background:#fff"></i></span></div></div>
@@ -385,7 +385,7 @@ S.append(("dane", "Ustawienia – kopia, współpraca, wygląd", "Pozostałe kar
  <h2>Udostępnij zwierzę</h2><div class="card"{T(7)}><div class="mut sm">Np. leki i diety dla petsittera albo komplet informacji dla nowego domu.</div><div class="row" style="margin-top:8px"><span class="btn">Eksportuj zwierzęta</span><span class="btn o">Importuj zwierzęta</span></div></div>
  <div style="height:1px;background:#E1E6E3;margin-top:24px"></div>
  <div style="height:1px;background:#E1E6E3;margin-top:24px"></div>
- {stabs("Wygląd i informacje")}<h2 style="margin-top:4px">Wygląd</h2><div class="card"><div class="row"><div class="grow"><div class="b">Ciemny motyw</div><div class="mut sm">Jak w ustawieniach telefonu</div></div><span{T(5)} style="display:inline-block;width:44px;height:26px;border-radius:13px;border:2px solid #56635D;position:relative"><i style="position:absolute;left:4px;top:4px;width:14px;height:14px;border-radius:50%;background:#56635D"></i></span></div></div>
+ {stabs("Wygląd")}<h2 style="margin-top:4px">Wygląd</h2><div class="card"><div class="row"><div class="grow"><div class="b">Ciemny motyw</div><div class="mut sm">Jak w ustawieniach telefonu</div></div><span{T(5)} style="display:inline-block;width:44px;height:26px;border-radius:13px;border:2px solid #56635D;position:relative"><i style="position:absolute;left:4px;top:4px;width:14px;height:14px;border-radius:50%;background:#56635D"></i></span></div></div>
  <h2>O aplikacji</h2><div class="card"><div class="mut">KitkuApp 0.50.0 · <u style="color:#0F6B5C"{T(6)}>lista zmian</u></div><div style="margin-top:4px;font-size:13px"><u style="color:#0F6B5C">Podręcznik użytkownika</u> <span class="mut">·</span> <u style="color:#0F6B5C">Polityka prywatności</u> <span class="mut">·</span> <u style="color:#0F6B5C">Pokaż powitanie</u></div><div style="margin-top:10px;font-size:13px">Jeśli masz jakieś uwagi lub pomysły, napisz na <u style="color:#0F6B5C">kitkuapp@gmail.com</u>, chętnie sprawdzę, czy da się je wprowadzić. Od początku rozwoju aplikacji uwagi użytkowników pomogły ją ulepszyć już 41 razy.</div></div>
 </div>''', "Pulpit"), [
  (1, "Wskaż plik kopii – nowy albo istniejący (np. na Dysku Google). Dane zostają na telefonie i w tym pliku, nigdzie indziej."),

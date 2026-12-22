@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 0.70.1 — 22.12.2026 (poprawka po opinii od użytkownika)
+- Ustawienia: wszystkie cztery karty widać naraz, z ikoną nad krótką nazwą (Powiadomienia, Kopia, Współpraca, Wygląd), bez przewijania w bok.
+
 ## 0.70.0 — 21.12.2026 (na prośbę użytkownika)
 - Nowe Ustawienia otwierane kołem zębatym na Pulpicie (zamiast dzwonka). Mają karty u góry: Powiadomienia, Kopia zapasowa, Współpraca, Wygląd i informacje.
 - Powiadomienia: co ile badać, kiedy przypominać, a także włączniki leków, dobrostanu i zapasów (te same co w karcie Leki).

@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 0.75.1 — 22.12.2026
+- Przed usunięciem zwierzaka aplikacja proponuje zapisać jego pełną kartotekę do osobnego pliku. Zachowasz w ten sposób informacje albo przekażesz je nowej rodzinie, np. z domu tymczasowego. Plik wczytasz przyciskiem „Importuj zwierzęta”.
+
 ## 0.75.0 — 22.12.2026 (na prośbę użytkownika)
 - Pulpit: do 6 zwierzaków mieści się w jednym wierszu (mniejsze kafelki z plakietką na zdjęciu), 7–12 w dwóch wyśrodkowanych wierszach, a dopiero przy większej liczbie kafelki przewijają się w bok.
 - Dobrostan: nowa czynność „Fizjoterapia w domu”.

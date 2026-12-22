@@ -848,5 +848,55 @@
     "Historia zmian aplikacji, podręcznik użytkownika i polityka prywatności. „Pokaż powitanie” otwiera ponownie ekran powitalny z pierwszego uruchomienia. Niżej adres do uwag i pomysłów – dotknięcie otwiera pocztę."
    ]
   ]
+ },
+ {
+  "slug": "opiekun",
+  "title": "Tryb grywalizacji",
+  "intro": "Eksperymentalny tryb, który nagradza za pamiętanie o codziennej opiece. Włączysz go w Ustawieniach, w karcie Aplikacja; domyślnie jest wyłączony.",
+  "h": 957,
+  "taps": {
+   "1": [
+    5.13,
+    6.06
+   ],
+   "2": [
+    8.46,
+    18.5
+   ],
+   "3": [
+    5.13,
+    24.66
+   ],
+   "4": [
+    5.13,
+    49.43
+   ],
+   "5": [
+    5.13,
+    63.85
+   ]
+  },
+  "steps": [
+   [
+    1,
+    "<b>Opieka dziś</b> – trzy kółka przy każdym zwierzaku: <b>Leki</b>, <b>Dobrostan</b> i <b>Obserwacja</b>. Kółko przerywane znaczy, że zwierzak nie ma leków albo czynności. Obserwację zamyka dowolny wpis o zwierzaku z danego dnia: pomiar, objaw, kuweta albo notatka. Gdy wszystko jest zrobione, w środku pojawia się ✓. Najpierw widać zwierzaki, którym czegoś brakuje."
+   ],
+   [
+    2,
+    "Legenda kolorów kółek – te same kolory mają symbole odznak."
+   ],
+   [
+    3,
+    "W <b>Najbliższe do podania</b> odhaczasz kółkiem podany lek albo wykonaną czynność; nad listą jest licznik „Wykonane”. Pora, która już minęła, zostaje w karcie, dopóki nie odhaczysz wszystkiego. Przycisk w powiadomieniu odhacza całą porę."
+   ],
+   [
+    4,
+    "Karta <b>Opiekun</b> (ostatnia na pasku, tylko przy włączonym trybie): poziom (do 25), punkty i pasek do następnego poziomu. Punkty dają odhaczone leki i czynności, dni z obserwacją, pełne tygodnie, badania w terminie i odznaki."
+   ],
+   [
+    5,
+    "<b>Odznaki</b> – widać tylko zdobyte (dalsze poziomy już tak). Każda ma do pięciu poziomów: brąz, srebro, złoto, platyna, diament. Cyfra w rogu to zdobyty poziom, a turkusowy pasek – postęp do następnego; najwyższy poziom ma srebrną obwódkę. „Tydzień za tygodniem” zamiast cyfry liczy tygodnie, w których wszystkie zwierzaki miały codziennie pełne kółka. Dotknięcie odznaki pokazuje, co się liczy, i progi poziomów. Odhaczenia trafiają też do współopiekunów; wyłączenie trybu niczego nie usuwa."
+   ]
+  ]
  }
 ]

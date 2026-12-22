@@ -399,3 +399,56 @@ S.append(("dane", "Ustawienia – kopia, współpraca, aplikacja", "Pozostałe k
  (8, "<b>Tryb grywalizacji</b> (eksperymentalny, domyślnie wyłączony) – na Pulpicie pojawiają się kółka opieki każdego zwierzaka (leki, dobrostan, obserwacja), w „Najbliższe do podania” odhaczasz podane leki i wykonane czynności, a nowa karta <b>Opiekun</b> pokazuje poziom, punkty i odznaki. Odhaczenia trafiają też do współopiekunów; wyłączenie trybu niczego nie usuwa."),
  (6, "Historia zmian aplikacji, podręcznik użytkownika i polityka prywatności. „Pokaż powitanie” otwiera ponownie ekran powitalny z pierwszego uruchomienia. Niżej adres do uwag i pomysłów – dotknięcie otwiera pocztę."),
 ]))
+
+# Tryb grywalizacji (0.74.0)
+def ring(m, c, o, full=False, size=56):
+    # trzy kółka jedno w drugim: leki (turkus), dobrostan (fiolet), obserwacja (bursztyn); postęp 0..1 albo None (brak)
+    cols = ["#0F6B5C", "#6B4BA6", "#9A6A00"]
+    out = []
+    for i, (p, col) in enumerate(zip((m, c, o), cols)):
+        r = 24 - i * 8.5
+        circ = 2 * 3.14159 * r
+        if p is None:
+            out.append(f'<circle cx="28" cy="28" r="{r}" fill="none" stroke="#CBD3CF" stroke-width="3" stroke-dasharray="3 4"/>')
+        else:
+            out.append(f'<circle cx="28" cy="28" r="{r}" fill="none" stroke="{col}" stroke-opacity=".22" stroke-width="6"/>')
+            if p > 0: out.append(f'<circle cx="28" cy="28" r="{r}" fill="none" stroke="{col}" stroke-width="6" stroke-linecap="round" stroke-dasharray="{circ*p:.1f} {circ:.1f}" transform="rotate(-90 28 28)"/>')
+    chk = '<circle cx="28" cy="28" r="10" fill="#0F6B5C" stroke="#fff" stroke-width="2"/><path d="M23 28l3.5 3.5L33 25" stroke="#fff" stroke-width="2.4" fill="none"/>' if full else ""
+    return f'<svg width="{size}" height="{size}" viewBox="0 0 56 56">{"".join(out)}{chk}</svg>'
+def badge(sym, name, sub, col, prog, corner="", top=False):
+    r = 30; circ = 2 * 3.14159 * r
+    silver = '<circle cx="35" cy="35" r="34" fill="none" stroke="#B8C2CC" stroke-width="2.5"/>' if top else ""
+    arc = f'<circle cx="35" cy="35" r="{r}" fill="none" stroke="#0F6B5C" stroke-width="4" stroke-linecap="round" stroke-dasharray="{circ*prog:.1f} {circ:.1f}" transform="rotate(-90 35 35)"/>' if prog > 0 else ""
+    cn = f'<span style="position:absolute;right:2px;top:0;background:#0F6B5C;color:#fff;border:2px solid #fff;border-radius:10px;font-size:10px;font-weight:700;padding:0 5px">{corner}</span>' if corner else ""
+    return (f'<div style="width:100px;text-align:center"><div style="position:relative;width:70px;height:70px;margin:0 auto">'
+            f'<svg width="70" height="70" viewBox="0 0 70 70">{silver}<circle cx="35" cy="35" r="{r}" fill="none" stroke="#E1E6E3" stroke-width="4"/>{arc}'
+            f'<circle cx="35" cy="35" r="22" fill="{col}" fill-opacity=".14"/></svg>'
+            f'<span style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:{col};font-size:24px">{sym}</span>{cn}</div>'
+            f'<div class="b sm" style="margin-top:4px">{name}</div><div class="mut sm">{sub}</div></div>')
+NAV6 = '<div class="nav">' + "".join(f'<div class="{"a" if l == "Opiekun" else ""}"><span>{i}</span>{l}</div>' for i, l in [("⌂", "Pulpit"), ("♥", "Zwierzaki"), ("⟋", "Wyniki"), ("✚", "Leki"), ("⇪", "Dane"), ("◉", "Opiekun")]) + "</div>"
+_g = f'''
+<div class="pad">
+ <div class="mut sm" style="margin:2px 0 6px">NA PULPICIE</div>
+ <div class="card"{T(1)}><div class="row"><div class="b grow" style="font-size:16px">Opieka dziś</div><span class="tb">Opiekun ›</span></div>
+  <div style="display:flex;gap:14px;margin-top:8px;text-align:center;font-size:12px">
+   <div>{ring(0.5, None, 0)}<div>Pestka</div></div><div>{ring(1, 0, 1)}<div>Mruczek</div></div><div>{ring(1, 1, 1, True)}<div>Luna</div></div></div>
+  <div class="row mut sm" style="margin-top:6px;gap:10px"{T(2)}><span><b style="color:#0F6B5C">●</b> Leki</span><span><b style="color:#6B4BA6">●</b> Dobrostan</span><span><b style="color:#9A6A00">●</b> Obserwacja</span></div></div>
+ <div class="mut sm" style="margin:12px 0 6px">W KARCIE LEKI</div>
+ <div class="card" style="border:1.5px solid #0F6B5C"{T(3)}><div class="mut sm">NAJBLIŻSZE DO PODANIA</div><div><b style="font-size:22px;color:#0F6B5C">20:00</b> <span class="mut sm">dziś, za 35 min</span></div>
+  <div class="b sm" style="margin-top:6px">▾ 2 zwierzaki · 3 pozycje</div><div class="sm" style="color:#56635D;font-weight:600">Wykonane 1 z 3</div>
+  <div style="font-size:14px;margin-top:4px"><b>Mruczek</b><br><span style="color:#0F6B5C">✔</span> Gastricaid 1,5 ml</div><div style="font-size:14px;margin-top:4px"><b>Pestka</b><br><span style="color:#56635D">○</span> Gastricaid 1,5 ml<br><span style="color:#56635D">○</span> Mycie zębów</div></div>
+ <div class="h1" style="margin-top:14px">Opiekun</div>
+ <div class="card"{T(4)}><div class="row"><b style="font-size:24px;color:#0F6B5C" class="grow">Poziom 7</b><span class="mut sm">4 210 pkt</span></div><div class="bar" style="height:8px"><i style="width:62%;background:#0F6B5C"></i></div><div class="mut sm" style="margin-top:6px">Do poziomu 8: 690 pkt</div></div>
+ <h2 style="font-size:17px">Odznaki</h2>
+ <div class="card" style="display:flex;justify-content:space-around;flex-wrap:wrap;gap:6px"{T(5)}>
+  {badge("✚", "Leki na czas", "240 / 365", "#0F6B5C", 0.65, "II")}{badge("♥", "Dobrostan", "120 / 250", "#6B4BA6", 0.35, "I")}{badge("⚖", "Waga", "160", "#9A6A00", 1, "IV", True)}
+  {badge("▦", "Tydzień za tygodniem", "", "#9A6A00", 1, "12")}{badge("✦", "Pierwszy zwierzak", "", "#0F6B5C", 1, "", True)}{badge("❖", "Kitku Łappt 2026", "31 grudnia", "#56635D", 0)}
+  <div class="mut sm" style="width:100%;padding:4px 6px">Jeszcze 14 odznak do odkrycia.</div></div>
+</div>{NAV6}'''
+S.append(("opiekun", "Tryb grywalizacji", "Eksperymentalny tryb, który nagradza za pamiętanie o codziennej opiece. Włączysz go w Ustawieniach, w karcie Aplikacja; domyślnie jest wyłączony.", page(_g), [
+ (1, "<b>Opieka dziś</b> – trzy kółka przy każdym zwierzaku: <b>Leki</b>, <b>Dobrostan</b> i <b>Obserwacja</b>. Kółko przerywane znaczy, że zwierzak nie ma leków albo czynności. Obserwację zamyka dowolny wpis o zwierzaku z danego dnia: pomiar, objaw, kuweta albo notatka. Gdy wszystko jest zrobione, w środku pojawia się ✓. Najpierw widać zwierzaki, którym czegoś brakuje."),
+ (2, "Legenda kolorów kółek – te same kolory mają symbole odznak."),
+ (3, "W <b>Najbliższe do podania</b> odhaczasz kółkiem podany lek albo wykonaną czynność; nad listą jest licznik „Wykonane”. Pora, która już minęła, zostaje w karcie, dopóki nie odhaczysz wszystkiego. Przycisk w powiadomieniu odhacza całą porę."),
+ (4, "Karta <b>Opiekun</b> (ostatnia na pasku, tylko przy włączonym trybie): poziom (do 25), punkty i pasek do następnego poziomu. Punkty dają odhaczone leki i czynności, dni z obserwacją, pełne tygodnie, badania w terminie i odznaki."),
+ (5, "<b>Odznaki</b> – widać tylko zdobyte (dalsze poziomy już tak). Każda ma do pięciu poziomów: brąz, srebro, złoto, platyna, diament. Cyfra w rogu to zdobyty poziom, a turkusowy pasek – postęp do następnego; najwyższy poziom ma srebrną obwódkę. „Tydzień za tygodniem” zamiast cyfry liczy tygodnie, w których wszystkie zwierzaki miały codziennie pełne kółka. Dotknięcie odznaki pokazuje, co się liczy, i progi poziomów. Odhaczenia trafiają też do współopiekunów; wyłączenie trybu niczego nie usuwa."),
+]))

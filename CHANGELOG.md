@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 0.71.1 — 22.12.2026
+- Tryb grywalizacji przeniesiony do osobnej aplikacji testowej „KitkuApp Gra”. Instaluje się obok wersji głównej, ma własne dane i nie korzysta z trybu współpracy. W wersji głównej włącznik jest ukryty.
+
 ## 0.71.0 — 22.12.2026 (na prośbę użytkownika)
 - Eksperymentalny tryb grywalizacji (Ustawienia → Wygląd). Pomaga opiekunowi, nagradzając za pamiętanie o codziennych czynnościach.
 - Pierwszy krok: w karcie Leki lista „Dziś” – po podaniu leku albo wykonaniu czynności dobrostanu dotykasz pozycji („Podane” / „Zrobione”).

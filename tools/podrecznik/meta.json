@@ -779,39 +779,35 @@
   "slug": "dane",
   "title": "Ustawienia – kopia, współpraca, wygląd",
   "intro": "Pozostałe karty Ustawień: Kopia (zapasowa), Współpraca oraz Wygląd (i informacje).",
-  "h": 1525,
+  "h": 1444,
   "taps": {
    "1": [
     8.46,
-    14.23
+    15.03
    ],
    "2": [
     8.46,
-    17.25
+    18.21
    ],
    "3": [
     8.46,
-    25.84
+    27.29
    ],
    "4": [
     5.13,
-    33.97
+    35.87
    ],
    "7": [
     5.13,
-    58.3
+    61.57
    ],
    "5": [
     82.31,
-    73.48
-   ],
-   "9": [
-    5.13,
-    76.79
+    77.6
    ],
    "6": [
     34.5,
-    85.97
+    85.18
    ]
   },
   "steps": [
@@ -838,10 +834,6 @@
    [
     5,
     "<b>Ciemny motyw</b> – włącz, wyłącz albo zostaw „jak w telefonie”."
-   ],
-   [
-    9,
-    "<b>Tryb grywalizacji</b> (eksperymentalny) – na razie w karcie Leki pojawia się lista „Dziś”: po podaniu leku albo wykonaniu czynności dotykasz pozycji, a przycisk w powiadomieniu zaznacza całą porę. Kółka opieki i naklejki dojdą w kolejnych wersjach."
    ],
    [
     6,

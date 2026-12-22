@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 0.76.0 — 23.12.2026
+- Poprawka: zapisanie zmian w danych zwierzaka (np. wagi albo zdjęcia) nie kasuje już ustawionej dla niego częstotliwości badań.
+
 ## 0.75.1 — 22.12.2026
 - Przed usunięciem zwierzaka aplikacja proponuje zapisać jego pełną kartotekę do osobnego pliku. Zachowasz w ten sposób informacje albo przekażesz je nowej rodzinie, np. z domu tymczasowego. Plik wczytasz przyciskiem „Importuj zwierzęta”.
 

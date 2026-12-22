@@ -1,5 +1,12 @@
 # Historia zmian KitkuApp
 
+## 0.74.0 — 22.12.2026 (na prośbę użytkownika)
+- Nowy, eksperymentalny tryb grywalizacji. Włączysz go w Ustawieniach, w karcie Wygląd; domyślnie jest wyłączony.
+- Na Pulpicie każdy zwierzak ma trzy kółka opieki: leki, dobrostan i obserwację. Najpierw widać zwierzaki, którym czegoś brakuje.
+- W karcie Leki, w „Najbliższe do podania”, odhaczasz kółkiem podany lek albo wykonaną czynność. Przycisk w powiadomieniu odhacza całą porę.
+- Nowa karta Opiekun pokazuje poziom, punkty i odznaki z pięcioma poziomami: od brązu do diamentu.
+- Odhaczenia trafiają też do współopiekunów. Wyłączenie trybu niczego nie usuwa.
+
 ## 0.70.3 — 22.12.2026 (na prośbę użytkownika)
 - Wizytę bez wydruku dodasz teraz w karcie Dane przyciskiem „Uzupełnij wizytę ręcznie”, pod „Wybierz PDF lub zdjęcia”.
 - Z Pulpitu zniknął przycisk „+”, a z Historii w profilu przycisk „+ Wizyta”. Wyszukiwarka Historii ma dzięki temu więcej miejsca.

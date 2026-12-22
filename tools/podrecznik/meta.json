@@ -779,35 +779,39 @@
   "slug": "dane",
   "title": "Ustawienia – kopia, współpraca, wygląd",
   "intro": "Pozostałe karty Ustawień: Kopia (zapasowa), Współpraca oraz Wygląd (i informacje).",
-  "h": 1444,
+  "h": 1539,
   "taps": {
    "1": [
     8.46,
-    15.03
+    14.1
    ],
    "2": [
     8.46,
-    18.21
+    17.09
    ],
    "3": [
     8.46,
-    27.29
+    25.6
    ],
    "4": [
     5.13,
-    35.87
+    33.66
    ],
    "7": [
     5.13,
-    61.57
+    57.76
    ],
    "5": [
     82.31,
-    77.6
+    72.81
+   ],
+   "8": [
+    82.31,
+    78.07
    ],
    "6": [
     34.5,
-    85.18
+    86.09
    ]
   },
   "steps": [
@@ -834,6 +838,10 @@
    [
     5,
     "<b>Ciemny motyw</b> – włącz, wyłącz albo zostaw „jak w telefonie”."
+   ],
+   [
+    8,
+    "<b>Tryb grywalizacji</b> (eksperymentalny, domyślnie wyłączony) – na Pulpicie pojawiają się kółka opieki każdego zwierzaka (leki, dobrostan, obserwacja), w „Najbliższe do podania” odhaczasz podane leki i wykonane czynności, a nowa karta <b>Opiekun</b> pokazuje poziom, punkty i odznaki. Odhaczenia trafiają też do współopiekunów; wyłączenie trybu niczego nie usuwa."
    ],
    [
     6,

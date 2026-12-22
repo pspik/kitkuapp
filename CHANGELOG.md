@@ -1,5 +1,10 @@
 # Historia zmian KitkuApp
 
+## 0.71.2 — 22.12.2026
+
+- Test grywalizacji (osobna aplikacja KitkuApp Gra): leki i czynności odhacza się kółkami bezpośrednio w „Najbliższe do podania”. Osobna lista „Dziś” zniknęła – zasłaniała tę kartę.
+- Pora, która już minęła, zostaje w karcie, dopóki nie zostanie odhaczona – dawkę podaną po czasie też można zaznaczyć.
+
 ## 0.71.1 — 22.12.2026
 - Tryb grywalizacji przeniesiony do osobnej aplikacji testowej „KitkuApp Gra”. Instaluje się obok wersji głównej, ma własne dane i nie korzysta z trybu współpracy. W wersji głównej włącznik jest ukryty.
 

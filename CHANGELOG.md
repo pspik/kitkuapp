@@ -1,5 +1,11 @@
 # Historia zmian KitkuApp
 
+## 0.71.0 — 22.12.2026 (na prośbę użytkownika)
+- Eksperymentalny tryb grywalizacji (Ustawienia → Wygląd). Pomaga opiekunowi, nagradzając za pamiętanie o codziennych czynnościach.
+- Pierwszy krok: w karcie Leki lista „Dziś” – po podaniu leku albo wykonaniu czynności dobrostanu dotykasz pozycji („Podane” / „Zrobione”).
+- „Podane, zamknij” i „Zrobione, zamknij” w powiadomieniu zaznaczają całą porę, gdy tryb jest włączony.
+- Zapisane podania są w kopii zapasowej i w trybie współpracy.
+
 ## 0.70.3 — 22.12.2026 (na prośbę użytkownika)
 - Wizytę bez wydruku dodasz teraz w karcie Dane przyciskiem „Uzupełnij wizytę ręcznie”, pod „Wybierz PDF lub zdjęcia”.
 - Z Pulpitu zniknął przycisk „+”, a z Historii w profilu przycisk „+ Wizyta”. Wyszukiwarka Historii ma dzięki temu więcej miejsca.

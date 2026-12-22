@@ -313,10 +313,6 @@
     27.26,
     5.92
    ],
-   "2": [
-    75.06,
-    6.16
-   ],
    "3": [
     5.13,
     14.45
@@ -334,10 +330,6 @@
    [
     1,
     "<b>Szukaj</b> filtruje historię na bieżąco – w tytułach, opisach, interpretacjach i lekach. Polskie znaki nie mają znaczenia."
-   ],
-   [
-    2,
-    "<b>+ Wizyta</b> dodaje ręcznie wizytę z wynikami. Data w przyszłości tworzy zaplanowaną wizytę z przypomnieniem."
    ],
    [
     3,
@@ -475,17 +467,21 @@
     53.8,
     15.28
    ],
+   "6": [
+    5.13,
+    20.73
+   ],
    "3": [
     8.46,
-    37.56
+    43.13
    ],
    "4": [
     59.25,
-    41.0
+    46.56
    ],
    "5": [
     5.13,
-    47.75
+    53.32
    ]
   },
   "steps": [
@@ -508,6 +504,10 @@
    [
     5,
     "<b>Dodaj wszystkie gotowe</b> zapisuje naraz wszystkie rozpoznane dokumenty."
+   ],
+   [
+    6,
+    "<b>Uzupełnij wizytę ręcznie</b> – wizyta bez wydruku: rozpoznanie, zalecenia, wyniki wpisane z kartki. Data w przyszłości tworzy zaplanowaną wizytę z przypomnieniem."
    ]
   ]
  },

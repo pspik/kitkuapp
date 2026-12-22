@@ -1,5 +1,9 @@
 # Historia zmian KitkuApp
 
+## 0.70.3 — 22.12.2026 (na prośbę użytkownika)
+- Wizytę bez wydruku dodasz teraz w karcie Dane przyciskiem „Uzupełnij wizytę ręcznie”, pod „Wybierz PDF lub zdjęcia”.
+- Z Pulpitu zniknął przycisk „+”, a z Historii w profilu przycisk „+ Wizyta”. Wyszukiwarka Historii ma dzięki temu więcej miejsca.
+
 ## 0.70.2 — 22.12.2026 (poprawka po opinii od użytkownika)
 - Ustawienia: bez nagłówków, które powtarzały nazwę karty (Co ile badać, Kopia zapasowa, Tryb współpracy, Wygląd), i bez pustego odstępu pod kartami.
 

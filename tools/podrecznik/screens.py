@@ -170,7 +170,7 @@ S.append(("profil", "Profil zwierzaka", "Najważniejsze informacje o zdrowiu jed
 S.append(("historia", "Historia zwierzaka", "Niżej w profilu jest pełna historia wizyt, badań i diet.", page(f'''
 <div class="pad">
  <div class="row" style="margin:14px 0 10px"><span style="font-size:20px;font-weight:500">Historia</span>
-  <div class="in grow" style="margin:0 8px;padding:10px;color:#56635D"{T(1)}>🔍 kreat</div><span class="btn"{T(2)}>+ Wizyta</span></div>
+  <div class="in grow" style="margin:0 0 0 8px;padding:10px;color:#56635D"{T(1)}>🔍 kreat</div></div>
  <div class="mut sm" style="margin-bottom:8px">Znaleziono: 3</div>
  <div class="card"{T(3)}><div class="row" style="align-items:flex-start"><div style="width:56px"><div class="b">02 lis</div><div class="mut">2026</div></div><div class="grow"><div class="b">Biochemia krwi, Profil nerkowy</div><div class="mut">Badanie · wiek 8 lat 6 mies.</div><div style="margin-top:6px"><span class="pill over">2 poza normą</span></div></div></div></div>
  <div class="card" style="border:2px solid #CA8A04"{T(5)}><div class="row" style="align-items:flex-start"><div style="width:56px"><div class="b">20 lis</div><div class="mut">2026</div></div><div class="grow"><div class="b">Kontrola nerek</div><div class="mut">Wizyta · wiek 8 lat 6 mies.</div></div></div>
@@ -180,7 +180,6 @@ S.append(("historia", "Historia zwierzaka", "Niżej w profilu jest pełna histor
  <div class="card"><div class="row" style="align-items:flex-start"><div style="width:56px"><div class="b">18 lis</div><div class="mut">2025</div></div><div class="grow"><div class="b">Biochemia krwi</div><div class="mut">Badanie · wiek 7 lat 6 mies.</div><div style="margin-top:6px"><span class="pill over">1 poza normą</span></div></div></div></div>
 </div>''', "Zwierzaki"), [
  (1, "<b>Szukaj</b> filtruje historię na bieżąco – w tytułach, opisach, interpretacjach i lekach. Polskie znaki nie mają znaczenia."),
- (2, "<b>+ Wizyta</b> dodaje ręcznie wizytę z wynikami. Data w przyszłości tworzy zaplanowaną wizytę z przypomnieniem."),
  (3, "Dotknij wpisu, aby zobaczyć <b>szczegóły i wyniki</b>. Po cofnięciu wrócisz w to samo miejsce listy."),
  (4, "Kreska z rokiem oddziela wpisy z kolejnych lat."),
  (5, "Wizyta dodana wcześniej z datą w przyszłości, która już się odbyła, jest wyróżniona: <b>Uzupełnij</b> wpisuje wyniki ręcznie, <b>Dodaj skan</b> otwiera import – skan z tego dnia uzupełni ten wpis."),
@@ -241,6 +240,7 @@ S.append(("import", "Dane – import wyników", "Karta Dane: wyniki z PDF-ów i 
 <div class="pad"><div class="h1">Dane</div>
  <h2>Wyniki badań</h2>
  <div class="row"><span class="btn"{T(1)}>Wybierz PDF lub zdjęcia</span><span class="btn o"{T(2)}>Folder z wynikami</span></div>
+ <div style="margin-top:8px"><span class="btn o"{T(6)}>✎ Uzupełnij wizytę ręcznie</span></div>
  <div class="card" style="margin-top:12px"><div class="row">{AV(*M,32)}<div class="grow"><div class="b">Mruczek · 02.11.2026</div><div class="mut sm">Wynik laboratoryjny Vetlab · Biochemia krwi</div></div></div>
   <div class="mut sm" style="margin-top:8px">Wyniki: Biochemia (12) · 2 poza normą</div>
   <div class="mut sm" style="margin-top:8px">WYKRYTE ZALECENIA (odznacz zbędne)</div><div class="row" style="margin-top:4px"><span>☑</span><span>Kontrola biochemii za 3 miesiące · termin: 02.02.2027</span></div>
@@ -253,6 +253,7 @@ S.append(("import", "Dane – import wyników", "Karta Dane: wyniki z PDF-ów i 
  (3, "Gdy są wyniki poza normą, aplikacja może dodać przypomnienie o kontroli za miesiąc."),
  (4, "Sprawdź, czy zwierzak i data się zgadzają, i <b>dodaj do historii</b>. Duplikaty (ten sam zwierzak i dzień) są wykrywane."),
  (5, "<b>Dodaj wszystkie gotowe</b> zapisuje naraz wszystkie rozpoznane dokumenty."),
+ (6, "<b>Uzupełnij wizytę ręcznie</b> – wizyta bez wydruku: rozpoznanie, zalecenia, wyniki wpisane z kartki. Data w przyszłości tworzy zaplanowaną wizytę z przypomnieniem."),
 ]))
 
 # 8. Leki

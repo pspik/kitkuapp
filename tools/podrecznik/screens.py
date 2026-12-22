@@ -43,7 +43,7 @@ S.append(("pulpit", "Pulpit", "Pulpit to ekran startowy. Od razu widać, które 
   <div class="row" style="padding:8px 0"><span class="tb sm grow"{T(6)}>Pokaż wszystkie (4)</span><span class="mut sm">Zamknięte: 1</span></div></div>
 </div>''', "Pulpit"), [
  (1, "Koło zębate otwiera <b>Ustawienia</b>: powiadomienia (co ile badać, kiedy przypominać, leki, dobrostan, zapasy), kopię zapasową, współpracę oraz wygląd i informacje o aplikacji."),
- (2, "Kafelek zwierzaka otwiera jego <b>profil</b>. Kafelki są ułożone od zwierzaka, który najpilniej wymaga uwagi. „Zaległe” to liczba badań po terminie. Przy 4–6 zwierzakach kafelki są mniejsze, w jednym wierszu (plakietka na zdjęciu: liczba zaległych na czerwono, zbliżających się na żółto, zielona kropka – wszystko w porządku); przy 7–12 – w dwóch wyśrodkowanych wierszach, a przy większej liczbie przewijają się w bok."),
+ (2, "Kafelek zwierzaka otwiera jego <b>profil</b>. Kafelki są ułożone od zwierzaka, który najpilniej wymaga uwagi. „Zaległe” to liczba badań po terminie."),
  (5, "Alert o kończącym się leku prowadzi do karty <b>Leki</b>, gdzie uzupełnisz zapas. „Uzupełnij wizytę” prowadzi do wizyty, która już się odbyła i czeka na wyniki."),
  (7, "<b>Przesuń</b> – przypomni o zaległym badaniu ponownie za 1, 2, 3 albo 6 miesięcy. Każdy zaległy termin można przesunąć raz; nowy wpis z tym badaniem liczy termin od nowa."),
  (9, "<b>Nie przypominaj</b> (przekreślony dzwonek): „Wyłącz dla zwierzaka” (np. gdy lekarz uznał badanie za zbędne; włączysz je w profilu w częstotliwości) albo „Ukryj do następnego terminu”. Zaraz potem można to cofnąć."),
@@ -446,7 +446,7 @@ _g = f'''
   <div class="mut sm" style="width:100%;padding:4px 6px">Jeszcze 14 odznak do odkrycia.</div></div>
 </div>{NAV6}'''
 S.append(("opiekun", "Tryb grywalizacji", "Eksperymentalny tryb, który nagradza za pamiętanie o codziennej opiece. Włączysz go w Ustawieniach, w karcie Aplikacja; domyślnie jest wyłączony.", page(_g), [
- (1, "<b>Opieka dziś</b> – trzy kółka przy każdym zwierzaku: <b>Leki</b>, <b>Dobrostan</b> i <b>Obserwacja</b>. Kółko przerywane znaczy, że zwierzak nie ma leków albo czynności. Obserwację zamyka dowolny wpis o zwierzaku z danego dnia: pomiar, objaw, kuweta albo notatka. Gdy wszystko jest zrobione, w środku pojawia się ✓. Najpierw widać zwierzaki, którym czegoś brakuje."),
+ (1, "<b>Opieka dziś</b> – trzy kółka przy każdym zwierzaku: <b>Leki</b>, <b>Dobrostan</b> i <b>Obserwacja</b>. Kółko przerywane znaczy, że zwierzak nie ma leków albo czynności. Obserwację zamyka dowolny wpis o zwierzaku z danego dnia: pomiar, objaw, kuweta albo notatka. Gdy wszystko jest zrobione, w środku pojawia się ✓. Najpierw widać zwierzaki, którym czegoś brakuje. Do 6 zwierzaków mieści się w jednym rzędzie, 7–12 w dwóch wyśrodkowanych, a przy większej liczbie kółka przewijają się w bok."),
  (2, "Legenda kolorów kółek – te same kolory mają symbole odznak."),
  (3, "W <b>Najbliższe do podania</b> odhaczasz kółkiem podany lek albo wykonaną czynność; nad listą jest licznik „Wykonane”. Pora, która już minęła, zostaje w karcie, dopóki nie odhaczysz wszystkiego. Przycisk w powiadomieniu odhacza całą porę."),
  (4, "Karta <b>Opiekun</b> (ostatnia na pasku, tylko przy włączonym trybie): poziom (do 25), punkty i pasek do następnego poziomu. Punkty dają odhaczone leki i czynności, dni z obserwacją, pełne tygodnie, badania w terminie i odznaki."),

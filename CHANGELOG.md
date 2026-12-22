@@ -1,5 +1,9 @@
 # Historia zmian KitkuApp
 
+## 0.76.1 — 23.12.2026 (poprawka po opinii od użytkownika)
+- Kafelki zwierzaków na Pulpicie znów wyglądają jak wcześniej.
+- Tryb grywalizacji: w „Opieka dziś” mieści się do 6 zwierzaków w rzędzie, 7–12 w dwóch wyśrodkowanych rzędach, a dopiero przy większej liczbie kółka przewijają się w bok.
+
 ## 0.76.0 — 23.12.2026
 - Poprawka: zapisanie zmian w danych zwierzaka (np. wagi albo zdjęcia) nie kasuje już ustawionej dla niego częstotliwości badań.
 

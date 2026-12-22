@@ -777,8 +777,8 @@
  },
  {
   "slug": "dane",
-  "title": "Ustawienia – kopia, współpraca, wygląd",
-  "intro": "Pozostałe karty Ustawień: Kopia (zapasowa), Współpraca oraz Wygląd (i informacje).",
+  "title": "Ustawienia – kopia, współpraca, aplikacja",
+  "intro": "Pozostałe karty Ustawień: Kopia (zapasowa), Współpraca oraz Aplikacja (wygląd, tryb grywalizacji i informacje).",
   "h": 1539,
   "taps": {
    "1": [

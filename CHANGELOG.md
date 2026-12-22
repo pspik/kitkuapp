@@ -1,19 +1,5 @@
 # Historia zmian KitkuApp
 
-## 0.71.2 — 22.12.2026
-
-- Test grywalizacji (osobna aplikacja KitkuApp Gra): leki i czynności odhacza się kółkami bezpośrednio w „Najbliższe do podania”. Osobna lista „Dziś” zniknęła – zasłaniała tę kartę.
-- Pora, która już minęła, zostaje w karcie, dopóki nie zostanie odhaczona – dawkę podaną po czasie też można zaznaczyć.
-
-## 0.71.1 — 22.12.2026
-- Tryb grywalizacji przeniesiony do osobnej aplikacji testowej „KitkuApp Gra”. Instaluje się obok wersji głównej, ma własne dane i nie korzysta z trybu współpracy. W wersji głównej włącznik jest ukryty.
-
-## 0.71.0 — 22.12.2026 (na prośbę użytkownika)
-- Eksperymentalny tryb grywalizacji (Ustawienia → Wygląd). Pomaga opiekunowi, nagradzając za pamiętanie o codziennych czynnościach.
-- Pierwszy krok: w karcie Leki lista „Dziś” – po podaniu leku albo wykonaniu czynności dobrostanu dotykasz pozycji („Podane” / „Zrobione”).
-- „Podane, zamknij” i „Zrobione, zamknij” w powiadomieniu zaznaczają całą porę, gdy tryb jest włączony.
-- Zapisane podania są w kopii zapasowej i w trybie współpracy.
-
 ## 0.70.3 — 22.12.2026 (na prośbę użytkownika)
 - Wizytę bez wydruku dodasz teraz w karcie Dane przyciskiem „Uzupełnij wizytę ręcznie”, pod „Wybierz PDF lub zdjęcia”.
 - Z Pulpitu zniknął przycisk „+”, a z Historii w profilu przycisk „+ Wizyta”. Wyszukiwarka Historii ma dzięki temu więcej miejsca.

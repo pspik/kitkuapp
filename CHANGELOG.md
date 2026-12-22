@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 0.70.2 — 22.12.2026 (poprawka po opinii od użytkownika)
+- Ustawienia: bez nagłówków, które powtarzały nazwę karty (Co ile badać, Kopia zapasowa, Tryb współpracy, Wygląd), i bez pustego odstępu pod kartami.
+
 ## 0.70.1 — 22.12.2026 (poprawka po opinii od użytkownika)
 - Ustawienia: wszystkie cztery karty widać naraz, z ikoną nad krótką nazwą (Powiadomienia, Kopia, Współpraca, Wygląd), bez przewijania w bok.
 

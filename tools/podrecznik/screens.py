@@ -351,7 +351,7 @@ S.append(("wykresy", "Wyniki", "Wykresy wyników w czasie – z zaznaczoną norm
 # 11. Przypomnienia
 S.append(("przypomnienia", "Ustawienia – powiadomienia", "Ustawienia otwiera koło zębate na Pulpicie. Pierwsza karta: co ile badać, kiedy przypominać i powiadomienia o lekach, dobrostanie i zapasach.", page(f'''
 <div class="pad"><div class="top"><span class="back">←</span><span class="sp">Ustawienia</span></div>{stabs("Powiadomienia")}
- <h2 style="margin-top:4px">Co ile badać</h2><div class="card" style="padding:4px 12px">
+ <div class="card" style="padding:4px 12px">
   <div style="padding:10px 0;border-bottom:1px solid #EDF0EE"{T(1)}><div class="row"><div class="grow"><div class="b">Kontrola gruczołów okołoodbytniczych</div><div class="tb sm">edytuj · <span style="color:#C2410C">usuń</span></div></div><span class="chip on">śledzone</span></div><div class="row sm" style="margin-top:6px"><span class="grow">u kotów</span><span class="chip">−</span><b style="margin:0 8px">co 12 mies.</b><span class="chip">+</span></div><div class="row sm" style="margin-top:6px"><span class="grow">u psów</span><span class="chip">−</span><b style="margin:0 8px">co 6 mies.</b><span class="chip">+</span></div></div>
   <div class="row" style="padding:10px 0;border-bottom:1px solid #EDF0EE"><div class="grow"><div class="b">Biochemia krwi</div><div class="mut sm">co 6 mies. · śledzone</div></div>✎</div>
   <div class="row" style="padding:10px 0;border-bottom:1px solid #EDF0EE"><div class="grow"><div class="b">USG jamy brzusznej</div><div class="mut sm">co 12 mies. · śledzone</div></div>✎</div>
@@ -370,14 +370,14 @@ S.append(("przypomnienia", "Ustawienia – powiadomienia", "Ustawienia otwiera k
 # 12. Dane i ustawienia
 S.append(("dane", "Ustawienia – kopia, współpraca, wygląd", "Pozostałe karty Ustawień: Kopia (zapasowa), Współpraca oraz Wygląd (i informacje).", page(f'''
 <div class="pad">
- <div class="top"><span class="back">←</span><span class="sp">Ustawienia</span></div>{stabs("Kopia")}<h2 style="margin-top:4px">Kopia zapasowa</h2>
+ <div class="top"><span class="back">←</span><span class="sp">Ustawienia</span></div>{stabs("Kopia")}
  <div class="card"><div class="mut sm">Plik kopii</div><div class="b">kitkuapp-kopia.json (Dysk Google)</div><div class="mut sm">Ostatnia kopia: dziś, 08:15</div>
   <div class="row" style="margin-top:8px"{T(1)}><span class="btn o">Nowy plik</span><span class="btn o">Istniejący plik</span></div>
   <div class="row" style="margin-top:8px"{T(2)}><span class="grow">Automatyczna kopia</span><span style="display:inline-block;width:44px;height:26px;border-radius:13px;background:#0F6B5C;position:relative"><i style="position:absolute;right:4px;top:4px;width:18px;height:18px;border-radius:50%;background:#fff"></i></span></div></div>
  <div style="height:1px;background:#E1E6E3;margin-top:24px"></div>
  <h2>Przywracanie</h2><div class="card"><span class="btn o"{T(3)}>Przywróć z pliku kopii…</span></div>
  {stabs("Współpraca")}
- <div class="row" style="margin-top:14px"{T(4)}><div class="grow"><div class="b" style="font-size:17px">Tryb współpracy</div><div class="mut sm">Wspólne dane z innymi opiekunami przez folder na dysku</div></div><span style="display:inline-block;width:44px;height:26px;border-radius:13px;background:#0F6B5C;position:relative"><i style="position:absolute;right:4px;top:4px;width:18px;height:18px;border-radius:50%;background:#fff"></i></span></div>
+ <div class="row" style="margin-top:14px"{T(4)}><div class="grow"><div>Wspólne dane z innymi opiekunami przez folder na dysku</div></div><span style="display:inline-block;width:44px;height:26px;border-radius:13px;background:#0F6B5C;position:relative"><i style="position:absolute;right:4px;top:4px;width:18px;height:18px;border-radius:50%;background:#fff"></i></span></div>
  <div class="card" style="margin-top:8px"><div class="mut sm">TWÓJ PLIK (ZAPISUJESZ TYLKO DO NIEGO)</div><div class="b">kitkuapp-ewa.json</div><div class="mut sm">zapis 11:52 · 12 Twoich zmian</div></div>
  <div class="card" style="margin-top:8px"><div class="mut sm">PLIK WSPÓŁOPIEKUNA (TYLKO ODCZYT)</div><div class="b">kitkuapp-jan.json · Jan</div><div class="mut sm">zmieniony 11:48 · wczytany 11:55</div></div>
  <div class="card" style="margin-top:8px"><span class="btn o">Odśwież teraz</span><div class="mut sm" style="margin-top:6px">Ostatnie scalenie: 11:55 · nowe zmiany – Jan: 3 wpisy</div></div>
@@ -385,7 +385,7 @@ S.append(("dane", "Ustawienia – kopia, współpraca, wygląd", "Pozostałe kar
  <h2>Udostępnij zwierzę</h2><div class="card"{T(7)}><div class="mut sm">Np. leki i diety dla petsittera albo komplet informacji dla nowego domu.</div><div class="row" style="margin-top:8px"><span class="btn">Eksportuj zwierzęta</span><span class="btn o">Importuj zwierzęta</span></div></div>
  <div style="height:1px;background:#E1E6E3;margin-top:24px"></div>
  <div style="height:1px;background:#E1E6E3;margin-top:24px"></div>
- {stabs("Wygląd")}<h2 style="margin-top:4px">Wygląd</h2><div class="card"><div class="row"><div class="grow"><div class="b">Ciemny motyw</div><div class="mut sm">Jak w ustawieniach telefonu</div></div><span{T(5)} style="display:inline-block;width:44px;height:26px;border-radius:13px;border:2px solid #56635D;position:relative"><i style="position:absolute;left:4px;top:4px;width:14px;height:14px;border-radius:50%;background:#56635D"></i></span></div></div>
+ {stabs("Wygląd")}<div class="card"><div class="row"><div class="grow"><div class="b">Ciemny motyw</div><div class="mut sm">Jak w ustawieniach telefonu</div></div><span{T(5)} style="display:inline-block;width:44px;height:26px;border-radius:13px;border:2px solid #56635D;position:relative"><i style="position:absolute;left:4px;top:4px;width:14px;height:14px;border-radius:50%;background:#56635D"></i></span></div></div>
  <h2>O aplikacji</h2><div class="card"><div class="mut">KitkuApp 0.50.0 · <u style="color:#0F6B5C"{T(6)}>lista zmian</u></div><div style="margin-top:4px;font-size:13px"><u style="color:#0F6B5C">Podręcznik użytkownika</u> <span class="mut">·</span> <u style="color:#0F6B5C">Polityka prywatności</u> <span class="mut">·</span> <u style="color:#0F6B5C">Pokaż powitanie</u></div><div style="margin-top:10px;font-size:13px">Jeśli masz jakieś uwagi lub pomysły, napisz na <u style="color:#0F6B5C">kitkuapp@gmail.com</u>, chętnie sprawdzę, czy da się je wprowadzić. Od początku rozwoju aplikacji uwagi użytkowników pomogły ją ulepszyć już 41 razy.</div></div>
 </div>''', "Pulpit"), [
  (1, "Wskaż plik kopii – nowy albo istniejący (np. na Dysku Google). Dane zostają na telefonie i w tym pliku, nigdzie indziej."),

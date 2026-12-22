@@ -737,23 +737,23 @@
   "slug": "przypomnienia",
   "title": "Ustawienia – powiadomienia",
   "intro": "Ustawienia otwiera koło zębate na Pulpicie. Pierwsza karta: co ile badać, kiedy przypominać i powiadomienia o lekach, dobrostanie i zapasach.",
-  "h": 971,
+  "h": 937,
   "taps": {
    "1": [
     8.46,
-    19.36
+    16.44
    ],
    "2": [
     5.13,
-    52.42
+    50.69
    ],
    "5": [
     8.46,
-    66.74
+    65.53
    ],
    "3": [
     5.13,
-    78.37
+    77.59
    ]
   },
   "steps": [
@@ -779,35 +779,35 @@
   "slug": "dane",
   "title": "Ustawienia – kopia, współpraca, wygląd",
   "intro": "Pozostałe karty Ustawień: Kopia (zapasowa), Współpraca oraz Wygląd (i informacje).",
-  "h": 1508,
+  "h": 1444,
   "taps": {
    "1": [
     8.46,
-    16.64
+    15.03
    ],
    "2": [
     8.46,
-    19.69
+    18.21
    ],
    "3": [
     8.46,
-    28.38
+    27.29
    ],
    "4": [
     5.13,
-    36.6
+    35.87
    ],
    "7": [
     5.13,
-    60.94
+    61.57
    ],
    "5": [
     82.31,
-    78.55
+    77.6
    ],
    "6": [
     34.5,
-    85.81
+    85.18
    ]
   },
   "steps": [

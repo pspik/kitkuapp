@@ -1,5 +1,9 @@
 # Historia zmian KitkuApp
 
+## 0.82.5 — 23.12.2026 (poprawka po opinii od użytkownika)
+- Zdjęcia zmian: przycisk zdjęcia w aparacie ma większy zapas od dolnej krawędzi ekranu (także na telefonach z nawigacją gestami, np. Pixel).
+- Dobrostan: czynności do wyboru tworzą równą siatkę przycisków w trzech kolumnach, z nazwami w dwóch liniach.
+
 ## 0.82.4 — 23.12.2026 (poprawka po opinii od użytkownika)
 - Zdjęcia zmian: przycisk zdjęcia w aparacie i pozostałe przyciski na dole galerii, podglądu i porównania nie chowają się już pod paskiem nawigacji Androida.
 - W podglądzie zdjęcia pole „Miejsce” jest nad zdjęciem, więc nie zasłania go klawiatura.

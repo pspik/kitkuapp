@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 0.78.1 — 23.12.2026 (poprawka po opinii od użytkownika)
+- Zdjęcia zmian są teraz w sekcji Pomiary domowe, pod objaśnieniem kropek na wykresach – nie dotyczą tylko świądu.
+
 ## 0.78.0 — 23.12.2026
 - Tryb grywalizacji: po zdobyciu nowej odznaki albo jej wyższego poziomu na Pulpicie pojawia się jednorazowo karta z odznaką. Przycisk „Zobacz w Opiekunie” przenosi do wszystkich odznak.
 

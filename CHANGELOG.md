@@ -1,5 +1,10 @@
 # Historia zmian KitkuApp
 
+## 0.82.4 — 23.12.2026 (poprawka po opinii od użytkownika)
+- Zdjęcia zmian: przycisk zdjęcia w aparacie i pozostałe przyciski na dole galerii, podglądu i porównania nie chowają się już pod paskiem nawigacji Androida.
+- W podglądzie zdjęcia pole „Miejsce” jest nad zdjęciem, więc nie zasłania go klawiatura.
+- Dobrostan: czynność znów wybierasz przyciskami (mniejszymi niż wcześniej) zamiast listy rozwijanej.
+
 ## 0.82.3 — 23.12.2026 (poprawka po opinii od użytkownika)
 - Formularz dobrostanu: czynność wybierasz z listy rozwijanej albo wpisujesz własną – okno jest dużo krótsze.
 - Okna formularzy zostawiają miejsce na pasek nawigacji także na telefonach, które go nie zgłaszają (np. Samsung z przyciskami).

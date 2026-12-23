@@ -161,7 +161,7 @@
    ],
    [
     3,
-    "<b>+ Zwierzak</b>: gatunek (kot albo pies), imię, data urodzenia (dokładna lub przybliżona), rasa, umaszczenie, waga, chip. Dla psa aplikacja stosuje psie normy i przypomnienia."
+    "<b>+ Zwierzak</b>: gatunek (kot albo pies), imię, data urodzenia (dokładna lub przybliżona), rasa, umaszczenie, waga, chip (jeśli nie masz numeru w książeczce, powinien mieć go weterynarz albo schronisko; można go też odczytać skanerem u weterynarza). Dla psa aplikacja stosuje psie normy i przypomnienia."
    ]
   ]
  },
@@ -849,7 +849,7 @@
    ],
    [
     8,
-    "<b>Tryb grywalizacji</b> (eksperymentalny, domyślnie wyłączony) – na Pulpicie pojawiają się kółka opieki każdego zwierzaka (leki, dobrostan, obserwacja), w „Najbliższe do podania” odhaczasz podane leki i wykonane czynności, a nowa karta <b>Opiekun</b> pokazuje poziom, punkty i odznaki. Odhaczenia trafiają też do współopiekunów; wyłączenie trybu niczego nie usuwa."
+    "<b>Tryb grywalizacji</b> (domyślnie włączony) – na Pulpicie pojawiają się kółka opieki każdego zwierzaka (leki, dobrostan, obserwacja), w „Najbliższe do podania” odhaczasz podane leki i wykonane czynności, a nowa karta <b>Opiekun</b> pokazuje poziom, punkty i odznaki. Odhaczenia trafiają też do współopiekunów; wyłączenie trybu niczego nie usuwa."
    ],
    [
     6,
@@ -860,28 +860,28 @@
  {
   "slug": "opiekun",
   "title": "Tryb grywalizacji",
-  "intro": "Eksperymentalny tryb, który nagradza za pamiętanie o codziennej opiece. Włączysz go w Ustawieniach, w karcie Aplikacja; domyślnie jest wyłączony.",
-  "h": 957,
+  "intro": "Tryb, który nagradza za pamiętanie o codziennej opiece. Jest domyślnie włączony; wyłączysz go w Ustawieniach, w karcie Aplikacja.",
+  "h": 1065,
   "taps": {
    "1": [
     5.13,
-    6.06
+    5.45
    ],
    "2": [
     8.46,
-    18.5
+    16.62
    ],
    "3": [
     5.13,
-    24.66
+    22.16
    ],
    "4": [
     5.13,
-    49.43
+    44.41
    ],
    "5": [
     5.13,
-    63.85
+    57.37
    ]
   },
   "steps": [

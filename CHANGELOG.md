@@ -1,5 +1,9 @@
 # Historia zmian KitkuApp
 
+## 0.82.0 — 23.12.2026
+- Poprawki trybu grywalizacji.
+- Odznaki w karcie Opiekun są ułożone od ostatnio zdobytych.
+
 ## 0.81.0 — 23.12.2026 (na prośbę użytkownika)
 - Tryb grywalizacji jest teraz domyślnie włączony: kółka opieki na Pulpicie, odhaczanie leków i czynności oraz karta Opiekun z poziomami i odznakami. Wyłączysz go w Ustawieniach, w karcie Aplikacja.
 - Poprawki trybu grywalizacji.

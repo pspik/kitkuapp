@@ -3,7 +3,7 @@
 ## 0.81.0 — 23.12.2026 (na prośbę użytkownika)
 - Tryb grywalizacji jest teraz domyślnie włączony: kółka opieki na Pulpicie, odhaczanie leków i czynności oraz karta Opiekun z poziomami i odznakami. Wyłączysz go w Ustawieniach, w karcie Aplikacja.
 - Nowa odznaka „Jak pies z kotem” (+500 pkt) – za opiekę jednocześnie nad co najmniej jednym psem i jednym kotem.
-- Powitanie w aplikacji opowiada też o grywalizacji.
+- Powitanie w aplikacji opowiada też o grywalizacji, a jego ikony mają kolory aplikacji.
 - Przy numerze chipa podpowiedź, skąd go wziąć, jeśli nie ma go w książeczce.
 
 ## 0.80.2 — 23.12.2026 (na prośbę użytkownika)

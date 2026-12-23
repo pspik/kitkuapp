@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 0.80.2 — 23.12.2026 (na prośbę użytkownika)
+- W przełącznikach zwierzaków (Leki, Wyniki, formularze, kalendarz) zdjęcia niewybranych zwierzaków są wyszarzone – od razu widać, który jest aktywny.
+
 ## 0.80.0 — 23.12.2026 (poprawka po opinii od użytkownika)
 - Okna z formularzami (np. lek, dobrostan, lek podany jednorazowo) dopasowują się do klawiatury: przyciski „Anuluj” i „Zapisz” są zawsze widoczne, a treść da się przewinąć.
 - Jednorazowe przypomnienie: zamiast pola „Co” wybierasz badania z listy (można kilka naraz, np. USG, morfologia, mocz). „Inne…” pozwala wpisać coś spoza listy. Ten sam formularz otwiera „+ Zadanie” w profilu.

@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 0.77.1 — 23.12.2026 (poprawka po opinii od użytkownika)
+- Zdjęcia zmian: opis na dole galerii nie chowa się już za przyciskami systemowymi telefonu.
+
 ## 0.77.0 — 23.12.2026 (na prośbę użytkownika)
 - Nowość: zdjęcia zmian. W profilu, pod oceną świądu, przycisk „Galeria” pokazuje zdjęcia skóry, rany lub innej zmiany na osi czasu, przy każdym dniu z wynikiem oceny świądu.
 - Zdjęcia dodasz z galerii telefonu (data zdjęcia przypisze je do dnia) albo aparatem w aplikacji.

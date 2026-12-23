@@ -1,5 +1,13 @@
 # Historia zmian KitkuApp
 
+## 0.77.0 — 23.12.2026 (na prośbę użytkownika)
+- Nowość: zdjęcia zmian. W profilu, pod oceną świądu, przycisk „Galeria” pokazuje zdjęcia skóry, rany lub innej zmiany na osi czasu, przy każdym dniu z wynikiem oceny świądu.
+- Zdjęcia dodasz z galerii telefonu (data zdjęcia przypisze je do dnia) albo aparatem w aplikacji.
+- Aparat nakłada półprzezroczysty cień poprzedniego zdjęcia, więc łatwo zrobić takie samo ujęcie. O dostęp do aparatu aplikacja pyta dopiero przy pierwszym zdjęciu.
+- Zdjęcia z aparatu zapisują się też w galerii telefonu, w albumie „KitkuApp – zdjęcia zmian”.
+- Zdjęcia możesz przypisać do miejsca (np. łapa przednia) i porównać dwa dni obok siebie albo suwakiem.
+- Zdjęcia zmian zostają w telefonie: nie trafiają do kopii zapasowej ani do współpracy.
+
 ## 0.76.1 — 23.12.2026 (poprawka po opinii od użytkownika)
 - Kafelki zwierzaków na Pulpicie znów wyglądają jak wcześniej.
 - Tryb grywalizacji: w „Opieka dziś” mieści się do 6 zwierzaków w rzędzie, 7–12 w dwóch wyśrodkowanych rzędach, a dopiero przy większej liczbie kółka przewijają się w bok.

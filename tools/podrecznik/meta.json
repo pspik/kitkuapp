@@ -861,27 +861,27 @@
   "slug": "opiekun",
   "title": "Tryb grywalizacji",
   "intro": "Tryb, który nagradza za pamiętanie o codziennej opiece. Jest domyślnie włączony; wyłączysz go w Ustawieniach, w karcie Aplikacja.",
-  "h": 1065,
+  "h": 957,
   "taps": {
    "1": [
     5.13,
-    5.45
+    6.06
    ],
    "2": [
     8.46,
-    16.62
+    18.5
    ],
    "3": [
     5.13,
-    22.16
+    24.66
    ],
    "4": [
     5.13,
-    44.41
+    49.43
    ],
    "5": [
     5.13,
-    57.37
+    63.85
    ]
   },
   "steps": [

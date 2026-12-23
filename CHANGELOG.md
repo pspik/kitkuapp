@@ -1,5 +1,10 @@
 # Historia zmian KitkuApp
 
+## 0.79.0 — 23.12.2026
+- Profil zwierzaka ma dwie zakładki: „Stan zdrowia” oraz „Terminy i historia” (do zrobienia, terminy badań i historia). Mniej przewijania, a po przewinięciu zakładki są przypięte pod imieniem.
+- Wybrana zakładka zostaje przy przesunięciu do innego zwierzaka.
+- Tryb grywalizacji: nowy poziom opiekuna też pojawia się jednorazowo na Pulpicie. Kilka nowości naraz (poziom i odznaki) trafia do jednej wspólnej karty.
+
 ## 0.78.1 — 23.12.2026 (poprawka po opinii od użytkownika)
 - Zdjęcia zmian są teraz w sekcji Pomiary domowe, pod objaśnieniem kropek na wykresach – nie dotyczą tylko świądu.
 

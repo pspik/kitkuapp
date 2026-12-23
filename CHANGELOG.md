@@ -1,5 +1,9 @@
 # Historia zmian KitkuApp
 
+## 0.82.1 — 23.12.2026 (poprawka po opinii od użytkownika)
+- Okna formularzy nie chowają już przycisków „Anuluj” i „Zapisz” pod paskiem nawigacji Androida.
+- Formularz dobrostanu jest krótszy: mniejsze podpowiedzi czynności (po kilka w wierszu), bez opcji „co tydzień” – dowolny odstęp wpiszesz w polu „albo co … dni”.
+
 ## 0.82.0 — 23.12.2026
 - Poprawki trybu grywalizacji.
 - Odznaki w karcie Opiekun są ułożone od ostatnio zdobytych.

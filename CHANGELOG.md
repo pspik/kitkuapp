@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 0.82.6 — 23.12.2026 (poprawka po opinii od użytkownika)
+- Dobrostan: przyciski czynności mają ikonę nad nazwą w dwóch liniach, a długie słowa (np. „Wyczesywanie”) mieszczą się w całości. Krótszy tytuł okna.
+
 ## 0.82.5 — 23.12.2026 (poprawka po opinii od użytkownika)
 - Zdjęcia zmian: przycisk zdjęcia w aparacie ma większy zapas od dolnej krawędzi ekranu (także na telefonach z nawigacją gestami, np. Pixel).
 - Dobrostan i pomiary domowe w profilu: przyciski tworzą równą siatkę w trzech kolumnach, z nazwami w dwóch liniach – zamiast rozsypanych przycisków różnej szerokości.

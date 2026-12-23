@@ -1,5 +1,12 @@
 # Historia zmian KitkuApp
 
+## 0.80.0 — 23.12.2026 (poprawka po opinii od użytkownika)
+- Okna z formularzami (np. lek, dobrostan, lek podany jednorazowo) dopasowują się do klawiatury: przyciski „Anuluj” i „Zapisz” są zawsze widoczne, a treść da się przewinąć.
+- Jednorazowe przypomnienie: zamiast pola „Co” wybierasz badania z listy (można kilka naraz, np. USG, morfologia, mocz). „Inne…” pozwala wpisać coś spoza listy. Ten sam formularz otwiera „+ Zadanie” w profilu.
+- Przypomnienia dodane ręcznie zamykasz tylko sam – usunęliśmy niejasne „zamknij automatycznie po wpisie z badaniem”.
+- Nowa wizyta: gdy czegoś brakuje do zapisu, formularz przewija się do tego miejsca i podświetla je na czerwono z opisem. Przy brakującym wyniku podpowiada, że wyniki można wczytać z pliku PDF z lecznicy.
+- Profil zwierzaka: wyraźny przycisk „Kolejność i widoczność sekcji” na dole zakładki „Stan zdrowia”.
+
 ## 0.79.0 — 23.12.2026
 - Profil zwierzaka ma dwie zakładki: „Stan zdrowia” oraz „Terminy i historia” (do zrobienia, terminy badań i historia). Mniej przewijania, a po przewinięciu zakładki są przypięte pod imieniem.
 - Wybrana zakładka zostaje przy przesunięciu do innego zwierzaka.

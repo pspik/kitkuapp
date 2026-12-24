@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 0.84.0 — 24.12.2026
+- Poprawki trybu grywalizacji.
+
 ## 0.83.0 — 24.12.2026
 - Poprawki trybu grywalizacji.
 

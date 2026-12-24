@@ -1,5 +1,9 @@
 # Historia zmian KitkuApp
 
+## 0.82.7 — 24.12.2026
+- Liczby z wieloma miejscami po przecinku (np. waga w profilu, wartość z dokumentu pod wynikiem) są zaokrąglane.
+- Kafelki zwierzaków na Pulpicie pokazują pełny wiek, a jednostka w podsumowaniu wykresu nie łamie się na dwie linie – tekst zmniejsza się, gdy brakuje miejsca.
+
 ## 0.82.6 — 23.12.2026 (poprawka po opinii od użytkownika)
 - Dobrostan: przyciski czynności mają ikonę nad nazwą w dwóch liniach, a długie słowa (np. „Wyczesywanie”) mieszczą się w całości. Krótszy tytuł okna.
 

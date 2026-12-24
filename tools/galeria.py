@@ -23,6 +23,10 @@ P = {
                   ('tel', 'zwierzaki.jpg', 100, 2000, [(80, 1785, 320, 1880, 'termin wkrótce')], None)),
     'profil': ('Pomiary domowe<br>i stan zdrowia', 'Kuweta, oddechy, ciśnienie – jednym dotknięciem', 'Profil – pomiary i stan zdrowia',
                ('karty', [('profil-stan.jpg', 1530, 2600, []), ('profil-stan.jpg', 3370, 4300, [(500, 3790, 830, 3880, 'powyżej normy')])])),
+    'kuweta': ('Kuweta<br>pod kontrolą', 'Odstępy między wypróżnieniami i ryzyko zaparcia', 'Statystyki kuwety',
+               ('karty', [('kuweta.jpg', 280, 650, []), ('kuweta.jpg', 1240, 1420, []), ('kuweta.jpg', 1480, 1800, [])])),
+    'purina': ('Kał w skali<br>Purina', 'Norma, luźne i twarde – widać od razu', 'Skala Purina – dni i podsumowanie',
+               ('karty', [('kuweta.jpg', 2205, 3345, [])])),
     'terminy': ('Terminy badań<br>pod kontrolą', 'Widać, ile zostało do kolejnego badania', 'Profil – terminy i historia',
                 ('karty', [('profil-terminy.jpg', 2080, 3060, []), ('profil-terminy.jpg', 4930, 5600, [])])),
     'dieta': ('Dieta, fizjoterapia<br>i notatki', 'Cała opieka w profilu zwierzaka', 'Profil – dieta, fizjoterapia i notatki',
@@ -48,15 +52,15 @@ P = {
 }
 # Instagram: mniej miejsca – w części paneli tylko najważniejsze fragmenty
 IG_FRAGS = {
-    'profil': [1], 'terminy': [0], 'przypomnienia': [0], 'wspolpraca': [0, 2],
+    'kuweta': [0, 1], 'profil': [1], 'terminy': [0], 'przypomnienia': [0], 'wspolpraca': [0, 2],
     'kopia': [('ust-kopia.jpg', 740, 1560, []), ('ust-aplikacja.jpg', 1985, 2215, [])],   # własne kadry zamiast indeksów
 }
-WWW = ['pulpit', 'zwierzaki', 'profil', 'terminy', 'dieta', 'wyniki', 'leki', 'kalendarz', 'przypomnienia', 'import',
+WWW = ['pulpit', 'zwierzaki', 'profil', 'kuweta', 'purina', 'terminy', 'dieta', 'wyniki', 'leki', 'kalendarz', 'przypomnienia', 'import',
        'opieka-dzis', 'wspolpraca', 'kopia', 'badania']
 PLAY = ['pulpit', 'zwierzaki', 'profil', 'wyniki', 'przypomnienia', 'import', 'opieka-dzis', 'kopia',   # sklep: maks. 8
-        'terminy', 'kalendarz', 'wspolpraca', 'badania']
+        'terminy', 'kalendarz', 'wspolpraca', 'badania', 'kuweta', 'purina']
 IG = ['pulpit', 'zwierzaki', 'profil', 'wyniki', 'przypomnienia', 'import', 'opieka-dzis', 'kopia',
-      'terminy', 'kalendarz', 'wspolpraca', 'badania']
+      'terminy', 'kalendarz', 'wspolpraca', 'badania', 'kuweta', 'purina']
 
 PAW = 'M12 13c-2.8 0-5 2.4-5 4.4 0 1.5 1.2 2.1 2.6 2.1 1 0 1.6-.4 2.4-.4s1.4.4 2.4.4c1.4 0 2.6-.6 2.6-2.1 0-2-2.2-4.4-5-4.4zM6.5 12.5a2 2.4 0 1 0 0-.01zM9.5 8.5a2 2.6 0 1 0 0-.01zM14.5 8.5a2 2.6 0 1 0 0-.01zM17.5 12.5a2 2.4 0 1 0 0-.01z'
 def paws(h):

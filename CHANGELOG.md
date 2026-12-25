@@ -1,10 +1,22 @@
 # Historia zmian KitkuApp
 
+## 0.84.3 — 25.12.2026
+- Podsumowanie roku: poprawiona karta wspólnej opieki – procenty sumują się do 100, a podział ról pokazuje osobno leki i dobrostan.
+- Podsumowanie roku: nowa karta o rytmie opieki – dni tygodnia, pory odhaczania i zwierzak, przy którym każdy opiekun odhaczał najczęściej.
+
+## 0.84.2 — 25.12.2026
+- Podsumowanie roku: sekcja o nowych zwierzakach pojawia się od drugiego roku korzystania z aplikacji i mieści się na ekranie także przy większej liczbie zwierząt.
+
+## 0.84.1 — 24.12.2026
+- Podsumowanie roku: widać 4 ostatnio zdobyte odznaki, a ich podpisy nie są już ucinane.
+- Liczby równe zero nie pojawiają się w podsumowaniu.
+
 ## 0.84.0 — 24.12.2026
-- Poprawki trybu grywalizacji.
+- Nowa odznaka.
+- Zdobyte odznaki za eksport kartoteki, udostępnienie zwierzaka i inne zdarzenia zapisują się w kopii zapasowej.
 
 ## 0.83.0 — 24.12.2026
-- Poprawki trybu grywalizacji.
+- Nowa odznaka.
 
 ## 0.82.7 — 24.12.2026
 - Liczby z wieloma miejscami po przecinku (np. waga w profilu, wartość z dokumentu pod wynikiem) są zaokrąglane.
@@ -27,22 +39,32 @@
 - Formularz dobrostanu: czynność wybierasz z listy rozwijanej albo wpisujesz własną – okno jest dużo krótsze.
 - Okna formularzy zostawiają miejsce na pasek nawigacji także na telefonach, które go nie zgłaszają (np. Samsung z przyciskami).
 
+## 0.82.2 — 23.12.2026
+- Podsumowanie roku: przyciski i stopka nie chowają się pod paskiem nawigacji.
+
 ## 0.82.1 — 23.12.2026 (poprawka po opinii od użytkownika)
 - Okna formularzy nie chowają już przycisków „Anuluj” i „Zapisz” pod paskiem nawigacji Androida.
 - Formularz dobrostanu jest krótszy: mniejsze podpowiedzi czynności (po kilka w wierszu), bez opcji „co tydzień” – dowolny odstęp wpiszesz w polu „albo co … dni”.
 
 ## 0.82.0 — 23.12.2026
-- Poprawki trybu grywalizacji.
+- Dwie nowe odznaki.
 - Odznaki w karcie Opiekun są ułożone od ostatnio zdobytych.
+
+## 0.81.1 — 23.12.2026
+- Podsumowanie roku: liczby na kartach nie łamią się na dwie linie.
+- Podsumowanie roku tworzy się raz i przy kolejnych otwarciach wygląda tak samo.
 
 ## 0.81.0 — 23.12.2026 (na prośbę użytkownika)
 - Tryb grywalizacji jest teraz domyślnie włączony: kółka opieki na Pulpicie, odhaczanie leków i czynności oraz karta Opiekun z poziomami i odznakami. Wyłączysz go w Ustawieniach, w karcie Aplikacja.
-- Poprawki trybu grywalizacji.
+- Nowa odznaka.
 - Powitanie w aplikacji opowiada też o grywalizacji, a jego ikony mają kolory aplikacji.
 - Przy numerze chipa podpowiedź, skąd go wziąć, jeśli nie ma go w książeczce.
 
 ## 0.80.2 — 23.12.2026 (na prośbę użytkownika)
 - W przełącznikach zwierzaków (Leki, Wyniki, formularze, kalendarz) zdjęcia niewybranych zwierzaków są wyszarzone – od razu widać, który jest aktywny.
+
+## 0.80.1 — 23.12.2026
+- Podsumowanie roku: nowy układ liczb na kartach zwierzaków i więcej miejsca nad paskiem nawigacji.
 
 ## 0.80.0 — 23.12.2026 (poprawka po opinii od użytkownika)
 - Okna z formularzami (np. lek, dobrostan, lek podany jednorazowo) dopasowują się do klawiatury: przyciski „Anuluj” i „Zapisz” są zawsze widoczne, a treść da się przewinąć.
@@ -73,11 +95,16 @@
 - Zdjęcia możesz przypisać do miejsca (np. łapa przednia) i porównać dwa dni obok siebie albo suwakiem.
 - Zdjęcia zmian zostają w telefonie: nie trafiają do kopii zapasowej ani do współpracy.
 
+## 0.76.2 — 23.12.2026
+- Podsumowanie roku liczy się w tle, bez zawieszania aplikacji, i ma nowe karty zwierzaków.
+- Zapis wszystkich kart do galerii pokazuje postęp.
+
 ## 0.76.1 — 23.12.2026 (poprawka po opinii od użytkownika)
 - Kafelki zwierzaków na Pulpicie znów wyglądają jak wcześniej.
 - Tryb grywalizacji: w „Opieka dziś” mieści się do 6 zwierzaków w rzędzie, 7–12 w dwóch wyśrodkowanych rzędach, a dopiero przy większej liczbie kółka przewijają się w bok.
 
 ## 0.76.0 — 23.12.2026
+- Nowe podsumowanie roku z liczbami opieki i kartami zwierzaków – pojawi się 31 grudnia.
 - Poprawka: zapisanie zmian w danych zwierzaka (np. wagi albo zdjęcia) nie kasuje już ustawionej dla niego częstotliwości badań.
 
 ## 0.75.1 — 22.12.2026
@@ -89,12 +116,49 @@
 - Tryb grywalizacji we współpracy: w karcie Opiekun nowa sekcja Współpraca – kto ile odhaczył dziś i w ostatnich 7 dniach. W „Najbliższe do podania” przy odhaczonej pozycji widać inicjał osoby.
 - Nowa odznaka „Wspólny cel” – za tydzień z codziennie pełnymi kółkami osiągnięty razem ze współopiekunem.
 
+## 0.74.2 — 22.12.2026
+- Porządki w kodzie: usunięty eksperymentalny asystent AI, testowany w osobnej wersji aplikacji.
+
+## 0.74.1 — 22.12.2026
+- Karta Ustawień „Wygląd” nazywa się teraz „Aplikacja”.
+
 ## 0.74.0 — 22.12.2026 (na prośbę użytkownika)
 - Nowy, eksperymentalny tryb grywalizacji. Włączysz go w Ustawieniach, w karcie Wygląd; domyślnie jest wyłączony.
 - Na Pulpicie każdy zwierzak ma trzy kółka opieki: leki, dobrostan i obserwację. Najpierw widać zwierzaki, którym czegoś brakuje.
 - W karcie Leki, w „Najbliższe do podania”, odhaczasz kółkiem podany lek albo wykonaną czynność. Przycisk w powiadomieniu odhacza całą porę.
 - Nowa karta Opiekun pokazuje poziom, punkty i odznaki z pięcioma poziomami: od brązu do diamentu.
 - Odhaczenia trafiają też do współopiekunów. Wyłączenie trybu niczego nie usuwa.
+
+## 0.73.1 — 22.12.2026
+- Wersja testowa grywalizacji: piąty poziom odznak i nowa odznaka.
+
+## 0.73.0 — 22.12.2026
+- Wersja testowa grywalizacji: nowe odznaki.
+
+## 0.72.3 — 22.12.2026
+- Wersja testowa grywalizacji: nowy wygląd odznak.
+
+## 0.72.2 — 22.12.2026
+- Wersja testowa grywalizacji: legenda kółek opieki, najpierw zwierzaki, którym czegoś brakuje.
+
+## 0.72.1 — 22.12.2026
+- Wersja testowa grywalizacji: płynniejsze działanie i wyraźniejszy znak pełnego dnia.
+
+## 0.72.0 — 22.12.2026
+- Wersja testowa grywalizacji: kółka opieki na Pulpicie i karta Opiekun z poziomem i odznakami.
+
+## 0.71.3 — 22.12.2026
+- Płynniejsze przewijanie Pulpitu.
+- Wersja testowa grywalizacji: licznik wykonanych pozycji.
+
+## 0.71.2 — 22.12.2026
+- Wersja testowa grywalizacji: odhaczanie w „Najbliższe do podania”.
+
+## 0.71.1 — 22.12.2026
+- Wersja testowa grywalizacji przeniesiona do osobnej aplikacji dla testerów.
+
+## 0.71.0 — 22.12.2026
+- Wersja testowa grywalizacji: zapisywanie podanych leków i wykonanych czynności.
 
 ## 0.70.3 — 22.12.2026 (na prośbę użytkownika)
 - Wizytę bez wydruku dodasz teraz w karcie Dane przyciskiem „Uzupełnij wizytę ręcznie”, pod „Wybierz PDF lub zdjęcia”.

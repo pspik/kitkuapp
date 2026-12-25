@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 1.0.4 — 26.12.2026
+- Podsumowanie roku: karta z liczbami roku mieści się na ekranie także po dojściu dni z pełnymi kółkami.
+
 ## 1.0.3 — 25.12.2026
 - Podsumowanie roku: nowe statystyki.
 

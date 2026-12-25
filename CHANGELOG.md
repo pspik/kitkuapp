@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 0.84.4 — 25.12.2026
+- Porządki techniczne zgodne z zaleceniami Google Play: nowsza wersja biblioteki odpowiedzialnej za wyświetlanie bez ramki i bez przestarzałych ustawień kolorów pasków systemowych.
+
 ## 0.84.3 — 25.12.2026
 - Podsumowanie roku: poprawiona karta wspólnej opieki – procenty sumują się do 100, a podział ról pokazuje osobno leki i dobrostan.
 - Podsumowanie roku: nowa karta o rytmie opieki – dni tygodnia, pory odhaczania i zwierzak, przy którym każdy opiekun odhaczał najczęściej.

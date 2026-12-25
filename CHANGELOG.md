@@ -1,5 +1,9 @@
 # Historia zmian KitkuApp
 
+## 1.0.2 — 25.12.2026
+- Podsumowanie roku: na ostatniej karcie zostaje jeden przycisk „Zapisz wszystkie karty”, umieszczony wyżej. Pojedynczą kartę nadal udostępnisz ikoną u góry.
+- Zapisane karty mają numery w nazwie (01, 02…) i układają się w galerii po kolei.
+
 ## 1.0.1 — 25.12.2026
 - Podsumowanie roku: karty współpracy nazywają się teraz „Wspólna opieka” i „Więcej statystyk”. Seria wspólnych dni i najlepszy dzień przeszły na kartę „Wspólna opieka”, więc druga karta mieści się w całości na ekranie.
 

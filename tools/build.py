@@ -31,5 +31,8 @@ idx = root / "index.html"
 s = idx.read_text(encoding="utf-8")
 new = f'<!--NOWE-->{block(*vers[0])}<p><a href="zmiany/">Pełna historia zmian</a></p><!--/NOWE-->'
 s = re.sub(r"<!--NOWE-->.*?<!--/NOWE-->", lambda m: new, s, flags=re.S)
+# licznik ulepszeń po uwagach użytkowników (jak w aplikacji: nagłówki z dopiskiem „…użytkownika)”)
+n = sum(1 for h, _ in vers if h.endswith("użytkownika)"))
+s = re.sub(r"<!--LICZNIK-->.*?<!--/LICZNIK-->", f"<!--LICZNIK-->{n}<!--/LICZNIK-->", s, flags=re.S)
 idx.write_text(s, encoding="utf-8")
 print("wersji:", len(vers), "najnowsza:", vers[0][0])

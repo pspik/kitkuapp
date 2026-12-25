@@ -4,3 +4,4 @@
 - `img/` – zrzuty ekranu (mała wersja 540×960 + `-duzy`), galeria w `index.html`. Generuje je `python3 tools/galeria.py` z prawdziwych zrzutów telefonu (dane z fikcyjnej kopii demo) w `tools/galeria-src/` – katalog poza repo; nowe zrzuty dostarcza użytkownik.
 - `polityka-prywatnosci/` – polityka prywatności (adres wpisany w aplikacji i w Play Console – nie zmieniać ścieżki).
 - `podrecznik/` – podręcznik użytkownika (zrzuty z makiet z fikcyjnymi danymi); generator w `tools/podrecznik/` – przy zmianach ekranów aplikacji zaktualizuj `screens.py` i uruchom `render.py` oraz `build_page.py`.
+- `index.html` (od 25.12.2026): sekcje z paralaksą (`data-speed`), galeria w `<div class="shots">` (podmienia `galeria.py`), „Co nowego” między `<!--NOWE-->` i licznik ulepszeń po uwagach użytkowników między `<!--LICZNIK-->` (oba wstawia `build.py`). Formularz kontaktowy wysyła przez FormSubmit (`formsubmit.co/ajax/…`) na kitkuapp@gmail.com.

@@ -4,58 +4,203 @@
 <title>KitkuApp – zdrowie kota i psa</title>
 <meta name="description" content="Darmowa aplikacja na Androida do prowadzenia historii zdrowia kotów i psów. Bez reklam, dane zostają w telefonie.">
 <link rel="icon" href="ikona.png">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0F1520);--ink:light-dark(#16201c,#e7eeeb);--mut:light-dark(#56606a,#a3adbb);--acc:light-dark(#0B5A64,#E0AFC0)}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif}
-header{background:linear-gradient(135deg,#0B5A64,#123A52 55%,#172040);color:#fff;padding:clamp(40px,8vw,88px) max(6vw,20px)}
-.in{max-width:760px;margin:0 auto}
-.top{display:flex;align-items:center;gap:16px}.top img{width:64px;height:64px;flex:none;border-radius:50%;box-shadow:0 4px 14px rgba(0,0,0,.25)}
-h1{font-size:clamp(36px,7vw,56px);line-height:1.05;margin:0}
-.lead{font-size:clamp(20px,3vw,24px);color:#F1D3DC;margin:20px 0 0;max-width:30ch}
-main{max-width:760px;margin:0 auto;padding:40px max(6vw,20px) 64px}
-h2{font-size:24px;margin:36px 0 10px}
-.shots{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px;margin:0 calc(-1 * max(6vw,20px));padding-left:max(6vw,20px);padding-right:max(6vw,20px)}
-.get{display:flex;flex-direction:column;align-items:center;gap:8px;margin:18px 0 8px}.get span{color:var(--mut);font-size:15px}
-.dl{display:block;width:100%;max-width:420px;text-align:center;background:linear-gradient(135deg,#0B5A64,#172040);color:#fff !important;text-decoration:none;font-weight:700;font-size:22px;padding:18px 24px;border-radius:999px;box-shadow:0 8px 20px rgba(23,32,64,.35)}.dl:hover{background:linear-gradient(135deg,#0E6B76,#1F2B52)}.dl.guide{background:linear-gradient(135deg,#E8C1CE,#C98FA5);color:#172040 !important;box-shadow:0 8px 20px rgba(201,143,165,.35)}.dl.support{background:linear-gradient(135deg,#C27B98,#123A52);box-shadow:0 8px 20px rgba(18,58,82,.32)}.dl.support:hover{background:linear-gradient(135deg,#CF8CA8,#1A4A66)}.dl.guide:hover{background:linear-gradient(135deg,#F0CFDA,#D29BB0)}
-.shots a{flex:none;scroll-snap-align:start}.shots img{width:220px;height:auto;aspect-ratio:9/16;border-radius:16px;display:block;box-shadow:0 6px 18px rgba(0,0,0,.18)}
-.ver{border-top:1px solid light-dark(#dfe3ea,#263042);padding:12px 0 2px}.ver h2{font-size:20px;margin:0 0 4px}.ver h2 span{font-size:15px;font-weight:400;color:var(--mut);margin-left:8px}
-ul{padding-left:22px}li{margin:6px 0}
-a{color:var(--acc)}.mut{color:var(--mut);font-size:15px}
-.btn{display:inline-block;background:#2E7D32;color:#fff;text-decoration:none;font-weight:600;padding:12px 22px;border-radius:999px;margin-top:8px}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0F1520);--ink:light-dark(#16201c,#e7eeeb);--mut:light-dark(#56606a,#a3adbb);--card:light-dark(#f3f6f7,#18202e);--line:light-dark(#dfe3ea,#263042);--acc:light-dark(#0B5A64,#E0AFC0);--teal:#0B5A64;--navy:#172040;--pink:#E0AFC0;--rose:#C27B98}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;letter-spacing:-.02em;margin:0}
+h2{font-size:clamp(30px,5vw,46px);font-weight:800}
+a{color:var(--acc)}
+.in{max-width:1180px;margin:0 auto;padding:0 max(5vw,18px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:999px;font-weight:700;text-decoration:none;font-size:18px}
+.dark{background:linear-gradient(135deg,var(--teal),#123A52 55%,var(--navy));color:#fff}
+.dark a:not(.btn){color:var(--pink)}
+[data-speed]{will-change:transform}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}[data-speed]{transform:none!important}}
 </style></head><body>
-<header><div class="in"><div class="top"><img src="ikona.png" alt="" width="64" height="64" style="width:64px;height:64px;flex:none"><h1>KitkuApp</h1></div>
-<p class="lead">Zdrowie kotów i psów pod kontrolą — badania, przypomnienia i leki w jednym miejscu.</p></div></header>
-<main>
-<p>KitkuApp to darmowa aplikacja na Androida do prowadzenia historii zdrowia zwierząt domowych.</p>
-<ul>
-<li>Pulpit z tym, co wymaga uwagi, przypomnieniami jednorazowymi i kalendarzem wizyt, badań, terminów i objawów,</li>
-<li>przypomnienia o badaniach, szczepieniach i wizytach – na Pulpicie i w powiadomieniach – oraz o zaleceniach z wypisów,</li>
-<li>import wypisów, wyników laboratoryjnych oraz opisów USG, RTG i tomografii z plików PDF, skanów i zdjęć, także automatycznie z wybranego folderu,</li>
-<li>automatyczne podsumowanie stanu zdrowia na podstawie ostatnich wyników,</li>
-<li>wykresy wyników z zaznaczonymi normami i pełnymi nazwami skrótów (normy badania moczu wbudowane w aplikację),</li>
-<li>ręczne wpisy z opisem, zaleceniami i wynikami,</li>
-<li>pomiary domowe: oddechy, ciśnienie, tętno, temperatura ciała, waga, objawy, kał w skali Purina oraz wynik oceny bólu kota z aplikacji Feline Grimace Scale,</li>
-<li>dziennik kuwety: szybki zapis oddania kału (z godziną i typem) i moczu, czas od ostatniego wypróżnienia i średni odstęp między wypróżnieniami,</li>
-<li>objawy gastryczne z historią i kalendarzem oraz ocena aktywności przewlekłej enteropatii (FCEAI u kotów, CCECAI u psów) – od lekarza albo z formularza dla opiekuna,</li>
-<li>leki z godzinami podawania (także co kilka dni) i historią leczenia, z powiadomieniem przed każdą porą,</li>
-<li>dobrostan: mycie zębów, wyczesywanie, zabawa i inne czynności z przypomnieniami,</li>
-<li>kontrola zapasów leków z ostrzeżeniem przed ich wyczerpaniem,</li>
-<li>w profilu każdego zwierzaka: dieta, fizjoterapia, notatki oraz historia z wyszukiwarką; kartoteka w PDF dla lekarza,</li>
-<li>tryb współpracy – wspólne dane z innymi opiekunami przez folder na Twoim dysku, bez serwera,</li>
-<li>udostępnianie zwierzaka, np. leków i diety dla petsittera albo pełnej kartoteki dla nowego domu,</li>
-<li>tryb grywalizacji: kółka codziennej opieki, poziomy opiekuna i odznaki (można wyłączyć w Ustawieniach),</li>
-<li>jasny lub ciemny motyw.</li>
-</ul>
-<p>Bez reklam i bez konta. Dane zostają w telefonie, a kopię zapasową zapisujesz w wybranym przez siebie pliku.</p>
-<!-- Na czas testu zamkniętego: link zaproszenia dla testerów. Po publikacji produkcyjnej zmień na https://play.google.com/store/apps/details?id=pl.kitkuapp.app -->
-<p class="get"><a class="dl" href="https://play.google.com/apps/testing/pl.kitkuapp.app">Pobierz</a><span>z Google Play, na Androida · wersja testowa</span></p>
-<h2>Zrzuty ekranu</h2>
-<div class="shots"><a href="img/01_pulpit-duzy.jpg"><img src="img/01_pulpit.jpg" alt="Pulpit" loading="lazy" width="540" height="960"></a><a href="img/02_zwierzaki-duzy.jpg"><img src="img/02_zwierzaki.jpg" alt="Lista zwierzaków" loading="lazy" width="540" height="960"></a><a href="img/03_profil-duzy.jpg"><img src="img/03_profil.jpg" alt="Profil – pomiary i stan zdrowia" loading="lazy" width="540" height="960"></a><a href="img/04_kuweta-duzy.jpg"><img src="img/04_kuweta.jpg" alt="Statystyki kuwety" loading="lazy" width="540" height="960"></a><a href="img/05_purina-duzy.jpg"><img src="img/05_purina.jpg" alt="Skala Purina – dni i podsumowanie" loading="lazy" width="540" height="960"></a><a href="img/06_terminy-duzy.jpg"><img src="img/06_terminy.jpg" alt="Profil – terminy i historia" loading="lazy" width="540" height="960"></a><a href="img/07_dieta-duzy.jpg"><img src="img/07_dieta.jpg" alt="Profil – dieta, fizjoterapia i notatki" loading="lazy" width="540" height="960"></a><a href="img/08_wyniki-duzy.jpg"><img src="img/08_wyniki.jpg" alt="Wykresy wyników" loading="lazy" width="540" height="960"></a><a href="img/09_leki-duzy.jpg"><img src="img/09_leki.jpg" alt="Leki i zapasy" loading="lazy" width="540" height="960"></a><a href="img/10_kalendarz-duzy.jpg"><img src="img/10_kalendarz.jpg" alt="Kalendarz" loading="lazy" width="540" height="960"></a><a href="img/11_przypomnienia-duzy.jpg"><img src="img/11_przypomnienia.jpg" alt="Przypomnienia" loading="lazy" width="540" height="960"></a><a href="img/12_import-duzy.jpg"><img src="img/12_import.jpg" alt="Import wyników" loading="lazy" width="540" height="960"></a><a href="img/13_opieka-dzis-duzy.jpg"><img src="img/13_opieka-dzis.jpg" alt="Opieka dziś i poziomy opiekuna" loading="lazy" width="540" height="960"></a><a href="img/14_wspolpraca-duzy.jpg"><img src="img/14_wspolpraca.jpg" alt="Współpraca i udostępnianie" loading="lazy" width="540" height="960"></a><a href="img/15_kopia-duzy.jpg"><img src="img/15_kopia.jpg" alt="Kopia zapasowa i prywatność" loading="lazy" width="540" height="960"></a><a href="img/16_badania-duzy.jpg"><img src="img/16_badania.jpg" alt="Częstotliwość badań" loading="lazy" width="540" height="960"></a></div>
-<p class="get"><a class="dl guide" href="podrecznik/">Podręcznik użytkownika</a><span>co można zrobić na każdym ekranie aplikacji</span></p>
-<h2>Co nowego</h2>
+
+<style>
+nav{position:sticky;top:0;z-index:20;backdrop-filter:blur(12px);background:light-dark(rgba(255,255,255,.82),rgba(15,21,32,.82));border-bottom:1px solid var(--line)}
+nav .in{display:flex;align-items:center;gap:18px;height:60px}
+nav .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;color:var(--ink);text-decoration:none;margin-inline-end:auto}
+nav .logo img{width:32px;height:32px;border-radius:50%}
+nav .links{display:flex;gap:18px;font-size:15px;font-weight:600}
+nav .links a{color:var(--mut);text-decoration:none}nav .links a:hover{color:var(--ink)}
+nav .btn{min-height:40px;font-size:15px;padding:0 18px;background:var(--teal);color:#fff}
+@media(max-width:760px){nav .links{display:none}}
+</style>
+<nav><div class="in"><a class="logo" href="#"><img src="ikona.png" alt="">KitkuApp</a>
+<div class="links"><a href="#funkcje">Funkcje</a><a href="#galeria">Zrzuty</a><a href="#nowe">Co nowego</a><a href="podrecznik/">Podręcznik</a><a href="#kontakt">Kontakt</a></div>
+<a class="btn" href="https://play.google.com/store/apps/details?id=pl.kitkuapp.app">Pobierz</a></div></nav>
+
+<style>
+.hero{position:relative;overflow:hidden;min-height:min(92vh,860px);display:flex;align-items:center}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center;padding-block:70px 90px;position:relative;z-index:2}
+.hero h1{font-size:clamp(46px,8vw,86px);font-weight:800}
+.hero .lead{font-size:clamp(20px,2.6vw,26px);color:#F1D3DC;margin:18px 0 26px;max-width:24ch;line-height:1.35}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero .cta .p{background:#fff;color:var(--navy)}.hero .cta .s{border:2px solid rgba(255,255,255,.45);color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.chips span{border:1.5px solid rgba(255,255,255,.3);background:rgba(255,255,255,.1);border-radius:999px;padding:6px 14px;font-size:15px;font-weight:600}
+.phones{position:relative;height:clamp(420px,52vw,600px)}
+.phones img{position:absolute;width:44%;border-radius:26px;box-shadow:0 30px 60px rgba(0,0,0,.45);aspect-ratio:9/16;object-fit:cover}
+.paw{position:absolute;opacity:.08;width:var(--s);z-index:1}
+@media(max-width:820px){.hero .in{grid-template-columns:1fr;padding-block:48px 40px}.phones{height:380px}}
+</style>
+<header class="hero dark">
+<svg class="paw" data-speed="-.25" style="--s:120px;left:4%;top:12%" viewBox="0 0 24 24"><path fill="#fff" d="M12 13c-2.8 0-5 2.4-5 4.4 0 1.5 1.2 2.1 2.6 2.1 1 0 1.6-.4 2.4-.4s1.4.4 2.4.4c1.4 0 2.6-.6 2.6-2.1 0-2-2.2-4.4-5-4.4zM6.5 12.5a2 2.4 0 1 0 0-.01zM9.5 8.5a2 2.6 0 1 0 0-.01zM14.5 8.5a2 2.6 0 1 0 0-.01zM17.5 12.5a2 2.4 0 1 0 0-.01z"/></svg>
+<svg class="paw" data-speed="-.45" style="--s:70px;left:44%;top:70%;transform:rotate(25deg)" viewBox="0 0 24 24"><path fill="#fff" d="M12 13c-2.8 0-5 2.4-5 4.4 0 1.5 1.2 2.1 2.6 2.1 1 0 1.6-.4 2.4-.4s1.4.4 2.4.4c1.4 0 2.6-.6 2.6-2.1 0-2-2.2-4.4-5-4.4zM6.5 12.5a2 2.4 0 1 0 0-.01zM9.5 8.5a2 2.6 0 1 0 0-.01zM14.5 8.5a2 2.6 0 1 0 0-.01zM17.5 12.5a2 2.4 0 1 0 0-.01z"/></svg>
+<svg class="paw" data-speed="-.15" style="--s:160px;right:2%;top:4%;transform:rotate(-20deg)" viewBox="0 0 24 24"><path fill="#fff" d="M12 13c-2.8 0-5 2.4-5 4.4 0 1.5 1.2 2.1 2.6 2.1 1 0 1.6-.4 2.4-.4s1.4.4 2.4.4c1.4 0 2.6-.6 2.6-2.1 0-2-2.2-4.4-5-4.4zM6.5 12.5a2 2.4 0 1 0 0-.01zM9.5 8.5a2 2.6 0 1 0 0-.01zM14.5 8.5a2 2.6 0 1 0 0-.01zM17.5 12.5a2 2.4 0 1 0 0-.01z"/></svg>
+<div class="in">
+<div><h1>KitkuApp</h1>
+<p class="lead">Zdrowie kotów i psów pod kontrolą – badania, przypomnienia i leki w jednym miejscu.</p>
+<div class="cta"><a class="btn p" href="https://play.google.com/store/apps/details?id=pl.kitkuapp.app">Pobierz z Google Play</a><a class="btn s" href="podrecznik/">Podręcznik</a></div>
+<div class="chips"><span>Za darmo</span><span>Bez reklam</span><span>Bez konta</span><span>Dane w telefonie</span></div></div>
+<div class="phones">
+<img data-speed=".08" src="img/02_zwierzaki.jpg" alt="Lista zwierzaków" style="left:0;top:12%;transform:rotate(-6deg)">
+<img data-speed="-.06" src="img/01_pulpit.jpg" alt="Pulpit" style="left:28%;top:0;z-index:2">
+<img data-speed=".14" src="img/08_wyniki.jpg" alt="Wykresy wyników" style="left:56%;top:14%;transform:rotate(6deg)">
+</div></div></header>
+
+<style>
+.feat{position:relative;overflow:hidden;padding-block:clamp(64px,10vw,120px)}
+.feat:nth-of-type(even){background:var(--card)}
+.feat .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,80px);align-items:center}
+.feat.r .txt{order:2}
+.feat .k{font-size:15px;font-weight:700;color:var(--rose);margin-bottom:10px}
+.feat p{color:var(--mut);margin:16px 0 0;max-width:52ch}
+.feat ul{margin:18px 0 0;padding:0;list-style:none;display:grid;gap:10px}
+.feat li{padding-inline-start:30px;position:relative}
+.feat li::before{content:"";position:absolute;left:0;top:.35em;width:18px;height:18px;border-radius:50%;background:var(--pink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12l4 4 8-8' fill='none' stroke='%23172040' stroke-width='3'/%3E%3C/svg%3E") center/12px no-repeat}
+.shot{position:relative;border-radius:30px;overflow:hidden;aspect-ratio:540/760;box-shadow:0 30px 70px rgba(10,30,50,.28);max-width:440px;justify-self:center;width:100%}
+.shot img{position:absolute;inset:-8% 0 auto;width:100%;height:116%;object-fit:cover;object-position:50% 100%}
+.blob{position:absolute;width:46vw;max-width:620px;aspect-ratio:1;border-radius:50%;filter:blur(60px);opacity:.28;z-index:0;pointer-events:none}
+.feat .in{position:relative;z-index:1}
+@media(max-width:820px){.feat .in{grid-template-columns:1fr}.feat.r .txt{order:0}.shot{max-width:360px}}
+</style>
+<main id="funkcje">
+<section class="feat"><div class="blob" data-speed=".3" style="background:var(--teal);right:-10%;top:10%"></div><div class="in">
+<div class="txt"><div class="k">Pulpit</div><h2>Najpierw to, co wymaga uwagi</h2>
+<p>Jeden ekran dla całego stada: stan każdego zwierzaka, zaległe badania, kończące się leki i kalendarz.</p>
+<ul><li>Kafelki zwierzaków z ich stanem</li><li>Przypomnienia jednorazowe i kalendarz wizyt, terminów i objawów</li><li>Kółka codziennej opieki: leki, dobrostan, obserwacja</li></ul></div>
+<div class="shot"><img data-speed="-.08" src="img/01_pulpit.jpg" alt="Pulpit z kartą zaległego badania"></div></div></section>
+
+<section class="feat r"><div class="blob" data-speed=".3" style="background:var(--rose);left:-12%;top:20%"></div><div class="in">
+<div class="txt"><div class="k">Import wyników</div><h2>Wyniki bez przepisywania</h2>
+<p>Wypisy, wyniki z laboratorium i opisy USG, RTG czy tomografii z plików PDF, skanów i zdjęć. Aplikacja odczytuje je w telefonie, bez wysyłania do internetu.</p>
+<ul><li>Automatyczny import nowych plików ze wskazanego folderu</li><li>Zalecenia z wypisów zamieniane w przypomnienia</li><li>Przed zapisem wszystko sprawdzisz i poprawisz</li></ul></div>
+<div class="shot"><img data-speed="-.08" src="img/12_import.jpg" alt="Import wyników"></div></div></section>
+
+<section class="feat"><div class="blob" data-speed=".3" style="background:var(--teal);right:-12%;top:0"></div><div class="in">
+<div class="txt"><div class="k">Stan zdrowia</div><h2>Wykresy z normami</h2>
+<p>Podsumowanie wyników poza normą i wykres każdego parametru – z zaznaczoną normą i pełną nazwą skrótu.</p>
+<ul><li>Szachownica badania moczu i rozmazy krwi</li><li>Opisy badań obrazowych w jednym miejscu</li><li>Przesunięcie palcem pokazuje ten sam parametr u kolejnego zwierzaka</li></ul></div>
+<div class="shot"><img data-speed="-.08" src="img/08_wyniki.jpg" alt="Wykres wyniku z normą"></div></div></section>
+
+<section class="feat r"><div class="blob" data-speed=".3" style="background:var(--rose);left:-10%;top:10%"></div><div class="in">
+<div class="txt"><div class="k">Pomiary domowe</div><h2>Kuweta, oddechy i ciśnienie jednym dotknięciem</h2>
+<p>Kał, mocz i pomiary zapisujesz jednym dotknięciem. Aplikacja liczy odstępy między wypróżnieniami, a pomiary pokazuje na wykresach obok wyników z lecznicy.</p>
+<ul><li>Kał w skali Purina i mocz, czas od ostatniego wypróżnienia</li><li>Oddechy, ciśnienie, tętno, temperatura, waga, ocena bólu</li><li>Objawy gastryczne i behawioralne, zdjęcia zmian skórnych</li></ul></div>
+<div class="shot"><img data-speed="-.08" src="img/04_kuweta.jpg" alt="Statystyki kuwety"></div></div></section>
+
+<section class="feat"><div class="blob" data-speed=".3" style="background:var(--teal);right:-10%;top:15%"></div><div class="in">
+<div class="txt"><div class="k">Leki i dobrostan</div><h2>Podania na czas, zapasy pod kontrolą</h2>
+<p>Pory podawania, powiadomienie przed każdą porą i ostrzeżenie, zanim lek się skończy.</p>
+<ul><li>„Najbliższe do podania” z odhaczaniem</li><li>Mycie zębów, wyczesywanie, zabawa i własne czynności</li><li>Terminy badań ustawiane osobno dla kotów i psów</li></ul></div>
+<div class="shot"><img data-speed="-.08" src="img/11_przypomnienia.jpg" alt="Przypomnienia o lekach i zapasach"></div></div></section>
+
+<section class="feat r"><div class="blob" data-speed=".3" style="background:var(--rose);left:-12%;top:5%"></div><div class="in">
+<div class="txt"><div class="k">Wspólna opieka i prywatność</div><h2>Twoje dane zostają u Ciebie</h2>
+<p>Bez kont i serwera. Kopia zapasowa trafia do jednego pliku, np. na Twoim Dysku Google.</p>
+<ul><li>Wspólne dane z innymi opiekunami przez folder na dysku</li><li>Zwierzak dla petsittera albo nowego domu: leki, diety albo pełna kartoteka</li><li>Kartoteka w PDF dla nowego lekarza</li></ul></div>
+<div class="shot"><img data-speed="-.08" src="img/15_kopia.jpg" alt="Kopia zapasowa"></div></div></section>
+</main>
+
+<style>
+.band{padding-block:clamp(64px,9vw,110px);position:relative;overflow:hidden}
+.band h2{margin-bottom:10px}
+.band .sub{color:var(--mut);margin:0 0 26px}
+.dark .sub{color:#F1D3DC}
+.shots{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px max(5vw,18px) 18px;margin:0 calc(-1*max(5vw,18px))}
+.shots a{flex:none;scroll-snap-align:start}
+.shots img{width:220px;height:auto;aspect-ratio:9/16;border-radius:18px;display:block;box-shadow:0 14px 30px rgba(0,0,0,.35)}
+.arrows{display:flex;gap:8px;margin-bottom:14px}
+.arrows button{width:44px;height:44px;border-radius:50%;border:1.5px solid rgba(255,255,255,.4);background:rgba(255,255,255,.1);color:#fff;font-size:20px;cursor:pointer}
+</style>
+<section class="band dark" id="galeria"><svg class="paw" data-speed="-.3" style="--s:180px;right:4%;top:6%" viewBox="0 0 24 24"><path fill="#fff" d="M12 13c-2.8 0-5 2.4-5 4.4 0 1.5 1.2 2.1 2.6 2.1 1 0 1.6-.4 2.4-.4s1.4.4 2.4.4c1.4 0 2.6-.6 2.6-2.1 0-2-2.2-4.4-5-4.4zM6.5 12.5a2 2.4 0 1 0 0-.01zM9.5 8.5a2 2.6 0 1 0 0-.01zM14.5 8.5a2 2.6 0 1 0 0-.01zM17.5 12.5a2 2.4 0 1 0 0-.01z"/></svg><div class="in" style="position:relative;z-index:2">
+<h2>Zobacz, jak to wygląda</h2><p class="sub">Zrzuty z aplikacji na fikcyjnych danych. Dotknij, żeby powiększyć.</p>
+<div class="arrows"><button type="button" id="prev" aria-label="Poprzednie">‹</button><button type="button" id="next" aria-label="Następne">›</button></div>
+<div class="shots"><a href="img/01_pulpit-duzy.jpg"><img src="img/01_pulpit.jpg" alt="Pulpit" loading="lazy" width="540" height="960"></a><a href="img/02_zwierzaki-duzy.jpg"><img src="img/02_zwierzaki.jpg" alt="Lista zwierzaków" loading="lazy" width="540" height="960"></a><a href="img/03_profil-duzy.jpg"><img src="img/03_profil.jpg" alt="Profil" loading="lazy" width="540" height="960"></a><a href="img/04_kuweta-duzy.jpg"><img src="img/04_kuweta.jpg" alt="Statystyki kuwety" loading="lazy" width="540" height="960"></a><a href="img/05_purina-duzy.jpg"><img src="img/05_purina.jpg" alt="Skala Purina" loading="lazy" width="540" height="960"></a><a href="img/06_terminy-duzy.jpg"><img src="img/06_terminy.jpg" alt="Terminy" loading="lazy" width="540" height="960"></a><a href="img/07_dieta-duzy.jpg"><img src="img/07_dieta.jpg" alt="Dieta" loading="lazy" width="540" height="960"></a><a href="img/08_wyniki-duzy.jpg"><img src="img/08_wyniki.jpg" alt="Wyniki" loading="lazy" width="540" height="960"></a><a href="img/09_leki-duzy.jpg"><img src="img/09_leki.jpg" alt="Leki" loading="lazy" width="540" height="960"></a><a href="img/10_kalendarz-duzy.jpg"><img src="img/10_kalendarz.jpg" alt="Kalendarz" loading="lazy" width="540" height="960"></a><a href="img/11_przypomnienia-duzy.jpg"><img src="img/11_przypomnienia.jpg" alt="Przypomnienia" loading="lazy" width="540" height="960"></a><a href="img/12_import-duzy.jpg"><img src="img/12_import.jpg" alt="Import" loading="lazy" width="540" height="960"></a><a href="img/13_opieka-dzis-duzy.jpg"><img src="img/13_opieka-dzis.jpg" alt="Opieka dziś" loading="lazy" width="540" height="960"></a><a href="img/14_wspolpraca-duzy.jpg"><img src="img/14_wspolpraca.jpg" alt="Współpraca" loading="lazy" width="540" height="960"></a><a href="img/15_kopia-duzy.jpg"><img src="img/15_kopia.jpg" alt="Kopia" loading="lazy" width="540" height="960"></a><a href="img/16_badania-duzy.jpg"><img src="img/16_badania.jpg" alt="Częstotliwość badań" loading="lazy" width="540" height="960"></a></div>
+</div></section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.box{background:var(--card);border-radius:26px;padding:clamp(22px,4vw,36px)}
+.box h2{font-size:clamp(26px,4vw,34px)}
+.ver h2{font-size:22px;margin:14px 0 4px}.ver h2 span{font-size:15px;font-weight:400;color:var(--mut);margin-left:8px}
+.ver ul{padding-left:20px;margin:6px 0 10px}
+.sup{background:linear-gradient(135deg,var(--rose),#123A52);color:#fff}
+.sup p{color:#fbe6ee}.sup .btn{background:#fff;color:var(--navy);margin-top:10px}
+@media(max-width:820px){.two{grid-template-columns:1fr}}
+</style>
+<section class="band" id="nowe"><div class="in two">
+<div class="box"><h2>Co nowego</h2>
 <!--NOWE--><section class="ver"><h2>0.84.0 <span>24.12.2026</span></h2><ul><li>Poprawki trybu grywalizacji.</li></ul></section><p><a href="zmiany/">Pełna historia zmian</a></p><!--/NOWE-->
-<p><a href="polityka-prywatnosci/">Polityka prywatności</a></p>
-<p>Aplikacja nie zastępuje porady lekarza weterynarii. Jej główny cel to pomoc właścicielom w pilnowaniu terminów badań i zebranie wszystkich wyników z różnych lecznic w jednym miejscu, na telefonie właściciela. Także po to, by pamiętać o wszystkim przy kolejnej wizycie u weterynarza. Powstała z myślą o moim stadzie, rozwijam ją po pracy. Jeśli pomogła Twoim kotom, postaw karmę moim (bo karma wraca) ;)</p>
-<p class="get"><a class="dl support" href="https://buycoffee.to/kitkuapp">Postaw kotkom karmę</a><span>wsparcie rozwoju aplikacji przez buycoffee.to</span></p>
-</main></body></html>
+</div>
+<div class="box sup"><h2>Postaw kotkom karmę</h2>
+<p>Powstała z myślą o moim stadzie, rozwijam ją po pracy. Jeśli pomogła Twoim kotom, postaw karmę moim (bo karma wraca) ;)</p>
+<a class="btn" href="https://buycoffee.to/kitkuapp">Wesprzyj przez buycoffee.to</a></div>
+</div></section>
+
+<style>
+.contact .in{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,6vw,70px);align-items:start;position:relative;z-index:2}
+form{display:grid;gap:14px}
+label{font-size:15px;font-weight:600;display:grid;gap:6px}
+input,textarea{font:inherit;font-size:16px;padding:13px 16px;border-radius:14px;border:1.5px solid rgba(255,255,255,.3);background:rgba(255,255,255,.1);color:#fff;min-height:50px}
+textarea{min-height:150px;resize:vertical}
+input:focus,textarea:focus{outline:3px solid var(--pink);outline-offset:1px}
+form .btn{background:#fff;color:var(--navy);border:0;cursor:pointer;justify-self:start}
+.hp{position:absolute;left:-9999px}
+#msg{min-height:1.4em;font-weight:600;color:var(--pink);margin:0}
+@media(max-width:820px){.contact .in{grid-template-columns:1fr}}
+</style>
+<section class="band dark contact" id="kontakt"><svg class="paw" data-speed="-.3" style="--s:150px;left:3%;bottom:6%;transform:rotate(15deg)" viewBox="0 0 24 24"><path fill="#fff" d="M12 13c-2.8 0-5 2.4-5 4.4 0 1.5 1.2 2.1 2.6 2.1 1 0 1.6-.4 2.4-.4s1.4.4 2.4.4c1.4 0 2.6-.6 2.6-2.1 0-2-2.2-4.4-5-4.4zM6.5 12.5a2 2.4 0 1 0 0-.01zM9.5 8.5a2 2.6 0 1 0 0-.01zM14.5 8.5a2 2.6 0 1 0 0-.01zM17.5 12.5a2 2.4 0 1 0 0-.01z"/></svg><div class="in">
+<div><h2>Masz pomysł albo uwagę?</h2><p class="sub" style="margin-top:14px">Uwagi użytkowników pomogły ulepszyć aplikację już <!--LICZNIK-->83<!--/LICZNIK--> razy. Napisz, chętnie sprawdzę, czy da się to wprowadzić.</p>
+<p class="sub">Możesz też napisać bezpośrednio: <a href="mailto:kitkuapp@gmail.com">kitkuapp@gmail.com</a></p></div>
+<form id="f" action="https://formsubmit.co/ajax/kitkuapp@gmail.com" method="POST">
+<label>Imię<input id="n" name="imie" autocomplete="name" required></label>
+<label>E-mail do odpowiedzi<input id="e" name="email" type="email" autocomplete="email" required></label>
+<label>Wiadomość<textarea id="t" name="wiadomosc" required></textarea></label>
+<input type="hidden" name="_subject" value="KitkuApp – wiadomość ze strony"><input type="hidden" name="_template" value="table"><input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="btn" type="submit">Wyślij wiadomość</button>
+<p id="msg" aria-live="polite"></p>
+</form></div></section>
+
+<style>
+footer{padding:34px 0 46px;color:var(--mut);font-size:15px;border-top:1px solid var(--line)}
+footer .in{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between}
+</style>
+<footer><div class="in"><span>Aplikacja nie zastępuje porady lekarza weterynarii. Pomaga pilnować terminów i zebrać wyniki z różnych lecznic w jednym miejscu.</span>
+<span><a href="polityka-prywatnosci/">Polityka prywatności</a> · <a href="podrecznik/">Podręcznik</a> · <a href="zmiany/">Historia zmian</a></span></div></footer>
+
+<script>
+{
+const els=[...document.querySelectorAll('[data-speed]')];
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let tick=false;
+const run=()=>{tick=false;const vh=innerHeight;for(const el of els){const r=el.parentElement.getBoundingClientRect();if(r.bottom<0||r.top>vh)continue;const d=(r.top+r.height/2-vh/2)*parseFloat(el.dataset.speed);const base=el.dataset.base??(el.dataset.base=getComputedStyle(el).transform==='none'?'':getComputedStyle(el).transform);el.style.transform=`translate3d(0,${d.toFixed(1)}px,0) ${base}`}};
+if(!still){addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(run)}},{passive:true});addEventListener('resize',run);run()}
+const sh=document.querySelector('.shots'),step=()=>sh.firstElementChild.offsetWidth+16;
+document.getElementById('prev').onclick=()=>sh.scrollBy({left:-step(),behavior:'smooth'});
+document.getElementById('next').onclick=()=>sh.scrollBy({left:step(),behavior:'smooth'});
+const f=document.getElementById('f'),msg=document.getElementById('msg');
+f.addEventListener('submit',async e=>{e.preventDefault();const b=f.querySelector('button');b.disabled=true;msg.textContent='Wysyłam…';
+try{const r=await fetch(f.action,{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)});const j=await r.json().catch(()=>({}));
+if(r.ok&&String(j.success)!=='false'){f.reset();msg.textContent='Dziękuję! Wiadomość wysłana.'}else throw 0}
+catch{msg.textContent='Nie udało się wysłać. Napisz bezpośrednio na kitkuapp@gmail.com.'}finally{b.disabled=false}});
+}
+</script>
+</body></html>

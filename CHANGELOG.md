@@ -1,7 +1,7 @@
 # Historia zmian KitkuApp
 
 ## 1.0.3 — 25.12.2026
-- Podsumowanie roku: na ostatniej karcie duża liczba minut, które szacunkowo zajęły czynności wpisywane w aplikacji. Z tą liczbą ostatnia karta też trafia do zapisywanych obrazków.
+- Podsumowanie roku: nowe statystyki.
 
 ## 1.0.2 — 25.12.2026
 - Podsumowanie roku: na ostatniej karcie zostaje jeden przycisk „Zapisz wszystkie karty”, umieszczony wyżej. Pojedynczą kartę nadal udostępnisz ikoną u góry.

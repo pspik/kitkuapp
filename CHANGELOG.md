@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 1.0.1 — 25.12.2026
+- Podsumowanie roku: karty współpracy nazywają się teraz „Wspólna opieka” i „Więcej statystyk”. Seria wspólnych dni i najlepszy dzień przeszły na kartę „Wspólna opieka”, więc druga karta mieści się w całości na ekranie.
+
 ## 1.0.0 — 25.12.2026 (poprawka po opinii od użytkownika)
 - Pierwsza publiczna wersja – KitkuApp jest już w Google Play.
 - Leki: jeśli dziś minęła wcześniejsza pora z czymś nieodhaczonym, nad „Najbliższe do podania” pojawia się pasek „Pominięte do weryfikacji”. Po rozwinięciu pokazuje listę od początku dnia – możesz odhaczyć pozycje po kolei albo wszystkie naraz, a jeśli coś faktycznie nie zostało podane, ukryć pasek do końca dnia.

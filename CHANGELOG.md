@@ -1,5 +1,13 @@
 # Historia zmian KitkuApp
 
+## 1.2.0 — 26.12.2026 (poprawka po opinii od użytkownika)
+- Tryb współpracy: podczas sprawdzania plików opiekunów na Pulpicie i w Lekach widać pasek „Sprawdzam zmiany od opiekunów…”, a lista „Najbliższe do podania” jest lekko wyszarzona.
+- Po scaleniu pasek pokazuje, kto i co zmienił. Gdy pliku nie udało się odczytać, jest przycisk „Ponów”.
+- Szybsza synchronizacja: pliki opiekunów bez zmian nie są pobierane ponownie.
+- Zmiany od opiekunów sprawdzane są też w tle, mniej więcej co godzinę.
+- Twój plik zapisuje się od razu po wyjściu z aplikacji.
+- W ustawieniach współpracy widać, ile trwało pobieranie i scalanie.
+
 ## 1.1.0 — 26.12.2026
 - Dobrostan: czynności domowe wspólne dla całego domu – wymiana wody, mycie misek, czyszczenie kuwet, wymiana żwirku, pranie legowisk, filtr fontanny albo własne. Dodasz je przyciskiem „+ Dom”, mają pory i przypomnienia jak inne czynności, a w „Najbliższe do podania” pokazują się w wierszu „Dom”.
 - Czynności domowe nie wpływają na kółka opieki zwierzaków, ale dają punkty opiekuna.

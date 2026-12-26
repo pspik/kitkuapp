@@ -787,39 +787,39 @@
   "slug": "dane",
   "title": "Ustawienia – kopia, współpraca, aplikacja",
   "intro": "Pozostałe karty Ustawień: Kopia (zapasowa), Współpraca oraz Aplikacja (wygląd, tryb grywalizacji i informacje).",
-  "h": 1539,
+  "h": 1553,
   "taps": {
    "1": [
     8.46,
-    14.1
+    13.97
    ],
    "2": [
     8.46,
-    17.09
+    16.93
    ],
    "3": [
     8.46,
-    25.6
+    25.37
    ],
    "4": [
     5.13,
-    33.66
+    33.35
    ],
    "7": [
     5.13,
-    57.76
+    58.15
    ],
    "5": [
     82.31,
-    72.81
+    73.05
    ],
    "8": [
     82.31,
-    78.07
+    78.27
    ],
    "6": [
     34.5,
-    86.09
+    86.22
    ]
   },
   "steps": [
@@ -837,7 +837,7 @@
    ],
    [
     4,
-    "<b>Tryb współpracy</b> – wspólne dane z innymi opiekunami. Każda osoba ma własny plik w tym samym folderze na dysku: aplikacja zapisuje do „Twojego pliku” tylko Twoje zmiany, a pliki pozostałych opiekunów tylko czyta (przy otwarciu, przy powrocie do aplikacji, co 15 minut i po „Odśwież teraz”). Gdy ten sam wpis zmienią dwie osoby, zostaje nowsza wersja; usunięcia też przechodzą. Nowy opiekun zaczyna od pustej aplikacji i dodaje Twój plik. W trybie współpracy przywracanie kopii i usuwanie wszystkich danych są wyłączone."
+    "<b>Tryb współpracy</b> – wspólne dane z innymi opiekunami. Każda osoba ma własny plik w tym samym folderze na dysku: aplikacja zapisuje do „Twojego pliku” tylko Twoje zmiany, a pliki pozostałych opiekunów tylko czyta (przy otwarciu, przy powrocie do aplikacji, co 15 minut, w tle mniej więcej co godzinę i po „Odśwież teraz”; plik bez zmian nie jest pobierany ponownie). W trakcie sprawdzania na Pulpicie i w Lekach widać pasek „Sprawdzam zmiany od opiekunów…”, a po scaleniu – kto i co zmienił. Gdy ten sam wpis zmienią dwie osoby, zostaje nowsza wersja; usunięcia też przechodzą. Nowy opiekun zaczyna od pustej aplikacji i dodaje Twój plik. W trybie współpracy przywracanie kopii i usuwanie wszystkich danych są wyłączone."
    ],
    [
     7,

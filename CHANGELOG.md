@@ -1,5 +1,10 @@
 # Historia zmian KitkuApp
 
+## 1.1.0 — 26.12.2026
+- Dobrostan: czynności domowe wspólne dla całego domu – wymiana wody, mycie misek, czyszczenie kuwet, wymiana żwirku, pranie legowisk, filtr fontanny albo własne. Dodasz je przyciskiem „+ Dom”, mają pory i przypomnienia jak inne czynności, a w „Najbliższe do podania” pokazują się w wierszu „Dom”.
+- Czynności domowe nie wpływają na kółka opieki zwierzaków, ale dają punkty opiekuna.
+- Nowa odznaka.
+
 ## 1.0.4 — 26.12.2026
 - Podsumowanie roku: karta z liczbami roku mieści się na ekranie także po dojściu dni z pełnymi kółkami.
 

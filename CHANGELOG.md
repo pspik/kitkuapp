@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 1.2.1 — 26.12.2026 (poprawka po opinii od użytkownika)
+- Pulpit: po zniknięciu paska synchronizacji nie zostaje pusta przestrzeń.
+
 ## 1.2.0 — 26.12.2026 (poprawka po opinii od użytkownika)
 - Tryb współpracy: podczas sprawdzania plików opiekunów na Pulpicie i w Lekach widać pasek „Sprawdzam zmiany od opiekunów…”, a lista „Najbliższe do podania” jest lekko wyszarzona.
 - Po scaleniu pasek pokazuje, kto i co zmienił. Gdy pliku nie udało się odczytać, jest przycisk „Ponów”.

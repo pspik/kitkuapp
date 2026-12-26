@@ -1,5 +1,9 @@
 # Historia zmian KitkuApp
 
+## 1.2.2 — 27.12.2026 (poprawka po opinii od użytkownika)
+- Informacja o nowych zmianach od opiekunów zostaje na Pulpicie i w Lekach do przejścia na inną kartę albo zamknięcia (wcześniej znikała po kilku sekundach).
+- Zmiany z kilku synchronizacji w tle są zebrane w jednej informacji.
+
 ## 1.2.1 — 26.12.2026 (poprawka po opinii od użytkownika)
 - Pulpit: po zniknięciu paska synchronizacji nie zostaje pusta przestrzeń.
 

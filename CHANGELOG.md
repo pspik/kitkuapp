@@ -1,5 +1,10 @@
 # Historia zmian KitkuApp
 
+## 1.2.3 — 27.12.2026 (na prośbę użytkownika)
+- Wyniki: gdy norma parametru zmieniała się w czasie, przy każdym wyniku pod wykresem widać normę z danego badania.
+- Badania obrazowe (USG, RTG, tomografia, echo serca): cały opis badania razem z wnioskami w jednym polu „Opis”, także przy edycji wpisu.
+- Lista badań obrazowych jest krótsza – bez fragmentów opisu.
+
 ## 1.2.2 — 27.12.2026 (poprawka po opinii od użytkownika)
 - Informacja o nowych zmianach od opiekunów zostaje na Pulpicie i w Lekach do przejścia na inną kartę albo zamknięcia (wcześniej znikała po kilku sekundach).
 - Zmiany z kilku synchronizacji w tle są zebrane w jednej informacji.

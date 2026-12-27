@@ -1,5 +1,15 @@
 # Historia zmian KitkuApp
 
+## 1.3.0 — 27.12.2026 (na prośbę użytkownika)
+- Wyniki: wyszukiwarka parametrów od razu na górze, a pod nią skróty – wszystkie parametry, szachownica moczu, badania obrazowe, rozmazy krwi i ostatnio oglądany parametr.
+- Nowa karta „Ostatnie badanie”: data, liczba parametrów i ile jest poza normą – dotknięcie otwiera wpis z wynikami.
+- Parametry poza normą i przypięte pokazują ostatnią wartość, datę i krótki wykres.
+- Nad wykresem pasek do przełączania parametrów poza normą i przypiętych bez wracania do listy.
+- Zakres wykresu: 6 miesięcy, rok albo wszystko. Domyślnie ostatni rok.
+- Dotknięcie punktu na wykresie pokazuje dymek z wynikiem, datą i normą oraz „Przejdź do badania”.
+- Pod wykresem 5 ostatnich wyników, „Pokaż wszystkie” rozwija listę.
+- Po powrocie z wpisu Wyniki wracają w to samo miejsce.
+
 ## 1.2.3 — 27.12.2026 (na prośbę użytkownika)
 - Wyniki: gdy norma parametru zmieniała się w czasie, przy każdym wyniku pod wykresem widać normę z danego badania.
 - Badania obrazowe (USG, RTG, tomografia, echo serca): cały opis badania razem z wnioskami w jednym polu „Opis”, także przy edycji wpisu.

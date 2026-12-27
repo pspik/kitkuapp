@@ -169,67 +169,67 @@
   "slug": "profil",
   "title": "Profil zwierzaka",
   "intro": "Najważniejsze informacje o zdrowiu jednego zwierzaka.",
-  "h": 2637,
+  "h": 2584,
   "taps": {
    "1": [
     93.05,
-    1.86
+    1.9
    ],
    "14": [
     5.13,
-    9.37
+    9.56
    ],
    "17": [
     5.13,
-    11.87
+    12.11
    ],
    "12": [
     5.13,
-    15.85
+    16.18
    ],
    "13": [
     8.46,
-    19.64
+    20.05
    ],
    "2": [
     5.13,
-    31.55
+    30.15
    ],
    "3": [
     5.13,
-    38.83
+    37.58
    ],
    "9": [
     84.05,
-    42.89
+    41.72
    ],
    "11": [
     5.13,
-    56.28
+    55.38
    ],
    "10": [
     6.15,
-    67.92
+    67.26
    ],
    "16": [
     5.13,
-    70.57
+    69.97
    ],
    "4": [
     85.73,
-    80.05
+    79.64
    ],
    "6": [
     6.15,
-    85.21
+    84.91
    ],
    "7": [
     75.28,
-    86.73
+    86.46
    ],
    "15": [
     5.13,
-    95.71
+    95.63
    ]
   },
   "steps": [
@@ -255,7 +255,7 @@
    ],
    [
     12,
-    "<b>Pomiary domowe</b> (domyślnie zwinięta – dotknij nagłówka): „+ Kał” otwiera krótki formularz (godzina ustawiona na teraz, konsystencja w skali Purina 1–7 z krótkim opisem każdego typu – ideał to 2, norma 2–3, a 6–7 to biegunka i zapisze się też w objawach gastrycznych; krew/śluz); „+ Mocz” dolicza kolejne oddanie moczu w danym dniu, z opcją Cofnij. Przyciski pomiarów (oddechy, ciśnienie, tętno, temperatura ciała, waga, ocena bólu) otwierają okno z datą i wartością; FCEAI/CCECAI – także formularz opiekuna. FIBDAI (kot) i CIBDAI (pies) to formularze bez wyników badań: 6 pytań po 0–3 pkt (aktywność, apetyt, wymioty, konsystencja i częstość kału, utrata masy), z podpowiedziami z wpisów kału, wymiotów i wagi. Wymioty i biegunkę zapisujesz w Objawach gastrycznych. Sekcje profilu (poza „Do zrobienia” i „Terminami badań”) zwijasz strzałką ▾/▸ przy nagłówku; aplikacja pamięta to osobno dla każdego zwierzaka. Pod objaśnieniem kropek są <b>Zdjęcia zmian</b>: „Galeria” pokazuje zdjęcia skóry, rany lub innej zmiany na osi czasu, a w dniach z oceną świądu także jej wynik. Zdjęcia dodasz z galerii telefonu (data zdjęcia przypisze je do dnia) albo aparatem w aplikacji, który nakłada półprzezroczysty cień poprzedniego zdjęcia – łatwiej zrobić takie samo ujęcie. O dostęp do aparatu aplikacja pyta przy pierwszym „Zrób zdjęcie”. Zdjęcia z aparatu trafiają też do galerii telefonu (album „KitkuApp – zdjęcia zmian”). Zdjęcia można przypisać do miejsca (np. łapa przednia) i porównać dwa dni obok siebie albo suwakiem. Nie trafiają do kopii zapasowej ani do współpracy."
+    "<b>Pomiary domowe</b> (domyślnie zwinięta – dotknij nagłówka): „+ Kał” otwiera krótki formularz (godzina ustawiona na teraz, konsystencja w skali Purina 1–7 z krótkim opisem każdego typu – ideał to 2, norma 2–3, a 6–7 to biegunka i zapisze się też w objawach gastrycznych; krew/śluz); „+ Mocz” dolicza kolejne oddanie moczu w danym dniu, z opcją Cofnij. Przyciski pomiarów (oddechy, ciśnienie, tętno, temperatura ciała, waga, ocena bólu) otwierają okno z datą i wartością; FCEAI/CCECAI – także formularz opiekuna. FIBDAI (kot) i CIBDAI (pies) to formularze bez wyników badań: 6 pytań po 0–3 pkt (aktywność, apetyt, wymioty, konsystencja i częstość kału, utrata masy), z podpowiedziami z wpisów kału, wymiotów i wagi. Wymioty i biegunkę zapisujesz w Objawach gastrycznych. Sekcje profilu (poza „Do zrobienia” i „Terminami badań”) zwijasz strzałką ▾/▸ przy nagłówku; aplikacja pamięta to osobno dla każdego zwierzaka. Ostatni przycisk siatki, <b>Zdjęcia zmian</b>, otwiera galerię: zdjęcia skóry, rany lub innej zmiany na osi czasu, a w dniach z oceną świądu także jej wynik. Zdjęcia dodasz z galerii telefonu (data zdjęcia przypisze je do dnia) albo aparatem w aplikacji, który nakłada półprzezroczysty cień poprzedniego zdjęcia – łatwiej zrobić takie samo ujęcie. O dostęp do aparatu aplikacja pyta przy pierwszym „Zrób zdjęcie”. Zdjęcia z aparatu trafiają też do galerii telefonu (album „KitkuApp – zdjęcia zmian”). Zdjęcia można przypisać do miejsca (np. łapa przednia) i porównać dwa dni obok siebie albo suwakiem. Nie trafiają do kopii zapasowej ani do współpracy."
    ],
    [
     13,

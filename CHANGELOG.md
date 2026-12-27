@@ -1,5 +1,11 @@
 # Historia zmian KitkuApp
 
+## 1.4.0 — 27.12.2026 (na prośbę użytkownika)
+- Badania opisowe (USG, RTG, tomografia, echo serca): zamiast pola „Wynik OK” wybór „Wynik prawidłowy? Tak / Nie”.
+- Po wybraniu „Nie” można wpisać nieprawidłowości – pokażą się w Stanie zdrowia, w szczegółach wpisu i na liście badań obrazowych.
+- Lista badań obrazowych pokazuje „✓ Wynik prawidłowy” albo wpisane nieprawidłowości.
+- Wyniki: „Ostatnie badanie” pokazuje tylko wyniki laboratoryjne – bez pomiarów domowych i objawów.
+
 ## 1.3.2 — 27.12.2026 (na prośbę użytkownika)
 - Pomiary domowe: „Zdjęcia zmian” to teraz przycisk w siatce pomiarów, a wyjaśnienie jest w oknie galerii.
 

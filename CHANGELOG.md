@@ -1,5 +1,9 @@
 # Historia zmian KitkuApp
 
+## 1.3.1 — 27.12.2026 (poprawka po opinii od użytkownika)
+- Tryb współpracy: odhaczenie przyciskiem w powiadomieniu od razu trafia do Twojego pliku (wcześniej czekało do otwarcia aplikacji).
+- Pliki opiekunów są czytane przy każdym sprawdzeniu, a pół minuty po otwarciu aplikacji jeszcze raz – Dysk Google bywa, że najpierw podaje starszą kopię.
+
 ## 1.3.0 — 27.12.2026 (na prośbę użytkownika)
 - Wyniki: wyszukiwarka parametrów od razu na górze, a pod nią skróty – wszystkie parametry, szachownica moczu, badania obrazowe, rozmazy krwi i ostatnio oglądany parametr.
 - Nowa karta „Ostatnie badanie”: data, liczba parametrów i ile jest poza normą – dotknięcie otwiera wpis z wynikami.

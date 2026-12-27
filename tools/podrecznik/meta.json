@@ -853,7 +853,7 @@
    ],
    [
     4,
-    "<b>Tryb współpracy</b> – wspólne dane z innymi opiekunami. Każda osoba ma własny plik w tym samym folderze na dysku: aplikacja zapisuje do „Twojego pliku” tylko Twoje zmiany, a pliki pozostałych opiekunów tylko czyta (przy otwarciu, przy powrocie do aplikacji, co 15 minut, w tle mniej więcej co godzinę i po „Odśwież teraz”; plik bez zmian nie jest pobierany ponownie). W trakcie sprawdzania na Pulpicie i w Lekach widać pasek „Sprawdzam zmiany od opiekunów…”, a po scaleniu – kto i co zmienił. Gdy ten sam wpis zmienią dwie osoby, zostaje nowsza wersja; usunięcia też przechodzą. Nowy opiekun zaczyna od pustej aplikacji i dodaje Twój plik. W trybie współpracy przywracanie kopii i usuwanie wszystkich danych są wyłączone."
+    "<b>Tryb współpracy</b> – wspólne dane z innymi opiekunami. Każda osoba ma własny plik w tym samym folderze na dysku: aplikacja zapisuje do „Twojego pliku” tylko Twoje zmiany, a pliki pozostałych opiekunów tylko czyta (przy otwarciu, przy powrocie do aplikacji, co 15 minut, w tle mniej więcej co godzinę i po „Odśwież teraz”; zaraz po otwarciu aplikacji pliki są sprawdzane drugi raz po pół minucie). Odhaczenie przyciskiem w powiadomieniu od razu trafia do Twojego pliku. W trakcie sprawdzania na Pulpicie i w Lekach widać pasek „Sprawdzam zmiany od opiekunów…”, a po scaleniu – kto i co zmienił. Gdy ten sam wpis zmienią dwie osoby, zostaje nowsza wersja; usunięcia też przechodzą. Nowy opiekun zaczyna od pustej aplikacji i dodaje Twój plik. W trybie współpracy przywracanie kopii i usuwanie wszystkich danych są wyłączone."
    ],
    [
     7,

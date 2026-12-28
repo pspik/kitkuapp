@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 1.4.3 — 28.12.2026 (poprawka po opinii od użytkownika)
+- Szczegóły wpisu: błędnie odczytaną grupę wyników można usunąć w całości – dotknij nazwy grupy, potem „Usuń całą grupę”.
+
 ## 1.4.2 — 28.12.2026 (na prośbę użytkownika)
 - Poprawione objaśnienia w aplikacji: nieaktualne opisy po ostatnich zmianach (zdjęcie zwierzaka, Wyniki, przycisk „Podane, zamknij”, współpraca, przypomnienia jednorazowe).
 - Statystyki kuwety: poprawiona norma w skali Purina (2–3) i opis biegunki (typ 6–7).

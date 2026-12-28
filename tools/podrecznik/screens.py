@@ -235,7 +235,7 @@ S.append(("wpis", "Szczegóły wpisu", "Pełny opis wizyty lub badania: wyniki z
  (1, "Ołówek: <b>edycja wpisu</b> (data, tytuł, opis, waga) albo usunięcie."),
  (2, "Przełącznik pokazuje <b>tylko wyniki poza normą</b> – przydatne przy długich panelach."),
  (3, "Dotknij wyniku liczbowego, aby otworzyć jego <b>wykres</b> w czasie (np. ze Stanu zdrowia → badanie → kreatynina). Ołówek przy wyniku – <b>poprawa</b> wartości, jednostki, normy."),
- (4, "<b>+ Brakujący wynik</b> – gdy import pominął jakiś parametr."),
+ (4, "<b>+ Brakujący wynik</b> – gdy import pominął jakiś parametr. Dotknięcie nazwy grupy wyników pozwala zmienić jej nazwę i kategorię albo usunąć całą grupę (np. błędnie odczytaną przy imporcie)."),
  (5, "Przypomnienia wykryte w zaleceniach (np. „kontrola za 3 miesiące”). <b>Zmień</b> prowadzi do ich edycji."),
 ]))
 

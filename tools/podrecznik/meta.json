@@ -453,7 +453,7 @@
    ],
    [
     4,
-    "<b>+ Brakujący wynik</b> – gdy import pominął jakiś parametr."
+    "<b>+ Brakujący wynik</b> – gdy import pominął jakiś parametr. Dotknięcie nazwy grupy wyników pozwala zmienić jej nazwę i kategorię albo usunąć całą grupę (np. błędnie odczytaną przy imporcie)."
    ],
    [
     5,

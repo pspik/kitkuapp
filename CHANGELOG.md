@@ -1,5 +1,10 @@
 # Historia zmian KitkuApp
 
+## 1.5.0 — 28.12.2026 (na prośbę użytkownika)
+- Najbliższe do podania: przycisk „Przesuń pominięte na później” przy minionej porze z czymś niezrobionym. Reszta trafia do „Pominięte do weryfikacji”, a karta od razu pokazuje kolejną porę.
+- Wyniki z zagranicy: rozpoznawanie angielskich nazw badanych parametrów.
+- Import PDF: wstępne odczytywanie angielskich raportów laboratorium IDEXX (wersja testowa – sprawdź wartości przed zapisaniem).
+
 ## 1.4.4 — 28.12.2026 (poprawka po opinii od użytkownika)
 - Tryb współpracy: już scalone zmiany opiekuna nie wracają jako „Nowe zmiany” przy każdym sprawdzeniu.
 - Gdy u opiekunów nic się nie zmieniło, na chwilę pojawia się „Brak nowych zmian od opiekunów” z czasem ostatniej zmiany w ich plikach.

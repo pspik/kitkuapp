@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 1.6.0 — 28.12.2026
+- Historia: wizyty, badania i rozmowy telefoniczne z jednego dnia w jednej karcie (np. wyniki krwi, karta wizyty i opis USG z osobnych plików). „Pokaż wpisy” rozwija listę wpisów dnia.
+
 ## 1.5.6 — 28.12.2026 (poprawka po opinii od użytkownika)
 - Wyniki: histopatologia i cytologia na liście badań obrazowych (teraz „Badania obrazowe i histopatologia”), z rodzajem badania z tytułu.
 

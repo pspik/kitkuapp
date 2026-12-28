@@ -263,7 +263,7 @@
    ],
    [
     2,
-    "<b>Stan zdrowia</b> tworzy się sam z najnowszego wyniku każdego badania: wyniki poza normą w podziale na „powyżej normy” i „poniżej normy”, każdy w osobnym wierszu z wartością i normą, na zielono badania w normie. Zalecenia typu „kontrola za 12 miesięcy” nie są liczone jako problem. Opis USG, echa serca (i innych badań opisowych) oceniasz przy imporcie lub w edycji wpisu: „Wynik prawidłowy? Tak” – badanie jest w normie; „Nie” – w Stanie zdrowia pokazują się wpisane przez Ciebie nieprawidłowości; bez wyboru aplikacja sama szuka nieprawidłowości we wnioskach. Dotknij pozycji, aby otworzyć badanie."
+    "<b>Stan zdrowia</b> tworzy się sam z najnowszego wyniku każdego badania: wyniki poza normą w podziale na „powyżej normy” i „poniżej normy”, każdy w osobnym wierszu z wartością i normą, na zielono badania w normie. Zalecenia typu „kontrola za 12 miesięcy” nie są liczone jako problem. Opis USG, echa serca (i innych badań opisowych) oceniasz przy imporcie lub w edycji wpisu: „Wynik prawidłowy? Tak” – badanie jest w normie; „Nie” – w Stanie zdrowia pokazują się wpisane przez Ciebie nieprawidłowości; bez wyboru aplikacja sama szuka nieprawidłowości we wnioskach. Pole „Notatki” pod oceną jest zawsze dostępne. Dotknij pozycji, aby otworzyć badanie."
    ],
    [
     3,
@@ -741,7 +741,7 @@
    ],
    [
     9,
-    "<b>Skróty</b>: wszystkie parametry, szachownica moczu, badania obrazowe, rozmazy krwi (gdy są) i ostatnio oglądany parametr. <b>Badania obrazowe</b> – USG, RTG, tomografia i echo serca od najnowszych, pogrupowane latami – przy każdym „✓ Wynik prawidłowy” albo wpisane nieprawidłowości. Dotknięcie otwiera wpis z całym opisem badania w jednym polu „Opis”. Pomiary nerek z opisów USG nie tworzą wykresów."
+    "<b>Skróty</b>: wszystkie parametry, szachownica moczu, badania obrazowe, rozmazy krwi (gdy są) i ostatnio oglądany parametr. <b>Badania obrazowe</b> – USG, RTG, tomografia i echo serca od najnowszych, pogrupowane latami – z rodzajem z tytułu (np. „USG tarczycy”), przy każdym „✓ Wynik prawidłowy” albo wpisane nieprawidłowości oraz Twoje notatki. Dotknięcie otwiera wpis z całym opisem badania w jednym polu „Opis”. Przesunięcie w bok (albo „‹ Nowsze” / „Starsze ›”) otwiera sąsiednie badanie. Pomiary nerek z opisów USG nie tworzą wykresów."
    ],
    [
     10,

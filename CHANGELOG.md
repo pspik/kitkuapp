@@ -1,5 +1,12 @@
 # Historia zmian KitkuApp
 
+## 1.5.1 — 28.12.2026 (poprawka po opinii od użytkownika)
+- Edycja wpisu: kartę wizyty z badaniem bez wyników (np. biochemia w osobnym PDF z laboratorium) można zapisać bez dopisywania wyników.
+- Edycja wpisu: pola „Placówka” i „Lekarz” są zawsze dostępne.
+- Badania opisowe (USG, RTG, echo serca): pole „Notatki” jest zawsze dostępne, niezależnie od oceny „Wynik prawidłowy?”.
+- Nowa wizyta z USG: wybór okolicy (jamy brzusznej, tarczycy, pęcherza moczowego, inne). Termin „USG jamy brzusznej” zalicza tylko USG jamy brzusznej albo bez podanej okolicy.
+- Badania obrazowe: na liście rodzaj badania z tytułu (np. „USG tarczycy”), a w szczegółach przesunięcie w bok otwiera poprzednie albo następne badanie.
+
 ## 1.5.0 — 28.12.2026 (na prośbę użytkownika)
 - Najbliższe do podania: przycisk „Przesuń pominięte na później” przy minionej porze z czymś niezrobionym. Reszta trafia do „Pominięte do weryfikacji”, a karta od razu pokazuje kolejną porę.
 - Wyniki z zagranicy: rozpoznawanie angielskich nazw badanych parametrów.

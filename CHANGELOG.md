@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 1.5.6 — 28.12.2026 (poprawka po opinii od użytkownika)
+- Wyniki: histopatologia i cytologia na liście badań obrazowych (teraz „Badania obrazowe i histopatologia”), z rodzajem badania z tytułu.
+
 ## 1.5.5 — 28.12.2026
 - Podsumowanie roku: poprawka liczenia dni.
 

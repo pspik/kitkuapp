@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 1.4.1 — 28.12.2026 (na prośbę użytkownika)
+- Powitanie: poprawione teksty, m.in. o kółkach opieki i wyłączaniu trybu grywalizacji.
+
 ## 1.4.0 — 27.12.2026 (na prośbę użytkownika)
 - Badania opisowe (USG, RTG, tomografia, echo serca): zamiast pola „Wynik OK” wybór „Wynik prawidłowy? Tak / Nie”.
 - Po wybraniu „Nie” można wpisać nieprawidłowości – pokażą się w Stanie zdrowia, w szczegółach wpisu i na liście badań obrazowych.

@@ -1,5 +1,9 @@
 # Historia zmian KitkuApp
 
+## 1.5.3 — 28.12.2026 (poprawka po opinii od użytkownika)
+- Import historii wizyt z kilkoma wpisami jednego dnia (np. USG i wyniki z laboratorium albo wynik i rozmowa telefoniczna): kolejne wpisy z tego dnia nie są już pomijane jako duplikaty.
+- Import historii wizyt: wyniki histopatologii i cytologii zapisywane jako opis badania (przedmiot badania, rozpoznanie, komentarz) w kategorii „Histopatologia”.
+
 ## 1.5.2 — 28.12.2026 (poprawka po opinii od użytkownika)
 - Nowa wizyta z USG: można wybrać kilka okolic naraz (np. jamę brzuszną i tarczycę).
 

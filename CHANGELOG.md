@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 1.5.5 — 28.12.2026
+- Podsumowanie roku: poprawka liczenia dni.
+
 ## 1.5.4 — 28.12.2026
 - Podsumowanie roku: poprawki w liczbach.
 

@@ -4,6 +4,7 @@
 <title>KitkuApp – zdrowie kota i psa</title>
 <meta name="description" content="Darmowa aplikacja na Androida do prowadzenia historii zdrowia kotów i psów. Bez reklam, dane zostają w telefonie.">
 <link rel="icon" href="ikona.png">
+<link rel="alternate" hreflang="pl" href="https://pspik.github.io/kitkuapp/"><link rel="alternate" hreflang="en" href="https://pspik.github.io/kitkuapp/en/"><link rel="alternate" hreflang="x-default" href="https://pspik.github.io/kitkuapp/">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0F1520);--ink:light-dark(#16201c,#e7eeeb);--mut:light-dark(#56606a,#a3adbb);--card:light-dark(#f3f6f7,#18202e);--line:light-dark(#dfe3ea,#263042);--acc:light-dark(#0B5A64,#E0AFC0);--teal:#0B5A64;--navy:#172040;--pink:#E0AFC0;--rose:#C27B98}
@@ -31,9 +32,16 @@ nav .links{display:flex;gap:18px;font-size:15px;font-weight:600}
 nav .links a{color:var(--mut);text-decoration:none}nav .links a:hover{color:var(--ink)}
 nav .btn{min-height:40px;font-size:15px;padding:0 18px;background:var(--teal);color:#fff}
 @media(max-width:760px){nav .links{display:none}}
+.lang{white-space:nowrap;font-size:15px;font-weight:700;color:var(--mut);text-decoration:none;border:1.5px solid var(--line);border-radius:999px;padding:5px 12px}
+.lang b{color:var(--ink)}
+#enbar{display:none;background:var(--navy);color:#fff;font-size:15px}
+#enbar .in{display:flex;align-items:center;gap:14px;min-height:48px;flex-wrap:wrap;padding-block:6px}
+#enbar a{color:var(--pink);font-weight:700}#enbar button{margin-inline-start:auto;background:none;border:0;color:#fff;font-size:22px;cursor:pointer;width:40px;height:40px}
 </style>
+<div id="enbar" lang="en"><div class="in"><span>This page is in Polish. <a href="en/" hreflang="en">English version ›</a></span><button type="button" aria-label="Close">×</button></div></div>
 <nav><div class="in"><a class="logo" href="#"><img src="ikona.png" alt="">KitkuApp</a>
 <div class="links"><a href="#funkcje">Funkcje</a><a href="#galeria">Zrzuty</a><a href="#nowe">Co nowego</a><a href="podrecznik/">Podręcznik</a><a href="#kontakt">Kontakt</a></div>
+<a class="lang" href="en/" hreflang="en" title="English version">PL · <b lang="en">EN</b></a>
 <a class="btn" href="https://play.google.com/store/apps/details?id=pl.kitkuapp.app">Pobierz</a></div></nav>
 
 <style>
@@ -187,6 +195,12 @@ footer .in{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-betwe
 <span><a href="polityka-prywatnosci/">Polityka prywatności</a> · <a href="podrecznik/">Podręcznik</a> · <a href="zmiany/">Historia zmian</a></span></div></footer>
 
 <script>
+{
+// pasek „English version” dla przeglądarek nie po polsku (bez przekierowania); zamknięcie zapamiętane, jeśli się da
+const bar=document.getElementById('enbar');let seen=false;try{seen=localStorage.getItem('enbar')==='1'}catch(e){}
+if(!seen&&!(navigator.languages||[navigator.language||'']).some(l=>/^pl/i.test(l))){bar.style.display='block'}
+bar.querySelector('button').onclick=()=>{bar.style.display='none';try{localStorage.setItem('enbar','1')}catch(e){}};
+}
 {
 const els=[...document.querySelectorAll('[data-speed]')];
 const still=matchMedia('(prefers-reduced-motion: reduce)').matches;

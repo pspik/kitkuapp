@@ -182,6 +182,18 @@ with sync_playwright() as pw:
         shot(pg, panel(slug, 'ig', f'{i}/{total}'), 675, f'{PROMO}/instagram/{i:02d}_{slug}.jpg', 92)
     shot(pg, ig_end(total), 675, f'{PROMO}/instagram/{total:02d}_koniec.jpg', 92)
     b.close()
+# angielska strona: te same obrazki, opisy po angielsku (interfejs aplikacji na razie po polsku)
+EN_ALT = {'pulpit': 'Dashboard', 'zwierzaki': 'Pet list', 'profil': 'Pet profile – home measurements and health status', 'kuweta': 'Litter box statistics',
+          'purina': 'Purina faecal scale', 'terminy': 'Check-up due dates and history', 'dieta': 'Diet, physiotherapy and notes', 'wyniki': 'Result charts',
+          'leki': 'Medications and supplies', 'kalendarz': 'Calendar', 'przypomnienia': 'Reminders', 'import': 'Importing results',
+          'opieka-dzis': 'Daily care and caregiver levels', 'wspolpraca': 'Shared care', 'kopia': 'Backup and privacy', 'badania': 'Check-up schedule'}
+pe = os.path.join(ROOT, 'en/index.html')
+if os.path.exists(pe):
+    en_cells = [c.replace('href="img/', 'href="../img/').replace('src="img/', 'src="../img/') for c in cells]
+    en_cells = [re.sub(r'alt="[^"]*"', 'alt="' + EN_ALT.get(slug, slug) + ' (app in Polish)"', c) for c, slug in zip(en_cells, WWW)]
+    e = open(pe).read()
+    e = re.sub(r'<div class="shots">.*?</div>', '<div class="shots">' + ''.join(en_cells) + '</div>', e, count=1, flags=re.S)
+    open(pe, 'w').write(e)
 p = os.path.join(ROOT, 'index.html'); s = open(p).read()
 s = re.sub(r'<div class="shots">.*?</div>', '<div class="shots">' + ''.join(cells) + '</div>', s, count=1, flags=re.S)
 open(p, 'w').write(s)

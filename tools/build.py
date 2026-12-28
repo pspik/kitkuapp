@@ -35,4 +35,9 @@ s = re.sub(r"<!--NOWE-->.*?<!--/NOWE-->", lambda m: new, s, flags=re.S)
 n = sum(1 for h, _ in vers if h.endswith("użytkownika)"))
 s = re.sub(r"<!--LICZNIK-->.*?<!--/LICZNIK-->", f"<!--LICZNIK-->{n}<!--/LICZNIK-->", s, flags=re.S)
 idx.write_text(s, encoding="utf-8")
+# ten sam licznik na angielskiej stronie
+en = root / "en" / "index.html"
+if en.exists():
+    e = en.read_text(encoding="utf-8")
+    en.write_text(re.sub(r"<!--LICZNIK-->.*?<!--/LICZNIK-->", f"<!--LICZNIK-->{n}<!--/LICZNIK-->", e, flags=re.S), encoding="utf-8")
 print("wersji:", len(vers), "najnowsza:", vers[0][0])

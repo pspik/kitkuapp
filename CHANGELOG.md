@@ -1,5 +1,9 @@
 # Historia zmian KitkuApp
 
+## 1.4.4 — 28.12.2026 (poprawka po opinii od użytkownika)
+- Tryb współpracy: już scalone zmiany opiekuna nie wracają jako „Nowe zmiany” przy każdym sprawdzeniu.
+- Gdy u opiekunów nic się nie zmieniło, na chwilę pojawia się „Brak nowych zmian od opiekunów” z czasem ostatniej zmiany w ich plikach.
+
 ## 1.4.3 — 28.12.2026 (poprawka po opinii od użytkownika)
 - Szczegóły wpisu: błędnie odczytaną grupę wyników można usunąć w całości – dotknij nazwy grupy, potem „Usuń całą grupę”.
 

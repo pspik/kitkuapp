@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 1.5.2 — 28.12.2026 (poprawka po opinii od użytkownika)
+- Nowa wizyta z USG: można wybrać kilka okolic naraz (np. jamę brzuszną i tarczycę).
+
 ## 1.5.1 — 28.12.2026 (poprawka po opinii od użytkownika)
 - Edycja wpisu: kartę wizyty z badaniem bez wyników (np. biochemia w osobnym PDF z laboratorium) można zapisać bez dopisywania wyników.
 - Edycja wpisu: pola „Placówka” i „Lekarz” są zawsze dostępne.

@@ -1,5 +1,10 @@
 # Historia zmian KitkuApp
 
+## 1.4.2 — 28.12.2026 (na prośbę użytkownika)
+- Poprawione objaśnienia w aplikacji: nieaktualne opisy po ostatnich zmianach (zdjęcie zwierzaka, Wyniki, przycisk „Podane, zamknij”, współpraca, przypomnienia jednorazowe).
+- Statystyki kuwety: poprawiona norma w skali Purina (2–3) i opis biegunki (typ 6–7).
+- Drobne poprawki stylu i spójności tekstów.
+
 ## 1.4.1 — 28.12.2026 (na prośbę użytkownika)
 - Powitanie: poprawione teksty, m.in. o kółkach opieki i wyłączaniu trybu grywalizacji.
 

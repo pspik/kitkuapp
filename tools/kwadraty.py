@@ -44,25 +44,25 @@ background:radial-gradient(ellipse at 15% 0%,rgba(20,120,130,.55),transparent 60
 def body(lay, frs):
     out = ''
     if lay == 'tel':
-        H = 540 - 2 * 34 - 14
+        H = 540 - 2 * 44 - 14
         ks = [H / (y1 - y0) for _, y0, y1, _ in frs]
         ws = [1080 * k for k in ks]; gap = 26
         x = (540 - sum(w + 14 for w in ws) - gap) / 2
         for (f, y0, y1, hl), k, w in zip(frs, ks, ws):
-            out += (f'<div class="ph" style="left:{x}px;top:34px;width:{w}px;height:{H}px"><div class="sc" style="height:{H}px">'
+            out += (f'<div class="ph" style="left:{x}px;top:44px;width:{w}px;height:{H}px"><div class="sc" style="height:{H}px">'
                     f'<img src="{img(f, y0, y1)}" style="width:{w}px">{marks(hl, y0, k)}</div></div>')
             x += w + 14 + gap
     elif lay == 'karty':
-        gap = 16; avail = 540 - 2 * 30 - gap; tot = sum(y1 - y0 for _, y0, y1, _ in frs)
-        w = min(470, avail / tot * 1080); k = w / 1080
+        gap = 16; avail = 540 - 2 * 42 - gap; tot = sum(y1 - y0 for _, y0, y1, _ in frs)
+        w = min(440, avail / tot * 1080); k = w / 1080
         top = (540 - tot * k - gap) / 2
         for f, y0, y1, hl in frs:
             h = (y1 - y0) * k
             out += f'<div class="fr" style="top:{top}px;left:{(540-w)/2}px;width:{w}px;height:{h}px"><img src="{img(f, y0, y1)}" style="width:{w}px">{marks(hl, y0, k)}</div>'
             top += h + gap
     else:  # 'kol'
-        gap = 18; H = 540 - 2 * 30
-        ks = [min(H / (y1 - y0), (540 - 2 * 24 - gap) / 2 / 1080) for _, y0, y1, _ in frs]
+        gap = 18; H = 540 - 2 * 42
+        ks = [min(H / (y1 - y0), (540 - 2 * 42 - gap) / 2 / 1080) for _, y0, y1, _ in frs]
         ws = [1080 * k for k in ks]; x = (540 - sum(ws) - gap) / 2
         for (f, y0, y1, hl), k, w in zip(frs, ks, ws):
             h = (y1 - y0) * k
@@ -70,10 +70,32 @@ def body(lay, frs):
             x += w + gap
     return out
 
+def asset(f, y0=None, y1=None, x0=0, x1=None):
+    im = Image.open(os.path.join(SRC if f != 'ikona.png' else ROOT, f)).convert('RGB')
+    if y0 is not None: im = im.crop((x0, y0, x1 or im.width, y1))
+    p = '/tmp/kwadrat-asset.jpg'; im.save(p, quality=93)
+    return 'data:image/jpeg;base64,' + base64.b64encode(open(p, 'rb').read()).decode()
+def photo(y0, y1, x0=682, x1=995):
+    return f'<img src="{asset("zwierzaki.jpg", y0, y1, x0, x1)}" style="width:96px;height:96px;border-radius:50%;object-fit:cover;display:inline-block;vertical-align:middle;box-shadow:0 10px 26px rgba(0,0,0,.4),0 0 0 4px #E0AFC0;margin:0 -7px">'
+ICON = lambda s: (f'<div style="width:{s}px;height:{s}px;border-radius:{s*.24}px;overflow:hidden;margin:0 auto;box-shadow:0 18px 40px rgba(0,0,0,.4),0 0 0 2px rgba(255,255,255,.18);'
+                  f'background:linear-gradient(135deg,#0B5A64,#172040)"><img src="{asset("ikona.png")}" style="width:{s*1.5}px;margin:-{s*.25}px"></div>')
+CHIP = 'display:inline-block;background:rgba(255,255,255,.12);color:#fff;border:1.5px solid rgba(255,255,255,.28);border-radius:999px;padding:6px 12px;font-size:14px;font-weight:600;margin:3px'
+COVER = f'''<div style="position:absolute;top:50%;left:0;right:0;transform:translateY(-50%);text-align:center">{ICON(84)}
+<div style="color:#fff;font-size:44px;font-weight:800;letter-spacing:-1px;margin-top:16px;font-family:Inter,system-ui,sans-serif">KitkuApp</div>
+<div style="color:#E8C1CE;font-size:20px;line-height:1.3;margin-top:6px;font-weight:600;font-family:Inter,system-ui,sans-serif">Zdrowie kotów i psów<br>w jednym miejscu</div>
+<div style="margin-top:22px">{photo(487, 800)}{photo(1012, 1320)}{photo(1530, 1838)}</div>
+<div style="margin-top:20px;font-family:Inter,system-ui,sans-serif"><span style="{CHIP}">Za darmo</span><span style="{CHIP}">Bez reklam</span><span style="{CHIP}">Dane w telefonie</span></div></div>'''
+END = f'''<div style="position:absolute;top:50%;left:0;right:0;transform:translateY(-50%);text-align:center;font-family:Inter,system-ui,sans-serif">{ICON(96)}
+<div style="color:#fff;font-size:34px;font-weight:800;letter-spacing:-.5px;margin-top:22px;line-height:1.15">Zadbaj o zdrowie<br>swojego stada</div>
+<div style="color:#E8C1CE;font-size:17px;margin-top:12px">Aplikacja na Androida · za darmo · bez reklam</div>
+<div style="display:inline-block;margin-top:24px;background:#fff;color:#123A52;font-size:18px;font-weight:700;padding:12px 22px;border-radius:999px;box-shadow:0 14px 34px rgba(0,0,0,.35)">pspik.github.io/kitkuapp</div></div>'''
 shutil.rmtree(OUT, ignore_errors=True); os.makedirs(OUT)
 with sync_playwright() as pw:
     b = pw.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--no-sandbox'])
     pg = b.new_page(viewport={'width': 540, 'height': 540}, device_scale_factor=2)
+    for name, inner in (('00_okladka', COVER), (f'{len(S) + 1:02d}_koniec', END)):
+        pg.set_content(f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body><div class="c">{PAWS}{inner}</div></body></html>')
+        pg.wait_for_timeout(150); pg.screenshot(path=f'{OUT}/{name}.jpg', type='jpeg', quality=92)
     for i, (slug, (lay, frs)) in enumerate(S.items(), 1):
         pg.set_content(f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body><div class="c">{PAWS}{body(lay, frs)}</div></body></html>')
         pg.wait_for_timeout(150)

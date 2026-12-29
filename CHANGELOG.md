@@ -1,5 +1,9 @@
 # Historia zmian KitkuApp
 
+## 1.7.1 — 29.12.2026
+- Histopatologia i cytologia: ocena „Wynik prawidłowy? Tak / Nie” z notatkami, jak przy badaniach obrazowych. Stan zdrowia bierze pod uwagę tylko tę ocenę.
+- Badanie kilku okolic (np. „USG jamy brzusznej, USG tarczycy”): osobna ocena i notatki dla każdej okolicy – w szczegółach, na liście badań obrazowych i w Stanie zdrowia.
+
 ## 1.7.0 — 29.12.2026 (na prośbę użytkownika)
 - Ubezpieczenie zwierzęcia: ubezpieczyciel, numer i ważność polisy w edycji zwierzaka. Przypomnienie 30 dni przed końcem polisy.
 - Profil → Terminy i historia: karta polisy z przyciskiem „Zgłoś szkodę” (widoczna przy wpisanej polisie).

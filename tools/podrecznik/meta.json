@@ -263,7 +263,7 @@
    ],
    [
     2,
-    "<b>Stan zdrowia</b> tworzy się sam z najnowszego wyniku każdego badania: wyniki poza normą w podziale na „powyżej normy” i „poniżej normy”, każdy w osobnym wierszu z wartością i normą, na zielono badania w normie. Zalecenia typu „kontrola za 12 miesięcy” nie są liczone jako problem. Opis USG, echa serca (i innych badań opisowych) oceniasz przy imporcie lub w edycji wpisu: „Wynik prawidłowy? Tak” – badanie jest w normie; „Nie” – w Stanie zdrowia pokazują się wpisane przez Ciebie nieprawidłowości; bez wyboru aplikacja sama szuka nieprawidłowości we wnioskach. Pole „Notatki” pod oceną jest zawsze dostępne. Dotknij pozycji, aby otworzyć badanie."
+    "<b>Stan zdrowia</b> tworzy się sam z najnowszego wyniku każdego badania: wyniki poza normą w podziale na „powyżej normy” i „poniżej normy”, każdy w osobnym wierszu z wartością i normą, na zielono badania w normie. Zalecenia typu „kontrola za 12 miesięcy” nie są liczone jako problem. Opis USG, echa serca (i innych badań opisowych) oceniasz przy imporcie lub w edycji wpisu: „Wynik prawidłowy? Tak” – badanie jest w normie; „Nie” – w Stanie zdrowia pokazują się wpisane przez Ciebie nieprawidłowości; bez wyboru aplikacja sama szuka nieprawidłowości we wnioskach. Pole „Notatki” pod oceną jest zawsze dostępne. Gdy badanie obejmuje kilka okolic (np. „USG jamy brzusznej, USG tarczycy”), każdą oceniasz osobno. Tak samo oceniasz histopatologię i cytologię – tu Stan zdrowia bierze pod uwagę tylko Twoją ocenę. Dotknij pozycji, aby otworzyć badanie."
    ],
    [
     3,

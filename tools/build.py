@@ -23,7 +23,7 @@ page = f"""<!DOCTYPE html>
 <style>{STYLE}</style></head><body><main>
 <p><a href="../">← KitkuApp</a></p><h1>Historia zmian</h1>
 {"".join(block(h, i) for h, i in vers)}
-</main></body></html>
+</main><script data-goatcounter="https://kitkuapp.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></body></html>
 """
 (root / "zmiany" / "index.html").write_text(page, encoding="utf-8")
 # „Co nowego” na stronie głównej: najnowsza wersja

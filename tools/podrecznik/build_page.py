@@ -62,6 +62,6 @@ page = f'''<!DOCTYPE html>
 <nav class="toc">{"".join(toc)}</nav>
 {"".join(secs)}
 <footer><p><a href="../">Strona główna</a> · <a href="../zmiany/">Lista zmian</a> · <a href="../polityka-prywatnosci/">Polityka prywatności</a></p></footer>
-</main><script>{js}</script></body></html>'''
+</main><script>{js}</script><script data-goatcounter="https://kitkuapp.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></body></html>'''
 open(os.path.join(HERE, '../../podrecznik/index.html'), 'w').write(page)
 print(len(page))

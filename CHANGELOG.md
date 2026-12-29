@@ -1,5 +1,9 @@
 # Historia zmian KitkuApp
 
+## 1.7.2 — 29.12.2026
+- „Zgłoś szkodę” nazywa się teraz „Zgłoszenie z polisy”.
+- Ponumerowane załączniki: numery w spisie na stronie tytułowej i nagłówek „Załącznik nr…, data, nazwa” na górze pierwszej strony każdego załącznika.
+
 ## 1.7.1 — 29.12.2026
 - Histopatologia i cytologia: ocena „Wynik prawidłowy? Tak / Nie” z notatkami, jak przy badaniach obrazowych. Stan zdrowia bierze pod uwagę tylko tę ocenę.
 - Badanie kilku okolic (np. „USG jamy brzusznej, USG tarczycy”): osobna ocena i notatki dla każdej okolicy – w szczegółach, na liście badań obrazowych i w Stanie zdrowia.

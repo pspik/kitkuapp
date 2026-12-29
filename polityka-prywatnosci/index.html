@@ -39,6 +39,7 @@ hr{border:0;border-top:1px solid var(--line);margin:56px 0 24px}
 <li>wpisy o wizytach, wyniki badań, zalecenia, leki, pomiary domowe i przypomnienia,</li>
 <li>treść importowanych plików PDF i zdjęć wypisów — tekst jest z nich odczytywany na urządzeniu, a do aplikacji trafiają tylko rozpoznane wpisy i wyniki.</li>
 <li>zdjęcia zmian skórnych i ran, które zrobisz aparatem w aplikacji albo dodasz z galerii,</li>
+<li>dane ubezpieczenia zwierzęcia (ubezpieczyciel, numer i ważność polisy) oraz historia zgłoszeń szkód (data, rodzaj, kwota, status); zdjęcia rachunków i dokumenty dodane do zgłoszenia trafiają tylko do pliku PDF zgłoszenia i nie są przechowywane w aplikacji,</li>
 <li>w trybie współpracy – imię, które podasz; widzą je inni opiekunowie przy Twoich zmianach (np. kto odhaczył lek).</li>
 </ul>
 <p>Dokumenty z gabinetu weterynaryjnego mogą zawierać dane właściciela (imię, nazwisko, adres, telefon, e-mail). Aplikacja nie zapisuje ich jako osobnych danych, ale mogą pozostać w notatkach wpisu, jeśli były częścią opisu wizyty.</p>
@@ -48,7 +49,7 @@ hr{border:0;border-top:1px solid var(--line);margin:56px 0 24px}
 <li><strong>W kopii zapasowej, tylko jeśli ją włączysz</strong> — w pliku, który sam(a) wskażesz systemowym wyborem plików (np. na Dysku Google lub w pamięci telefonu). Aplikacja zapisuje i odczytuje wyłącznie ten wskazany plik albo folder z wynikami, który wybierzesz do importu. Nie ma dostępu do innych plików na Twoim koncie.</li>
 <li><strong>W plikach współpracy, tylko jeśli włączysz tryb współpracy</strong> — Twoje dane trafiają do Twojego pliku w folderze, który sam(a) wskażesz (np. wspólny folder na Dysku Google). Ten plik mogą czytać osoby, którym udostępnisz folder. Aplikacja czyta też pliki innych opiekunów, które sam(a) dodasz, i nigdy do nich nie zapisuje.</li>
 <li><strong>Zdjęcia zmian</strong> — w prywatnym katalogu aplikacji; zdjęcia zrobione aparatem w aplikacji są też zapisywane w galerii telefonu (album „KitkuApp – zdjęcia zmian”). Zdjęcia zmian nie trafiają do kopii zapasowej ani do plików współpracy.</li>
-<li><strong>W plikach, które sam(a) wyeksportujesz</strong> — kartoteka PDF albo plik „Udostępnij zwierzę” trafia tam, gdzie go zapiszesz lub komu go wyślesz.</li>
+<li><strong>W plikach, które sam(a) wyeksportujesz</strong> — kartoteka PDF, plik zgłoszenia szkody albo plik „Udostępnij zwierzę” trafia tam, gdzie go zapiszesz lub komu go wyślesz.</li>
 </ul>
 <h2>Czego aplikacja nie robi</h2>
 <ul>
@@ -60,7 +61,7 @@ hr{border:0;border-top:1px solid var(--line);margin:56px 0 24px}
 <h2>Uprawnienia</h2>
 <ul>
 <li><strong>Powiadomienia</strong> — do przypomnień o badaniach, lekach, czynnościach dobrostanu i kończących się zapasach.</li>
-<li><strong>Aparat</strong> — tylko do zdjęć zmian skórnych i ran w aplikacji. O zgodę aplikacja pyta przy pierwszym „Zrób zdjęcie”; bez niej zdjęcia dodasz z galerii.</li>
+<li><strong>Aparat</strong> — tylko do zdjęć zmian skórnych i ran oraz zdjęć rachunków do zgłoszenia szkody. O zgodę aplikacja pyta przy pierwszym „Zrób zdjęcie”; bez niej zdjęcia dodasz z galerii.</li>
 <li><strong>Uruchamianie po restarcie telefonu</strong> — żeby przypomnienia działały także po ponownym włączeniu telefonu.</li>
 <li>Dostęp do plików, zdjęć i Dysku Google odbywa się tylko przez systemowe okno wyboru, za każdym razem przez Ciebie.</li>
 </ul>
@@ -80,11 +81,11 @@ hr{border:0;border-top:1px solid var(--line);margin:56px 0 24px}
 <p><em>Effective 29 December 2026.</em></p>
 <p>KitkuApp is a free Android app for keeping a health record of cats and dogs. It has no ads and no analytics, and it works entirely on your device.</p>
 <ul>
-<li><strong>Data:</strong> only what you enter or import — pet profiles and photos, visits, test results, medications, home measurements, reminders and photos of skin changes or wounds. In collaboration mode, the name you enter is visible to other caregivers next to your changes. Imported PDFs and photos of vet records are read on the device. Vet documents may contain owner contact details, which may remain in visit notes.</li>
+<li><strong>Data:</strong> only what you enter or import — pet profiles and photos, visits, test results, medications, home measurements, reminders, photos of skin changes or wounds, insurance policy details and a history of insurance claims (receipt photos and documents added to a claim go only into the claim PDF and are not stored in the app). In collaboration mode, the name you enter is visible to other caregivers next to your changes. Imported PDFs and photos of vet records are read on the device. Vet documents may contain owner contact details, which may remain in visit notes.</li>
 <li><strong>Storage:</strong> in the app's private storage on your device. If you turn on backup, it is also written to a single file you choose through the system file picker (e.g. on Google Drive). The app only accesses the file or folder you pick. If you turn on collaboration mode, your data is written to your own file in a folder you choose (e.g. a shared Google Drive folder) and can be read by people you share that folder with; the app reads the other caregivers' files you add and never writes to them. Photos taken with the in-app camera are also saved to the phone's gallery; skin-change photos are not included in backups or collaboration files. Exported PDF records and pet files go wherever you save or send them.</li>
 <li><strong>No sharing:</strong> the app does not send any data to the developer or to any server, does not collect usage, location or advertising data, and does not sell or share data.</li>
 <li><strong>OCR:</strong> text recognition runs on-device with Google ML Kit; images are not uploaded.</li>
-<li><strong>Permissions:</strong> notifications, for reminders about tests, medications, care tasks and low supplies; camera, only for photos of skin changes and wounds (asked on first use); starting after reboot, so reminders keep working after the phone restarts. Files are accessed only through the system picker.</li>
+<li><strong>Permissions:</strong> notifications, for reminders about tests, medications, care tasks and low supplies; camera, only for photos of skin changes and wounds and of vet receipts for an insurance claim (asked on first use); starting after reboot, so reminders keep working after the phone restarts. Files are accessed only through the system picker.</li>
 <li><strong>Support button:</strong> opens buycoffee.to in the browser; any payment is handled by that service.</li>
 <li><strong>Website statistics:</strong> the app's website (not the app) counts visits with GoatCounter – no cookies and no personal data. Only aggregate information is recorded: the page visited, the referring site, country, device and browser type. Visitors cannot be identified from it.</li>
 <li><strong>Files sent by e-mail:</strong> if you e-mail us lab results at our request (to teach the app a new report layout), the file is used only to analyse the layout and is deleted afterwards. No real data goes into the app, its tests or the website – tests use made-up copies with the same layout. Please remove the owner's details and the microchip number before sending.</li>

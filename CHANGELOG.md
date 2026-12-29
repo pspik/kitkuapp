@@ -1,5 +1,11 @@
 # Historia zmian KitkuApp
 
+## 1.7.0 — 29.12.2026 (na prośbę użytkownika)
+- Ubezpieczenie zwierzęcia: ubezpieczyciel, numer i ważność polisy w edycji zwierzaka. Przypomnienie 30 dni przed końcem polisy.
+- Profil → Terminy i historia: karta polisy z przyciskiem „Zgłoś szkodę” (widoczna przy wpisanej polisie).
+- Zgłoś szkodę: jeden plik PDF ze strony tytułowej (zwierzę, polisa, zdarzenie, spis dokumentów, suma rachunków), dokumentów z wybranych wizyt, zdjęć lub plików rachunków i innych dokumentów, z opcjonalnym podsumowaniem profilu. Do udostępnienia albo zapisania.
+- Historia zgłoszeń przy polisie ze statusem: nowe, przyjęte, wypłacone.
+
 ## 1.6.1 — 29.12.2026
 - Wyniki: krótkie wykresy przy parametrach zmieniają kolor linii – turkus w normie, czerwony powyżej, niebieski poniżej.
 

@@ -15,11 +15,12 @@ SRC = os.path.join(ROOT, 'tools/galeria-src'); OUT = os.path.join(ROOT, 'tools/p
 S = {
     'pulpit-zwierzaki': ('tel', [('pulpit.jpg', 100, 2330, []), ('zwierzaki.jpg', 100, 2330, [])]),
     'wyniki-import': ('tel', [('wyniki.jpg', 100, 2330, []), ('dane.jpg', 100, 2330, [(45, 640, 1035, 760)])]),
-    'pomiary-stan': ('karty', [('profil-stan.jpg', 1530, 2600, []), ('profil-stan.jpg', 3370, 4300, [(500, 3790, 830, 3880)])]),
-    'kuweta': ('karty', [('kuweta.jpg', 280, 650, []), ('kuweta.jpg', 2205, 3345, [])]),
-    'terminy-historia': ('karty', [('profil-terminy.jpg', 2080, 3060, []), ('profil-terminy.jpg', 4930, 5600, [])]),
+    # 'siatka' – dwie kolumny po dwa fragmenty (pierwsze dwa = lewa kolumna)
+    'pomiary-stan-kuweta': ('siatka', [('profil-stan.jpg', 1530, 2600, []), ('profil-stan.jpg', 3370, 4300, [(500, 3790, 830, 3880)]),
+                                       ('kuweta.jpg', 280, 650, []), ('kuweta.jpg', 2205, 3345, [])]),
+    'terminy-przypomnienia': ('siatka', [('profil-terminy.jpg', 2080, 3060, []), ('profil-terminy.jpg', 4930, 5600, []),
+                                         ('pulpit.jpg', 2760, 3720, []), ('ust-przypomnienia.jpg', 2290, 3200, [])]),
     'opieka': ('karty', [('pulpit.jpg', 1095, 1775, []), ('opiekun.jpg', 255, 950, [])]),
-    'przypomnienia': ('karty', [('pulpit.jpg', 2760, 3720, []), ('ust-przypomnienia.jpg', 2290, 3200, [])]),
     'kalendarz-kopia': ('kol', [('pulpit-kalendarz.jpg', 4640, 6440, []), ('ust-kopia.jpg', 500, 2120, [])]),
     'wspolpraca': ('karty', [('ust-wspolpraca.jpg', 500, 810, []), ('ust-wspolpraca.jpg', 2220, 2760, [])]),
 }
@@ -60,6 +61,17 @@ def body(lay, frs):
             h = (y1 - y0) * k
             out += f'<div class="fr" style="top:{top}px;left:{(540-w)/2}px;width:{w}px;height:{h}px"><img src="{img(f, y0, y1)}" style="width:{w}px">{marks(hl, y0, k)}</div>'
             top += h + gap
+    elif lay == 'siatka':
+        gap = 14; colw = (540 - 2 * 42 - gap) / 2; H = 540 - 2 * 42
+        cols = [frs[:2], frs[2:]]
+        k = min(min(colw / 1080, (H - gap) / sum(y1 - y0 for _, y0, y1, _ in c)) for c in cols)
+        w = 1080 * k; x = (540 - 2 * w - gap) / 2
+        for c in cols:
+            hs = [(y1 - y0) * k for _, y0, y1, _ in c]; top = (540 - sum(hs) - gap) / 2
+            for (f, y0, y1, hl), h in zip(c, hs):
+                out += f'<div class="fr" style="top:{top}px;left:{x}px;width:{w}px;height:{h}px;border-radius:14px"><img src="{img(f, y0, y1)}" style="width:{w}px">{marks(hl, y0, k)}</div>'
+                top += h + gap
+            x += w + gap
     else:  # 'kol'
         gap = 18; H = 540 - 2 * 42
         ks = [min(H / (y1 - y0), (540 - 2 * 42 - gap) / 2 / 1080) for _, y0, y1, _ in frs]
@@ -88,7 +100,8 @@ COVER = f'''<div style="position:absolute;top:50%;left:0;right:0;transform:trans
 END = f'''<div style="position:absolute;top:50%;left:0;right:0;transform:translateY(-50%);text-align:center;font-family:Inter,system-ui,sans-serif">{ICON(96)}
 <div style="color:#fff;font-size:34px;font-weight:800;letter-spacing:-.5px;margin-top:22px;line-height:1.15">Zadbaj o zdrowie<br>swojego stada</div>
 <div style="color:#E8C1CE;font-size:17px;margin-top:12px">Aplikacja na Androida · za darmo · bez reklam</div>
-<div style="display:inline-block;margin-top:24px;background:#fff;color:#123A52;font-size:18px;font-weight:700;padding:12px 22px;border-radius:999px;box-shadow:0 14px 34px rgba(0,0,0,.35)">pspik.github.io/kitkuapp</div></div>'''
+<div style="display:inline-block;margin-top:24px;background:#fff;color:#123A52;font-size:18px;font-weight:700;padding:12px 22px;border-radius:999px;box-shadow:0 14px 34px rgba(0,0,0,.35)">pspik.github.io/kitkuapp</div>
+<div style="color:#fff;font-size:20px;font-weight:700;margin-top:16px">Link w bio ↑</div></div>'''
 shutil.rmtree(OUT, ignore_errors=True); os.makedirs(OUT)
 with sync_playwright() as pw:
     b = pw.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--no-sandbox'])

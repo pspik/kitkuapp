@@ -20,9 +20,9 @@ S = {
                                        ('kuweta.jpg', 280, 650, []), ('kuweta.jpg', 2205, 3345, [])]),
     'terminy-przypomnienia': ('siatka', [('profil-terminy.jpg', 2080, 3060, []), ('profil-terminy.jpg', 4930, 5600, []),
                                          ('pulpit.jpg', 2760, 3720, []), ('ust-przypomnienia.jpg', 2290, 3200, [])]),
-    'opieka': ('karty', [('pulpit.jpg', 1095, 1775, []), ('opiekun.jpg', 255, 950, [])]),
+    'opieka-wspolpraca': ('siatka', [('pulpit.jpg', 1095, 1775, []), ('opiekun.jpg', 255, 950, []),
+                                     ('ust-wspolpraca.jpg', 500, 810, []), ('ust-wspolpraca.jpg', 2220, 2760, [])]),
     'kalendarz-kopia': ('kol', [('pulpit-kalendarz.jpg', 4640, 6440, []), ('ust-kopia.jpg', 500, 2120, [])]),
-    'wspolpraca': ('karty', [('ust-wspolpraca.jpg', 500, 810, []), ('ust-wspolpraca.jpg', 2220, 2760, [])]),
 }
 
 PAW = 'M12 13c-2.8 0-5 2.4-5 4.4 0 1.5 1.2 2.1 2.6 2.1 1 0 1.6-.4 2.4-.4s1.4.4 2.4.4c1.4 0 2.6-.6 2.6-2.1 0-2-2.2-4.4-5-4.4zM6.5 12.5a2 2.4 0 1 0 0-.01zM9.5 8.5a2 2.6 0 1 0 0-.01zM14.5 8.5a2 2.6 0 1 0 0-.01zM17.5 12.5a2 2.4 0 1 0 0-.01z'

@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 1.6.1 — 29.12.2026
+- Wyniki: krótkie wykresy przy parametrach zmieniają kolor linii – turkus w normie, czerwony powyżej, niebieski poniżej.
+
 ## 1.6.0 — 28.12.2026
 - Historia: wizyty, badania i rozmowy telefoniczne z jednego dnia w jednej karcie (np. wyniki krwi, karta wizyty i opis USG z osobnych plików). „Pokaż wpisy” rozwija listę wpisów dnia.
 

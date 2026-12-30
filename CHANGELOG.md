@@ -1,5 +1,12 @@
 # Historia zmian KitkuApp
 
+## 1.8.0 — 30.12.2026 (na prośbę użytkownika)
+- Treningi psa w sekcji Dobrostan: agility, nosework, mantrailing, obedience, canicross i inne dyscypliny albo własna nazwa.
+- Trening ma dni tygodnia, godzinę, czas trwania i miejsce. Przypomnienie przychodzi z wyprzedzeniem: o czasie, 30 min, 1 h, 2 h przed albo dzień wcześniej.
+- „Jak poszło?”: ocena i notatka po treningu trafiają do historii psa.
+- Zawody, egzaminy i seminaria jako terminy jednorazowe (widoczne też w Terminach).
+- „Do kalendarza”: trening albo zawody jednym dotknięciem w kalendarzu telefonu, np. Google – bez dostępu aplikacji do kalendarza.
+
 ## 1.7.3 — 30.12.2026
 - Zgłoszenie z polisy: nagłówek „Załącznik nr…” na każdej stronie załącznika, z numerem strony („strona 1 z 4”).
 - Nad nagłówkiem jest margines, żeby plik dało się wydrukować.

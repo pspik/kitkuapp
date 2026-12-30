@@ -193,11 +193,11 @@ footer .in{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-betwe
 <section class="band dark contact" id="contact"><svg class="paw" data-speed="-.3" style="--s:150px;left:3%;bottom:6%;transform:rotate(15deg)" viewBox="0 0 24 24"><path fill="#fff" d="M12 13c-2.8 0-5 2.4-5 4.4 0 1.5 1.2 2.1 2.6 2.1 1 0 1.6-.4 2.4-.4s1.4.4 2.4.4c1.4 0 2.6-.6 2.6-2.1 0-2-2.2-4.4-5-4.4zM6.5 12.5a2 2.4 0 1 0 0-.01zM9.5 8.5a2 2.6 0 1 0 0-.01zM14.5 8.5a2 2.6 0 1 0 0-.01zM17.5 12.5a2 2.4 0 1 0 0-.01z"/></svg><div class="in">
 <div><h2>Questions or ideas?</h2><p class="sub" style="margin-top:14px">User feedback has already improved the app <!--LICZNIK-->103<!--/LICZNIK--> times. Write to us – in English is fine.</p>
 <p class="sub">Or e-mail directly: <a href="mailto:kitkuapp@gmail.com">kitkuapp@gmail.com</a></p></div>
-<form id="f" action="https://formsubmit.co/ajax/16e60f424f567ba03b91727ed93660af" method="POST">
+<form id="f" action="https://api.web3forms.com/submit" method="POST">
 <label>Name<input id="n" name="name" autocomplete="name" required></label>
 <label>E-mail for our reply<input id="e" name="email" type="email" autocomplete="email" required></label>
 <label>Message<textarea id="t" name="message" required></textarea></label>
-<input type="hidden" name="_subject" value="KitkuApp – message from the English site"><input type="hidden" name="_template" value="table"><input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+<input type="hidden" name="access_key" value="b22bf910-29d9-4825-85e2-b38f641e6a85"><input type="hidden" name="subject" value="KitkuApp – message from the English site"><input type="hidden" name="from_name" value="Strona KitkuApp"><input class="hp" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
 <button class="btn" type="submit">Send message</button>
 <p id="msg" aria-live="polite"></p>
 </form></div></section>
@@ -216,11 +216,10 @@ const sh=document.querySelector('.shots'),step=()=>sh.firstElementChild.offsetWi
 document.getElementById('prev').onclick=()=>sh.scrollBy({left:-step(),behavior:'smooth'});
 document.getElementById('next').onclick=()=>sh.scrollBy({left:step(),behavior:'smooth'});
 const f=document.getElementById('f'),msg=document.getElementById('msg');
-const plain=()=>{f.action='https://formsubmit.co/16e60f424f567ba03b91727ed93660af';let n=f.querySelector('input[name=_next]');if(!n){n=document.createElement('input');n.type='hidden';n.name='_next';f.appendChild(n)}n.value=location.origin+location.pathname+'?wyslano=1#kontakt';f.submit()};if(new URLSearchParams(location.search).has('wyslano'))msg.textContent='Thank you! Your message has been sent.';
 f.addEventListener('submit',async e=>{e.preventDefault();const b=f.querySelector('button');b.disabled=true;msg.textContent='Sending…';
 try{const r=await fetch(f.action,{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)});const j=await r.json().catch(()=>({}));
-if(r.ok&&String(j.success)!=='false'){f.reset();msg.textContent='Thank you! Your message has been sent.'}else throw new Error((j&&j.message)||('HTTP '+r.status))}
-catch(err){console.warn('FormSubmit',err);if(err instanceof TypeError){plain();return}msg.textContent='Sending failed. Please e-mail kitkuapp@gmail.com directly. ('+(err&&err.message||'')+')'}finally{b.disabled=false}});
+if(r.ok&&j.success===true){f.reset();msg.textContent='Thank you! Your message has been sent.'}else throw new Error((j&&j.message)||('HTTP '+r.status))}
+catch(err){console.warn('Web3Forms',err);msg.textContent='Sending failed. Please e-mail kitkuapp@gmail.com directly. ('+(err&&err.message||'')+')'}finally{b.disabled=false}});
 }
 </script>
 <script data-goatcounter="https://kitkuapp.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>

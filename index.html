@@ -216,10 +216,11 @@ const sh=document.querySelector('.shots'),step=()=>sh.firstElementChild.offsetWi
 document.getElementById('prev').onclick=()=>sh.scrollBy({left:-step(),behavior:'smooth'});
 document.getElementById('next').onclick=()=>sh.scrollBy({left:step(),behavior:'smooth'});
 const f=document.getElementById('f'),msg=document.getElementById('msg');
+const plain=()=>{f.action='https://formsubmit.co/16e60f424f567ba03b91727ed93660af';let n=f.querySelector('input[name=_next]');if(!n){n=document.createElement('input');n.type='hidden';n.name='_next';f.appendChild(n)}n.value=location.origin+location.pathname+'?wyslano=1#kontakt';f.submit()};if(new URLSearchParams(location.search).has('wyslano'))msg.textContent='Dziękuję! Wiadomość wysłana.';
 f.addEventListener('submit',async e=>{e.preventDefault();const b=f.querySelector('button');b.disabled=true;msg.textContent='Wysyłam…';
 try{const r=await fetch(f.action,{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)});const j=await r.json().catch(()=>({}));
 if(r.ok&&String(j.success)!=='false'){f.reset();msg.textContent='Dziękuję! Wiadomość wysłana.'}else throw new Error((j&&j.message)||('HTTP '+r.status))}
-catch(err){console.warn('FormSubmit',err);msg.textContent='Nie udało się wysłać. Napisz bezpośrednio na kitkuapp@gmail.com. ('+(err&&err.message||'')+')'}finally{b.disabled=false}});
+catch(err){console.warn('FormSubmit',err);if(err instanceof TypeError){plain();return}msg.textContent='Nie udało się wysłać. Napisz bezpośrednio na kitkuapp@gmail.com. ('+(err&&err.message||'')+')'}finally{b.disabled=false}});
 }
 </script>
 <script data-goatcounter="https://kitkuapp.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>

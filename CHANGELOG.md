@@ -1,5 +1,10 @@
 # Historia zmian KitkuApp
 
+## 1.7.3 — 30.12.2026
+- Zgłoszenie z polisy: nagłówek „Załącznik nr…” na każdej stronie załącznika, z numerem strony („strona 1 z 4”).
+- Nad nagłówkiem jest margines, żeby plik dało się wydrukować.
+- Po utworzeniu pliku pojawia się przycisk „Zakończ i wróć do profilu”.
+
 ## 1.7.2 — 29.12.2026
 - „Zgłoś szkodę” nazywa się teraz „Zgłoszenie z polisy”.
 - Ponumerowane załączniki: numery w spisie na stronie tytułowej i nagłówek „Załącznik nr…, data, nazwa” na górze pierwszej strony każdego załącznika.

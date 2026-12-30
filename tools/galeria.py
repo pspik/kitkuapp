@@ -17,37 +17,37 @@ SRC = os.path.join(ROOT, 'tools/galeria-src'); OUT = os.path.join(ROOT, 'img'); 
 #   ('stary', plik) – gotowy panel 1080×1920 (tylko strona, do czasu nowych zrzutów)
 # wyróżnienie: (x0, y0, x1, y1, etykieta) w pikselach zrzutu
 P = {
-    'pulpit': ('Zdrowie całego stada<br>na jednym ekranie', 'Najpierw to, co wymaga uwagi', 'Pulpit',
+    'pulpit': ('Zdrowie całego stada<br>na jednym ekranie', 'Najpierw to, co wymaga uwagi', 'Pulpit KitkuApp: stan zdrowia wszystkich zwierzaków i zaległe badanie psa',
                ('tel', 'pulpit.jpg', 100, 2600, [], (45, 1985, 1035, 2480, 'zaległe badanie'))),
-    'zwierzaki': ('Koty i psy<br>w jednym miejscu', 'Każdy zwierzak ma swoją kartotekę', 'Lista zwierzaków',
+    'zwierzaki': ('Koty i psy<br>w jednym miejscu', 'Każdy zwierzak ma swoją kartotekę', 'Lista kotów i psów w aplikacji z terminami badań',
                   ('tel', 'zwierzaki.jpg', 100, 2000, [(80, 1785, 320, 1880, 'termin wkrótce')], None)),
-    'profil': ('Pomiary domowe<br>i stan zdrowia', 'Kuweta, oddechy, ciśnienie – jednym dotknięciem', 'Profil – pomiary i stan zdrowia',
+    'profil': ('Pomiary domowe<br>i stan zdrowia', 'Kuweta, oddechy, ciśnienie – jednym dotknięciem', 'Profil kota: pomiary domowe i stan zdrowia z wynikiem powyżej normy',
                ('karty', [('profil-stan.jpg', 1530, 2600, []), ('profil-stan.jpg', 3370, 4300, [(500, 3790, 830, 3880, 'powyżej normy')])])),
-    'kuweta': ('Kuweta<br>pod kontrolą', 'Odstępy między wypróżnieniami i ryzyko zaparcia', 'Statystyki kuwety',
+    'kuweta': ('Kuweta<br>pod kontrolą', 'Odstępy między wypróżnieniami i ryzyko zaparcia', 'Statystyki kuwety kota: odstępy między wypróżnieniami i ryzyko zaparcia',
                ('karty', [('kuweta.jpg', 280, 650, []), ('kuweta.jpg', 1240, 1420, []), ('kuweta.jpg', 1480, 1800, [])])),
-    'purina': ('Kał w skali<br>Purina', 'Norma, luźne i twarde – widać od razu', 'Skala Purina – dni i podsumowanie',
+    'purina': ('Kał w skali<br>Purina', 'Norma, luźne i twarde – widać od razu', 'Ocena kału kota w skali Purina z podsumowaniem dni',
                ('karty', [('kuweta.jpg', 2205, 3345, [])])),
-    'terminy': ('Terminy badań<br>pod kontrolą', 'Widać, ile zostało do kolejnego badania', 'Profil – terminy i historia',
+    'terminy': ('Terminy badań<br>pod kontrolą', 'Widać, ile zostało do kolejnego badania', 'Terminy badań kota i historia wizyt w profilu',
                 ('karty', [('profil-terminy.jpg', 2080, 3060, []), ('profil-terminy.jpg', 4930, 5600, [])])),
-    'dieta': ('Dieta, fizjoterapia<br>i notatki', 'Cała opieka w profilu zwierzaka', 'Profil – dieta, fizjoterapia i notatki',
+    'dieta': ('Dieta, fizjoterapia<br>i notatki', 'Cała opieka w profilu zwierzaka', 'Dieta, fizjoterapia i notatki w profilu zwierzaka',
               ('stary', 'stare-opieka.jpg')),
-    'wyniki': ('Wyniki<br>na wykresach', 'Norma i zmiany w czasie dla każdego parametru', 'Wykresy wyników',
+    'wyniki': ('Wyniki<br>na wykresach', 'Norma i zmiany w czasie dla każdego parametru', 'Wykres wyniku badania krwi z zakresem normy',
                ('tel', 'wyniki.jpg', 100, 2050, [], None)),
-    'leki': ('Leki<br>i ich zapasy', 'Według godzin, z ostrzeżeniem o końcu zapasu', 'Leki i zapasy',
+    'leki': ('Leki<br>i ich zapasy', 'Według godzin, z ostrzeżeniem o końcu zapasu', 'Leki zwierzaka według godzin podawania i zapas leku',
              ('stary', 'stare-leki.jpg')),
-    'kalendarz': ('Wszystko<br>w kalendarzu', 'Wizyty, terminy i objawy – z filtrem zwierzaków', 'Kalendarz',
+    'kalendarz': ('Wszystko<br>w kalendarzu', 'Wizyty, terminy i objawy – z filtrem zwierzaków', 'Kalendarz wizyt, terminów badań i objawów zwierzaków',
                   ('karty', [('pulpit-kalendarz.jpg', 4640, 6440, [])])),
-    'przypomnienia': ('Przypomnienia<br>na czas', 'Leki, dobrostan, zapasy i własne sprawy', 'Przypomnienia',
+    'przypomnienia': ('Przypomnienia<br>na czas', 'Leki, dobrostan, zapasy i własne sprawy', 'Przypomnienia o lekach, dobrostanie i kończącym się zapasie',
                       ('karty', [('pulpit.jpg', 2760, 3720, []), ('ust-przypomnienia.jpg', 2290, 3200, [])])),
-    'import': ('Wyniki<br>bez przepisywania', 'PDF, skan albo zdjęcie – odczyt w telefonie', 'Import wyników',
+    'import': ('Wyniki<br>bez przepisywania', 'PDF, skan albo zdjęcie – odczyt w telefonie', 'Import wyników badań weterynaryjnych z pliku PDF lub zdjęcia',
                ('tel', 'dane.jpg', 100, 2100, [(45, 640, 1035, 760, '')], None)),
-    'opieka-dzis': ('Opieka,<br>która cieszy', 'Kółka opieki, poziomy i odznaki', 'Opieka dziś i poziomy opiekuna',
+    'opieka-dzis': ('Opieka,<br>która cieszy', 'Kółka opieki, poziomy i odznaki', 'Codzienna opieka nad zwierzakami: kółka opieki i poziom opiekuna',
                     ('karty', [('pulpit.jpg', 1095, 1775, []), ('opiekun.jpg', 255, 950, [])])),
-    'wspolpraca': ('Wspólna<br>opieka', 'Z innymi opiekunami, petsitterem i nowym domem', 'Współpraca i udostępnianie',
+    'wspolpraca': ('Wspólna<br>opieka', 'Z innymi opiekunami, petsitterem i nowym domem', 'Wspólna opieka nad zwierzakiem z innymi opiekunami i petsitterem',
                    ('karty', [('ust-wspolpraca.jpg', 500, 810, []), ('ust-wspolpraca.jpg', 830, 1480, []), ('ust-wspolpraca.jpg', 2220, 2760, [])])),
-    'kopia': ('Twoje dane<br>w Twoim telefonie', 'Bez kont i reklam, kopia na Twoim Dysku', 'Kopia zapasowa i prywatność',
+    'kopia': ('Twoje dane<br>w Twoim telefonie', 'Bez kont i reklam, kopia na Twoim Dysku', 'Kopia zapasowa danych na Dysku Google i ustawienia prywatności',
               ('karty', [('ust-kopia.jpg', 500, 2120, []), ('ust-aplikacja.jpg', 1985, 2215, [])])),
-    'badania': ('Ty ustalasz<br>rytm badań', 'Osobno dla kotów i psów', 'Częstotliwość badań',
+    'badania': ('Ty ustalasz<br>rytm badań', 'Osobno dla kotów i psów', 'Ustawienia częstotliwości badań osobno dla kotów i psów',
                 ('karty', [('ust-badania.jpg', 505, 1975, [])])),
 }
 # Instagram: mniej miejsca – w części paneli tylko najważniejsze fragmenty
@@ -183,10 +183,7 @@ with sync_playwright() as pw:
     shot(pg, ig_end(total), 675, f'{PROMO}/instagram/{total:02d}_koniec.jpg', 92)
     b.close()
 # angielska strona: te same obrazki, opisy po angielsku (interfejs aplikacji na razie po polsku)
-EN_ALT = {'pulpit': 'Dashboard', 'zwierzaki': 'Pet list', 'profil': 'Pet profile – home measurements and health status', 'kuweta': 'Litter box statistics',
-          'purina': 'Purina faecal scale', 'terminy': 'Check-up due dates and history', 'dieta': 'Diet, physiotherapy and notes', 'wyniki': 'Result charts',
-          'leki': 'Medications and supplies', 'kalendarz': 'Calendar', 'przypomnienia': 'Reminders', 'import': 'Importing results',
-          'opieka-dzis': 'Daily care and caregiver levels', 'wspolpraca': 'Shared care', 'kopia': 'Backup and privacy', 'badania': 'Check-up schedule'}
+EN_ALT = {'pulpit': 'KitkuApp dashboard: health status of all pets and an overdue dog check-up', 'zwierzaki': 'List of cats and dogs with check-up due dates', 'profil': 'Cat profile: home measurements and health status with a result above range', 'kuweta': 'Cat litter box statistics: time between bowel movements and constipation risk', 'purina': 'Cat faeces scored on the Purina scale with a daily summary', 'terminy': 'Cat check-up due dates and visit history in the profile', 'dieta': 'Diet, physiotherapy and notes in a pet profile', 'wyniki': 'Blood test result chart with the reference range', 'leki': 'Pet medication by dosing time and remaining supply', 'kalendarz': 'Calendar of vet visits, check-up dates and symptoms', 'przypomnienia': 'Reminders for medication, daily care and low supplies', 'import': 'Importing vet test results from a PDF or photo', 'opieka-dzis': 'Daily pet care: care rings and caregiver level', 'wspolpraca': 'Shared pet care with other caregivers and a pet sitter', 'kopia': 'Data backup to Google Drive and privacy settings', 'badania': 'Check-up frequency settings for cats and dogs'}
 pe = os.path.join(ROOT, 'en/index.html')
 if os.path.exists(pe):
     en_cells = [c.replace('href="img/', 'href="../img/').replace('src="img/', 'src="../img/') for c in cells]

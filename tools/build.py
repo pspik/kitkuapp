@@ -18,7 +18,10 @@ h1{font-size:clamp(30px,5vw,40px);line-height:1.1;margin:8px 0 18px}.ver{border-
 .ver h2{font-size:20px;margin:0 0 4px}.ver h2 span{font-size:15px;font-weight:400;color:var(--mut);margin-left:8px}ul{padding-left:22px;margin:6px 0}li{margin:4px 0}"""
 page = f"""<!DOCTYPE html>
 <html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>KitkuApp – historia zmian</title><link rel="icon" href="../ikona.png">
+<title>KitkuApp – historia zmian</title><meta name="description" content="Historia wersji aplikacji KitkuApp – co nowego w każdej wersji, także ulepszenia zgłoszone przez użytkowników."><link rel="icon" href="../ikona.png">
+<link rel="canonical" href="https://pspik.github.io/kitkuapp/zmiany/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="KitkuApp"><meta property="og:url" content="https://pspik.github.io/kitkuapp/zmiany/"><meta property="og:title" content="KitkuApp – historia zmian"><meta property="og:description" content="Historia wersji aplikacji KitkuApp – co nowego w każdej wersji, także ulepszenia zgłoszone przez użytkowników."><meta property="og:image" content="https://pspik.github.io/kitkuapp/img/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="pl_PL">
+<meta name="twitter:card" content="summary_large_image">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>{STYLE}</style></head><body><main>
 <p><a href="../">← KitkuApp</a></p><h1>Historia zmian</h1>

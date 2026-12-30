@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://pspik.github.io/kitkuapp/</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://pspik.github.io/kitkuapp/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pspik.github.io/kitkuapp/en/"/>
+    <loc>https://kitku.app/</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://kitku.app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kitku.app/en/"/>
   </url>
   <url>
-    <loc>https://pspik.github.io/kitkuapp/en/</loc>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://pspik.github.io/kitkuapp/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pspik.github.io/kitkuapp/en/"/>
+    <loc>https://kitku.app/en/</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://kitku.app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kitku.app/en/"/>
   </url>
-  <url><loc>https://pspik.github.io/kitkuapp/podrecznik/</loc></url>
-  <url><loc>https://pspik.github.io/kitkuapp/zmiany/</loc></url>
-  <url><loc>https://pspik.github.io/kitkuapp/polityka-prywatnosci/</loc></url>
+  <url><loc>https://kitku.app/podrecznik/</loc></url>
+  <url><loc>https://kitku.app/zmiany/</loc></url>
+  <url><loc>https://kitku.app/polityka-prywatnosci/</loc></url>
 </urlset>

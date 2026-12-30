@@ -150,7 +150,7 @@ def ig_end(total):
     return page(f'''<div style="position:absolute;top:120px;left:0;right:0;text-align:center">{ICON(120)}
 <div style="color:#fff;font-size:40px;font-weight:800;letter-spacing:-.5px;margin-top:28px;line-height:1.15">Zadbaj o zdrowie<br>swojego stada</div>
 <div style="color:#E8C1CE;font-size:20px;margin-top:16px">Aplikacja na Androida · za darmo · bez reklam</div>
-<div style="display:inline-block;margin-top:34px;background:#fff;color:#123A52;font-size:21px;font-weight:700;padding:14px 26px;border-radius:999px;box-shadow:0 14px 34px rgba(0,0,0,.35)">pspik.github.io/kitkuapp</div>
+<div style="display:inline-block;margin-top:34px;background:#fff;color:#123A52;font-size:21px;font-weight:700;padding:14px 26px;border-radius:999px;box-shadow:0 14px 34px rgba(0,0,0,.35)">kitku.app</div>
 <div style="color:rgba(255,255,255,.7);font-size:15px;margin-top:22px">Opis funkcji, podręcznik i link do pobrania</div></div>
 <div class="n">{total}/{total}</div>''', 675)
 

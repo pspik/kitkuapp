@@ -19,7 +19,7 @@ background:radial-gradient(ellipse at 15% 0%,rgba(20,120,130,.55),transparent 60
  <div style="display:flex;align-items:center;gap:16px;font-size:34px;font-weight:800"><img src="{png('ikona.png')}" style="width:64px;height:64px;border-radius:50%">KitkuApp</div>
  <div style="font-size:54px;font-weight:800;line-height:1.05;letter-spacing:-.02em;margin-top:28px">{h}</div>
  <div style="font-size:24px;line-height:1.4;color:#E8C1CE;margin-top:22px">{sub}</div>
- <div style="margin-top:30px;display:inline-block;align-self:flex-start;background:#fff;color:#123A52;font-size:20px;font-weight:700;padding:12px 22px;border-radius:999px">pspik.github.io/kitkuapp</div>
+ <div style="margin-top:30px;display:inline-block;align-self:flex-start;background:#fff;color:#123A52;font-size:20px;font-weight:700;padding:12px 22px;border-radius:999px">kitku.app</div>
 </div>
 <div style="{PH};left:690px;top:90px;transform:rotate(-6deg)"><img src="{b64('img/02_zwierzaki.jpg')}" style="width:100%;border-radius:21px;display:block"></div>
 <div style="{PH};left:870px;top:40px;z-index:2"><img src="{b64('img/01_pulpit.jpg')}" style="width:100%;border-radius:21px;display:block"></div>

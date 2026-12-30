@@ -100,7 +100,7 @@ COVER = f'''<div style="position:absolute;top:50%;left:0;right:0;transform:trans
 END = f'''<div style="position:absolute;top:50%;left:0;right:0;transform:translateY(-50%);text-align:center;font-family:Inter,system-ui,sans-serif">{ICON(96)}
 <div style="color:#fff;font-size:34px;font-weight:800;letter-spacing:-.5px;margin-top:22px;line-height:1.15">Zadbaj o zdrowie<br>swojego stada</div>
 <div style="color:#E8C1CE;font-size:17px;margin-top:12px">Aplikacja na Androida · za darmo · bez reklam</div>
-<div style="display:inline-block;margin-top:24px;background:#fff;color:#123A52;font-size:18px;font-weight:700;padding:12px 22px;border-radius:999px;box-shadow:0 14px 34px rgba(0,0,0,.35)">pspik.github.io/kitkuapp</div>
+<div style="display:inline-block;margin-top:24px;background:#fff;color:#123A52;font-size:18px;font-weight:700;padding:12px 22px;border-radius:999px;box-shadow:0 14px 34px rgba(0,0,0,.35)">kitku.app</div>
 <div style="color:#fff;font-size:20px;font-weight:700;margin-top:16px">Link w bio ↑</div></div>'''
 shutil.rmtree(OUT, ignore_errors=True); os.makedirs(OUT)
 with sync_playwright() as pw:

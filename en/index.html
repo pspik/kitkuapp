@@ -218,8 +218,8 @@ document.getElementById('next').onclick=()=>sh.scrollBy({left:step(),behavior:'s
 const f=document.getElementById('f'),msg=document.getElementById('msg');
 f.addEventListener('submit',async e=>{e.preventDefault();const b=f.querySelector('button');b.disabled=true;msg.textContent='Sending…';
 try{const r=await fetch(f.action,{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)});const j=await r.json().catch(()=>({}));
-if(r.ok&&String(j.success)!=='false'){f.reset();msg.textContent='Thank you! Your message has been sent.'}else throw 0}
-catch{msg.textContent='Sending failed. Please e-mail kitkuapp@gmail.com directly.'}finally{b.disabled=false}});
+if(r.ok&&String(j.success)!=='false'){f.reset();msg.textContent='Thank you! Your message has been sent.'}else throw new Error((j&&j.message)||('HTTP '+r.status))}
+catch(err){console.warn('FormSubmit',err);msg.textContent='Sending failed. Please e-mail kitkuapp@gmail.com directly. ('+(err&&err.message||'')+')'}finally{b.disabled=false}});
 }
 </script>
 <script data-goatcounter="https://kitkuapp.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>

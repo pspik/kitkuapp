@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 1.8.2 — 31.12.2026
+- Podsumowanie roku: obrazki w formacie relacji (1080×1920) z wolnym miejscem u góry i na dole – Instagram i Facebook nie zasłaniają już treści.
+
 ## 1.8.1 — 31.12.2026
 - Objawy behawioralne: ocena świądu jako kafelek obok pozostałych objawów, z ostatnim wynikiem.
 - Po miesiącu używania aplikacja jednorazowo poprosi o ocenę w Google Play.

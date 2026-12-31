@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 1.9.1 — 31.12.2026 (poprawka po opinii od użytkownika)
+- Okna formularzy na Pixelach z Androidem 16 i 17: przyciski „Anuluj” i „Zapisz” nad przyciskami systemu, nie pod nimi.
+
 ## 1.9.0 — 31.12.2026 (na prośbę użytkownika)
 - Leki, dobrostan i czynności w domu: jeden schemat „co N dni / tygodni / miesięcy”, np. lek co 8 tygodni bez przeliczania na dni. Miesiące liczone tego samego dnia miesiąca.
 - Okna formularzy nie chowają się już pod przyciskami Androida (m.in. Pixel z Androidem 16 i 17).

@@ -1,5 +1,10 @@
 # Historia zmian KitkuApp
 
+## 1.9.2 — 31.12.2026 (poprawka po opinii od użytkownika)
+- Okna formularzy zajmują najwyżej 80% wysokości ekranu, więc przyciski „Anuluj” i „Zapisz” nie chowają się pod przyciskami systemu (Pixel z Androidem 17).
+- Krótszy formularz kału: opis typu w skali Purina widać tylko przy wybranym typie.
+- Krótszy formularz objawu gastrycznego: leki pod przyciskiem „+ Zastosowano lek”, dodatkowe informacje zwinięte.
+
 ## 1.9.1 — 31.12.2026 (poprawka po opinii od użytkownika)
 - Okna formularzy na Pixelach z Androidem 16 i 17: przyciski „Anuluj” i „Zapisz” nad przyciskami systemu, nie pod nimi.
 

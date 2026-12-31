@@ -1,5 +1,9 @@
 # Historia zmian KitkuApp
 
+## 1.9.0 — 31.12.2026 (na prośbę użytkownika)
+- Leki, dobrostan i czynności w domu: jeden schemat „co N dni / tygodni / miesięcy”, np. lek co 8 tygodni bez przeliczania na dni. Miesiące liczone tego samego dnia miesiąca.
+- Okna formularzy nie chowają się już pod przyciskami Androida (m.in. Pixel z Androidem 16 i 17).
+
 ## 1.8.2 — 31.12.2026
 - Podsumowanie roku: obrazki w formacie relacji (1080×1920) z wolnym miejscem u góry i na dole – Instagram i Facebook nie zasłaniają już treści.
 

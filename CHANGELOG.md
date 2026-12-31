@@ -1,5 +1,10 @@
 # Historia zmian KitkuApp
 
+## 1.8.1 — 31.12.2026
+- Objawy behawioralne: ocena świądu jako kafelek obok pozostałych objawów, z ostatnim wynikiem.
+- Po miesiącu używania aplikacja jednorazowo poprosi o ocenę w Google Play.
+- Linki do strony, podręcznika i polityki prywatności prowadzą pod nowy adres kitku.app.
+
 ## 1.8.0 — 30.12.2026 (na prośbę użytkownika)
 - Treningi psa w sekcji Dobrostan: agility, nosework, mantrailing, obedience, canicross i inne dyscypliny albo własna nazwa.
 - Trening ma dni tygodnia, godzinę, czas trwania i miejsce. Przypomnienie przychodzi z wyprzedzeniem: o czasie, 30 min, 1 h, 2 h przed albo dzień wcześniej.

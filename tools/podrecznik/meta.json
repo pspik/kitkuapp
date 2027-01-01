@@ -161,7 +161,7 @@
    ],
    [
     3,
-    "<b>+ Zwierzak</b>: gatunek (kot albo pies), imię, data urodzenia (dokładna lub przybliżona), rasa, umaszczenie, waga, chip (jeśli nie masz numeru w książeczce, powinien mieć go weterynarz albo schronisko; weterynarz może też odczytać go czytnikiem). Dla psa aplikacja stosuje psie normy i przypomnienia."
+    "<b>+ Zwierzak</b>: gatunek (kot albo pies), imię, data urodzenia (dokładna lub przybliżona), rasa, umaszczenie, waga, chip (jeśli nie masz numeru w książeczce, powinien mieć go weterynarz albo schronisko; weterynarz może też odczytać go czytnikiem). Opcjonalnie lekarz prowadzący z telefonem i ubezpieczenie. Dla psa aplikacja stosuje psie normy i przypomnienia."
    ]
   ]
  },
@@ -174,6 +174,10 @@
    "1": [
     93.05,
     1.9
+   ],
+   "18": [
+    30.77,
+    5.47
    ],
    "14": [
     5.13,
@@ -238,6 +242,10 @@
     "Ołówek otwiera <b>edycję danych</b> zwierzaka (imię, gatunek, data urodzenia, zdjęcie…) i usuwanie. Przed usunięciem aplikacja proponuje zapisać pełną kartotekę zwierzaka do osobnego pliku – żeby zachować informacje albo przekazać je nowej rodzinie (np. z domu tymczasowego); plik wczyta „Importuj zwierzęta”. Po przewinięciu profilu imię zwierzaka zostaje przypięte u góry ekranu."
    ],
    [
+    18,
+    "<b>Lekarz prowadzący</b> – widać tylko po wpisaniu telefonu w edycji zwierzaka (każdy zwierzak może mieć innego lekarza). Dotknięcie otwiera wybieranie numeru. Ten sam numer ma przycisk „Zadzwoń” w „Wymaga uwagi” i trafia do kartoteki PDF."
+   ],
+   [
     15,
     "<b>Kolejność i widoczność sekcji</b> (przycisk na dole zakładki „Stan zdrowia”) – strzałkami zmieniasz kolejność sekcji (Pomiary domowe, Stan zdrowia, Objawy gastryczne, Objawy behawioralne, Dieta, Fizjoterapia), polem wyboru ukrywasz te, których nie używasz. Ustawienie dotyczy wszystkich zwierzaków na tym telefonie i nie zmienia nic u współopiekunów."
    ],
@@ -279,7 +287,7 @@
    ],
    [
     9,
-    "<b>+ Objaw</b>: data (domyślnie dziś), biegunka, wymioty lub zmiana apetytu (przy wymiotach także rodzaj: piana, trawa, po jedzeniu, przetrawione jedzenie, kłak lub inne; przy apetycie: brak, zmniejszony, zwiększony, wybredność lub inne), opcjonalnie <b>zastosowany lek</b> z dawką (zapisze się jako lek podany jednorazowo w dniu objawu), ile razy i komentarz. Kolejny taki objaw z tego samego dnia dopisuje się do wspólnego wpisu – rośnie liczba, a rodzaje są w nawiasie. Biegunka dodaje też ocenę kału 7 w skali Purina. Aplikacja sama liczy dni od poprzedniego takiego objawu (biegunki od biegunki, wymioty od wymiotów) i dopisuje zmiany leków z ostatnich 2 tygodni oraz diety z ostatniego miesiąca. Ilość trafia na wykres w Pomiarach domowych, a objaw – do historii wpisów. Kafelki na górze pokazują, ile dni minęło od ostatniej biegunki i ostatnich wymiotów. Dotknięcie objawu na liście otwiera ten sam formularz do poprawki, z przyciskiem „Usuń”."
+    "<b>+ Objaw</b>: data (domyślnie dziś), biegunka, wymioty lub zmiana apetytu (przy wymiotach także rodzaj: piana, trawa, po jedzeniu, przetrawione jedzenie, kłak lub inne; przy apetycie: brak, zmniejszony, zwiększony, wybredność lub inne), opcjonalnie <b>+ Zastosowano lek</b> z dawką (zapisze się jako lek podany jednorazowo w dniu objawu), ile razy i komentarz. Kolejny taki objaw z tego samego dnia dopisuje się do wspólnego wpisu – rośnie liczba, a rodzaje są w nawiasie. Biegunka dodaje też ocenę kału 7 w skali Purina. Aplikacja sama liczy dni od poprzedniego takiego objawu (biegunki od biegunki, wymioty od wymiotów) i dopisuje zmiany leków z ostatnich 2 tygodni oraz diety z ostatniego miesiąca. Ilość trafia na wykres w Pomiarach domowych, a objaw – do historii wpisów. Kafelki na górze pokazują, ile dni minęło od ostatniej biegunki i ostatnich wymiotów. Dotknięcie objawu na liście otwiera ten sam formularz do poprawki, z przyciskiem „Usuń”."
    ],
    [
     11,
@@ -569,7 +577,7 @@
    ],
    [
     2,
-    "Ołówek: <b>edycja leku</b> (godzina, dawka, co ile dni, okres, zapas)."
+    "Ołówek: <b>edycja leku</b> (godzina, dawka, co ile dni, tygodni lub miesięcy, okres, zapas)."
    ],
    [
     8,
@@ -923,7 +931,7 @@
    ],
    [
     5,
-    "W <b>trybie współpracy</b> karta ma też sekcję <b>Współpraca</b>: pasek dzisiejszych czynności podzielony kolorami na opiekunów i słupki ostatnich 7 dni (✓ – pełny dzień u wszystkich zwierzaków), a w „Najbliższe do podania” przy odhaczonej pozycji widać inicjał osoby, która ją odhaczyła. Tydzień z codziennie pełnymi kółkami, w którym odhaczało co najmniej dwoje opiekunów, liczy się do odznaki „Wspólny cel”. <b>Odznaki</b> – widać tylko zdobyte (dalsze poziomy już tak). Każda ma do pięciu poziomów: brąz, srebro, złoto, platyna, diament. Cyfra w rogu to zdobyty poziom, a turkusowy pasek – postęp do następnego; najwyższy poziom ma srebrną obwódkę. „Tydzień za tygodniem” zamiast cyfry liczy tygodnie, w których wszystkie zwierzaki miały codziennie pełne kółka. Dotknięcie odznaki pokazuje, co się liczy, i progi poziomów."
+    "W <b>trybie współpracy</b> karta ma też sekcję <b>Współpraca</b>: pasek dzisiejszych czynności podzielony kolorami na opiekunów i słupki ostatnich 7 dni (✓ – pełny dzień u wszystkich zwierzaków), a w „Najbliższe do podania” przy odhaczonej pozycji widać inicjał osoby, która ją odhaczyła. <b>Odznaki</b> – widać tylko zdobyte (dalsze poziomy już tak). Każda ma do pięciu poziomów: brąz, srebro, złoto, platyna, diament. Cyfra w rogu to zdobyty poziom, a turkusowy pasek – postęp do następnego; najwyższy poziom ma srebrną obwódkę. „Tydzień za tygodniem” zamiast cyfry liczy tygodnie, w których wszystkie zwierzaki miały codziennie pełne kółka. Dotknięcie odznaki pokazuje, co się liczy, i progi poziomów."
    ]
   ]
  }

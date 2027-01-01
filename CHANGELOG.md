@@ -1,5 +1,11 @@
 # Historia zmian KitkuApp
 
+## 1.10.0 — 01.01.2027
+- Lekarz prowadzący w danych zwierzaka: imię i nazwisko lub lecznica oraz telefon. W profilu pojawia się przycisk z nazwą lekarza – dotknięcie otwiera wybieranie numeru.
+- „Wymaga uwagi”: przy zaległym badaniu i innych przypomnieniach przycisk „Zadzwoń” do lekarza prowadzącego.
+- Kartoteka PDF: lekarz prowadzący i telefon w danych zwierzaka.
+- Współpraca: drobne zmiany w opisie karty.
+
 ## 1.9.2 — 31.12.2026 (poprawka po opinii od użytkownika)
 - Okna formularzy zajmują najwyżej 80% wysokości ekranu, więc przyciski „Anuluj” i „Zapisz” nie chowają się pod przyciskami systemu (Pixel z Androidem 17).
 - Krótszy formularz kału: opis typu w skali Purina widać tylko przy wybranym typie.
@@ -279,7 +285,7 @@
 - Pulpit: do 6 zwierzaków mieści się w jednym wierszu (mniejsze kafelki z plakietką na zdjęciu), 7–12 w dwóch wyśrodkowanych wierszach, a dopiero przy większej liczbie kafelki przewijają się w bok.
 - Dobrostan: nowa czynność „Fizjoterapia w domu”.
 - Tryb grywalizacji we współpracy: w karcie Opiekun nowa sekcja Współpraca – kto ile odhaczył dziś i w ostatnich 7 dniach. W „Najbliższe do podania” przy odhaczonej pozycji widać inicjał osoby.
-- Nowa odznaka „Wspólny cel” – za tydzień z codziennie pełnymi kółkami osiągnięty razem ze współopiekunem.
+- Nowa odznaka dla współopiekunów.
 
 ## 0.74.2 — 22.12.2026
 - Porządki w kodzie: usunięty eksperymentalny asystent AI, testowany w osobnej wersji aplikacji.

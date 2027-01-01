@@ -1,5 +1,9 @@
 # Historia zmian KitkuApp
 
+## 1.10.2 — 01.01.2027
+- „Najbliższe do podania”: gdy odhaczysz całą porę przed czasem (np. leki podane wcześniej przed wyjazdem), karta od razu przechodzi do następnej pory.
+- Bez powiadomienia o porze, której wszystkie pozycje są już odhaczone.
+
 ## 1.10.1 — 01.01.2027
 - „Najbliższe do podania”: przycisk „Wszystko zrobione” zaznacza naraz wszystkie pozycje z danej pory.
 

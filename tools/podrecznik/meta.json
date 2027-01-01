@@ -690,7 +690,7 @@
     20.16
    ],
    "7": [
-    46.47,
+    50.49,
     23.17
    ],
    "10": [
@@ -749,7 +749,7 @@
    ],
    [
     6,
-    "<b>Wyszukiwarka</b> na górze – wpisz nazwę, a lista parametrów pokaże się od razu (działa też na inne nazwy, np. „hematokryt” → HCT; gwiazdka przypina). Skrót <b>„Wszystkie”</b> otwiera listę wszystkich parametrów. Lista jest pogrupowana jak badania (sekcje na początku zwinięte) i pokazuje ostatnią wartość. Pod skrótem stoi pełna nazwa, np. WBC – leukocyty (krwinki białe); widać ją też nad wykresem. Na końcu sekcji morfologii są „Rozmazy krwi” – opisy mikroskopowe od najnowszych. Ten sam parametr z różnych laboratoriów jest na jednym wykresie. Skrót „Szachownica moczu” pokazuje wyniki opisowe bez norm (barwa, przejrzystość, pasek, osad) jako kolorowe pola w kolejnych badaniach – od „brak” do „liczne !”. Dotknięcie pola pokazuje oryginalny zapis."
+    "<b>Wyszukiwarka</b> na górze – wpisz nazwę, a lista parametrów pokaże się od razu (działa też na inne nazwy, np. „hematokryt” → HCT; gwiazdka przypina). Skrót <b>„Wszystkie”</b> otwiera listę wszystkich parametrów. Lista jest pogrupowana jak badania (sekcje na początku zwinięte) i pokazuje ostatnią wartość. Pod skrótem stoi pełna nazwa, np. WBC – leukocyty (krwinki białe); widać ją też nad wykresem. Na końcu sekcji morfologii są „Rozmazy krwi” – opisy mikroskopowe od najnowszych. Ten sam parametr z różnych laboratoriów jest na jednym wykresie. Skrót „Szachownica moczu” pokazuje wyniki opisowe bez norm (barwa, przejrzystość, pasek, osad) jako kolorowe pola w kolejnych badaniach (najnowsze z lewej) – od „brak” do „liczne !”. Na górze ciężar właściwy z wartością w polu: niebieskie poniżej normy, zielone w normie, czerwone powyżej. Dotknięcie pola pokazuje oryginalny zapis."
    ],
    [
     9,
@@ -923,7 +923,7 @@
    ],
    [
     3,
-    "W <b>Najbliższe do podania</b> odhaczasz kółkiem podany lek albo wykonaną czynność; nad listą jest licznik „Wykonane”. Pora, która już minęła, zostaje w karcie, dopóki nie odhaczysz wszystkiego. Jeśli dziś minęła wcześniejsza pora z czymś nieodhaczonym, nad kartą pojawia się pasek <b>Pominięte do weryfikacji</b> – po rozwinięciu lista od początku dnia, „Podane wszystkie” i „Ukryj na dziś”. Gdy w karcie została miniona pora z czymś niezrobionym, przycisk <b>Przesuń pominięte na później</b> przenosi resztę do tego paska, a karta od razu pokazuje kolejną porę (tylko na tym telefonie, do końca dnia). Przycisk w powiadomieniu odhacza całą porę."
+    "W <b>Najbliższe do podania</b> odhaczasz kółkiem podany lek albo wykonaną czynność; nad listą jest licznik „Wykonane”, a pod listą przycisk <b>Wszystko zrobione</b> – zaznacza naraz całą porę. Pora odhaczona przed czasem (np. przed wyjazdem) znika z karty – pokazuje się następna, a powiadomienia o niej już nie będzie. Pora, która już minęła, zostaje w karcie, dopóki nie odhaczysz wszystkiego. Jeśli dziś minęła wcześniejsza pora z czymś nieodhaczonym, nad kartą pojawia się pasek <b>Pominięte do weryfikacji</b> – po rozwinięciu lista od początku dnia, „Podane wszystkie” i „Ukryj na dziś”. Gdy w karcie została miniona pora z czymś niezrobionym, przycisk <b>Przesuń pominięte na później</b> przenosi resztę do tego paska, a karta od razu pokazuje kolejną porę (tylko na tym telefonie, do końca dnia). Przycisk w powiadomieniu odhacza całą porę."
    ],
    [
     4,

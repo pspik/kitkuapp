@@ -1,5 +1,10 @@
 # Historia zmian KitkuApp
 
+## 1.10.3 — 01.01.2027
+- Wyniki: skróty (Wszystkie, Szachownica moczu, Obrazowe i HP, ostatni parametr) w równych kafelkach po dwa w rzędzie.
+- Profil: kafelki Wiek, Urodzony/Urodzona i Waga tej samej wysokości.
+- Szachownica moczu: najnowsze badania z lewej, a na górze ciężar właściwy z wartością – niebieskie poniżej normy, zielone w normie, czerwone powyżej.
+
 ## 1.10.2 — 01.01.2027
 - „Najbliższe do podania”: gdy odhaczysz całą porę przed czasem (np. leki podane wcześniej przed wyjazdem), karta od razu przechodzi do następnej pory.
 - Bez powiadomienia o porze, której wszystkie pozycje są już odhaczone.

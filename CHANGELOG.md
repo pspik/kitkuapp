@@ -1,5 +1,12 @@
 # Historia zmian KitkuApp
 
+## 1.10.5 — 01.01.2027
+- Szachownica moczu: nowy wiersz „Posiew” – czerwone pole, gdy wyhodowano jakikolwiek drobnoustrój, zielone, gdy wszystkie posiewy są ujemne. Dotknięcie pokazuje listę posiewów.
+- Stosunek białko/kreatynina (UPC) w osobnym wierszu z wartością w polu i oceną wg IRIS. Dotknięcie pokazuje białko, kreatyninę i stosunek.
+- Wiersz „Białko (pasek)” pokazuje tylko wynik z paska – już nie liczbę z badania UPC.
+- Wyniki paska, które w PDF trafiły pod „Opis wizyty”, są rozpoznawane jako badanie moczu. Zapisy „neg.”, „norm” i „poz.” mają teraz ocenę.
+- Norma dla azotynów.
+
 ## 1.10.4 — 01.01.2027
 - Badanie moczu: wbudowane normy dla kota i psa, gdy lecznica ich nie podaje – także dla nazw z kart wizyt („Gęstość względna”, „Odczyn (pH)”, „Krew w moczu”, „Osad: …”, skróty GLU, KET, BIL, BLD, PRO, UBG).
 - Nowe normy opisowe: barwa (żółta – od słomkowej do bursztynowej) i przejrzystość (przejrzysty).

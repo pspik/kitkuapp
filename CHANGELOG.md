@@ -1,5 +1,8 @@
 # Historia zmian KitkuApp
 
+## 1.10.1 — 01.01.2027
+- „Najbliższe do podania”: przycisk „Wszystko zrobione” zaznacza naraz wszystkie pozycje z danej pory.
+
 ## 1.10.0 — 01.01.2027
 - Lekarz prowadzący w danych zwierzaka: imię i nazwisko lub lecznica oraz telefon. W profilu pojawia się przycisk z nazwą lekarza – dotknięcie otwiera wybieranie numeru.
 - „Wymaga uwagi”: przy zaległym badaniu i innych przypomnieniach przycisk „Zadzwoń” do lekarza prowadzącego.

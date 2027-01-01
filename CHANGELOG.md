@@ -1,5 +1,11 @@
 # Historia zmian KitkuApp
 
+## 1.10.4 — 01.01.2027
+- Badanie moczu: wbudowane normy dla kota i psa, gdy lecznica ich nie podaje – także dla nazw z kart wizyt („Gęstość względna”, „Odczyn (pH)”, „Krew w moczu”, „Osad: …”, skróty GLU, KET, BIL, BLD, PRO, UBG).
+- Nowe normy opisowe: barwa (żółta – od słomkowej do bursztynowej) i przejrzystość (przejrzysty).
+- Szachownica moczu: odczyn (pH) pod ciężarem właściwym oraz białko z paska.
+- Poprawianie wyniku opisowego (np. barwy) nie wymaga już liczbowej normy.
+
 ## 1.10.3 — 01.01.2027
 - Wyniki: skróty (Wszystkie, Szachownica moczu, Obrazowe i HP, ostatni parametr) w równych kafelkach po dwa w rzędzie.
 - Profil: kafelki Wiek, Urodzony/Urodzona i Waga tej samej wysokości.

@@ -675,51 +675,51 @@
   "slug": "wykresy",
   "title": "Results",
   "intro": "Charts of results over time with the normal range marked, plus imaging reports.",
-  "h": 1295,
+  "h": 1332,
   "taps": {
    "1": [
     5.13,
-    5.95
+    5.78
    ],
    "6": [
     5.13,
-    15.68
+    15.24
    ],
    "9": [
     5.13,
-    19.15
+    18.62
    ],
    "7": [
     51.79,
-    22.01
+    21.4
    ],
    "10": [
     5.13,
-    26.41
+    28.45
    ],
    "5": [
     5.13,
-    35.14
+    36.94
    ],
    "11": [
     5.13,
-    53.75
+    55.03
    ],
    "3": [
     8.46,
-    59.46
+    60.59
    ],
    "2": [
     17.75,
-    59.15
+    60.29
    ],
    "4": [
     8.46,
-    62.24
+    63.29
    ],
    "8": [
     8.46,
-    77.22
+    77.85
    ]
   },
   "steps": [
@@ -753,7 +753,7 @@
    ],
    [
     9,
-    "<b>Shortcuts</b>: all parameters, urinalysis grid, imaging and histopathology, blood smears (if there are any) and the last viewed parameter. <b>Imaging and histopathology</b> – ultrasound, X-ray, CT, echocardiogram, histopathology and cytology, newest first, grouped by year, with the type from the title (e.g. thyroid ultrasound), “✓ Normal result” or the abnormal findings you entered, and your notes. Tap one to open the entry with the full report in a single “Description” field. Swipe sideways (or use “‹ Newer” / “Older ›”) to open the neighbouring test. Kidney measurements from ultrasound reports do not create charts."
+    "<b>Shortcuts</b>: all parameters, urinalysis grid, imaging and histopathology, blood smears and faecal tests (if there are any) and the last viewed parameter. <b>Faecal tests</b> – a table like the urinalysis grid: Giardia, flotation, Lugol’s iodine and occult blood (“–” negative, red “+” positive), plus consistency and colour in words. “pooled” under the date marks a pooled sample: when the printout mentions a sample from all cats, you select the pets during import and each gets a copy of the faecal result. The same “Faecal test also applies to” field is in the entry. <b>Imaging and histopathology</b> – ultrasound, X-ray, CT, echocardiogram, histopathology and cytology, newest first, grouped by year, with the type from the title (e.g. thyroid ultrasound), “✓ Normal result” or the abnormal findings you entered, and your notes. Tap one to open the entry with the full report in a single “Description” field. Swipe sideways (or use “‹ Newer” / “Older ›”) to open the neighbouring test. Kidney measurements from ultrasound reports do not create charts."
    ],
    [
     10,

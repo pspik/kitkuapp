@@ -675,51 +675,51 @@
   "slug": "wykresy",
   "title": "Wyniki",
   "intro": "Wykresy wyników w czasie – z zaznaczoną normą – oraz opisy badań obrazowych.",
-  "h": 1230,
+  "h": 1267,
   "taps": {
    "1": [
     5.13,
-    6.26
+    6.08
    ],
    "6": [
     5.13,
-    16.5
+    16.02
    ],
    "9": [
     5.13,
-    20.16
+    19.57
    ],
    "7": [
     50.49,
-    23.17
+    22.49
    ],
    "10": [
     5.13,
-    26.5
+    28.65
    ],
    "5": [
     5.13,
-    35.69
+    37.57
    ],
    "11": [
     5.13,
-    52.6
+    53.99
    ],
    "3": [
     8.46,
-    57.32
+    58.56
    ],
    "2": [
     17.75,
-    56.99
+    58.25
    ],
    "4": [
     8.46,
-    60.24
+    61.4
    ],
    "8": [
     8.46,
-    76.02
+    76.72
    ]
   },
   "steps": [
@@ -753,7 +753,7 @@
    ],
    [
     9,
-    "<b>Skróty</b>: wszystkie parametry, szachownica moczu, badania obrazowe i histopatologia, rozmazy krwi (gdy są) i ostatnio oglądany parametr. <b>Badania obrazowe i histopatologia</b> – USG, RTG, tomografia, echo serca, histopatologia i cytologia od najnowszych, pogrupowane latami – z rodzajem z tytułu (np. „USG tarczycy”), przy każdym „✓ Wynik prawidłowy” albo wpisane nieprawidłowości oraz Twoje notatki. Dotknięcie otwiera wpis z całym opisem badania w jednym polu „Opis”. Przesunięcie w bok (albo „‹ Nowsze” / „Starsze ›”) otwiera sąsiednie badanie. Pomiary nerek z opisów USG nie tworzą wykresów."
+    "<b>Skróty</b>: wszystkie parametry, szachownica moczu, badania obrazowe i histopatologia, rozmazy krwi i badania kału (gdy są) oraz ostatnio oglądany parametr. <b>Badania kału</b> – tabela jak szachownica moczu: Giardia, flotacja, biolugol i krew utajona („–” ujemny, czerwony „+” dodatni) oraz konsystencja i barwa słowami. „stado” pod datą oznacza próbkę zbiorczą: gdy wydruk mówi o próbce od wszystkich kotów, przy imporcie zaznaczasz zwierzęta, a każde dostaje kopię wyniku kału. To samo pole „Badanie kału dotyczy też” jest we wpisie. <b>Badania obrazowe i histopatologia</b> – USG, RTG, tomografia, echo serca, histopatologia i cytologia od najnowszych, pogrupowane latami – z rodzajem z tytułu (np. „USG tarczycy”), przy każdym „✓ Wynik prawidłowy” albo wpisane nieprawidłowości oraz Twoje notatki. Dotknięcie otwiera wpis z całym opisem badania w jednym polu „Opis”. Przesunięcie w bok (albo „‹ Nowsze” / „Starsze ›”) otwiera sąsiednie badanie. Pomiary nerek z opisów USG nie tworzą wykresów."
    ],
    [
     10,

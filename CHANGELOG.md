@@ -1,5 +1,12 @@
 # Historia zmian KitkuApp
 
+## 1.12.0 — 02.01.2027
+- Nowy ekran „Badania kału” w Wynikach (piąty przycisk): Giardia, flotacja, biolugol i krew utajona jako „–” (ujemny) albo czerwony „+” (dodatni), do tego konsystencja i barwa.
+- Import rozpoznaje badania kału z tabel wyników, z wiersza „Test na krew utajoną w kale” i ze zdań w opisie badania („Badanie kału: GIARDIA – Negatywny”).
+- Próbka zbiorcza: gdy wydruk mówi o próbce „wszystkich kotów”, przy imporcie zaznaczasz zwierzęta, a każde dostaje kopię wyniku kału. To samo pole „Badanie kału dotyczy też” jest we wpisie.
+- Szachownica moczu: erytrocyty i inne elementy osadu opisane jako „luźno / gęsto pokrywają pole widzenia” trafiają na skalę (liczne), a nie do „zapisu spoza słownika”.
+- Ponowny import kartoteki rozpoznaje wizyty już zapisane, także gdy zmieniono w nich tytuł, opis albo badania – po usunięciu jednego błędnego wpisu wraca tylko on.
+
 ## 1.11.1 — 02.01.2027
 - Szachownica moczu: badania z dni oddalonych najwyżej o 3 dni (np. badanie ogólne i UPC dzień później) w jednej kolumnie, z dopiskiem „+1 d” pod datą.
 - Posiew opisany zdaniami („nie stwierdzono wzrostu drobnoustrojów”) i zapisany jako wiersz badania moczu trafia do wiersza „Posiew”.

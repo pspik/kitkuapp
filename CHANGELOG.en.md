@@ -2,6 +2,13 @@
 
 Dates and “user feedback” notes come from CHANGELOG.md. Each version has the same number of points as the Polish file.
 
+## 1.12.0
+- New “Faecal tests” screen in Results (fifth button): Giardia, flotation, Lugol’s iodine and occult blood as “–” (negative) or a red “+” (positive), plus consistency and colour.
+- Import recognises faecal tests in result tables, in the “Faecal occult blood test” row and in sentences in the examination notes (“Faecal test: GIARDIA – Negative”).
+- Pooled sample: when the printout mentions a sample from “all cats”, you select the pets during import and each gets a copy of the faecal result. The same “Faecal test also applies to” field is in the entry.
+- Urinalysis grid: red blood cells and other sediment elements described as “loosely / densely covering the field of view” now go on the scale (many) instead of “text outside the dictionary”.
+- Importing a records file again recognises visits already saved, even if you changed their title, description or tests – after you delete one wrong entry, only that one comes back.
+
 ## 1.11.1
 - Urinalysis grid: tests up to 3 days apart (e.g. a urinalysis and UPC a day later) share one column, marked “+1 d” under the date.
 - A culture described in sentences (“no bacterial growth”) and saved as a urinalysis row now appears in the “Culture” row.

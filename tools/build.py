@@ -71,7 +71,11 @@ idx.write_text(s, encoding="utf-8")
 en = root / "en" / "index.html"
 if en.exists():
     e = en.read_text(encoding="utf-8")
-    en.write_text(re.sub(r"<!--LICZNIK-->.*?<!--/LICZNIK-->", f"<!--LICZNIK-->{n}<!--/LICZNIK-->", e, flags=re.S), encoding="utf-8")
+    e = re.sub(r"<!--LICZNIK-->.*?<!--/LICZNIK-->", f"<!--LICZNIK-->{n}<!--/LICZNIK-->", e, flags=re.S)
+    # „What’s new” na angielskiej stronie: najnowsza wersja z CHANGELOG.en.md
+    news = f'<!--NEWS-->{en_block(*vers[0])}<p><a href="changelog/">Full list of changes</a></p><!--/NEWS-->'
+    e = re.sub(r"<!--NEWS-->.*?<!--/NEWS-->", lambda m: news, e, flags=re.S)
+    en.write_text(e, encoding="utf-8")
 print("wersji:", len(vers), "najnowsza:", vers[0][0])
 if brak:
     print("CHANGELOG.en.md – uzupełnij angielskie wpisy:\n  " + "\n  ".join(brak)); raise SystemExit(1)

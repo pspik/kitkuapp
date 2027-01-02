@@ -1,5 +1,7 @@
-import json, html, os
+import json, html, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.dirname(HERE))
+import menu
 # python3 build_page.py – podrecznik/index.html oraz (gdy jest meta_en.json) en/guide/index.html
 TX = {
  'pl': dict(meta='meta.json', out='../../podrecznik/index.html', up='../', alt='Ekran {} z przykładowymi danymi', title='Podręcznik użytkownika', url='podrecznik/', og='og.jpg', loc='pl_PL',
@@ -7,13 +9,13 @@ TX = {
    ogdesc='Jak korzystać z KitkuApp: pulpit, profil zwierzaka, import wyników, kalendarz, leki, przypomnienia i kopia zapasowa.', home='KitkuApp – strona główna',
    lead='Co można zrobić na każdym ekranie KitkuApp. Numery na zrzutach pokazują, gdzie dotknąć.',
    note='Zrzuty przedstawiają uproszczony wygląd aplikacji – mają zobrazować jej możliwości, więc szczegóły na telefonie mogą wyglądać nieco inaczej.',
-   foot='<a href="../">Strona główna</a> · <a href="../zmiany/">Lista zmian</a> · <a href="../polityka-prywatnosci/">Polityka prywatności</a>', homehref='../', nxt='Dalej', tabsl='Ekrany aplikacji'),
+   foot='<a href="../">Strona główna</a> · <a href="../zmiany/">Lista zmian</a> · <a href="../polityka-prywatnosci/">Polityka prywatności</a>', homehref='../', bar=('../en/guide/', ['../tworcy/', './', '../zmiany/', '../#kontakt']), nxt='Dalej', tabsl='Ekrany aplikacji'),
  'en': dict(meta='meta_en.json', out='../../en/guide/index.html', up='../../', alt='{} screen with sample data', title='User guide', url='en/guide/', og='og-en.jpg', loc='en_GB',
    desc='How to use KitkuApp: home screen, pet profile, history, importing results, calendar, medication and supplies, charts, reminders, backup.',
    ogdesc='How to use KitkuApp: home screen, pet profile, importing results, calendar, medication, reminders and backup.', home='KitkuApp – home page',
    lead='What you can do on each KitkuApp screen. The numbers on the pictures show where to tap.',
    note='The pictures show a simplified version of the app to give you an idea of what it can do, so details on your phone may look slightly different.',
-   foot='<a href="../">Home page</a> · <a href="../changelog/">List of changes</a> · <a href="../../polityka-prywatnosci/#en">Privacy policy</a>', homehref='../', nxt='Next', tabsl='App screens'),
+   foot='<a href="../">Home page</a> · <a href="../changelog/">List of changes</a> · <a href="../../polityka-prywatnosci/#en">Privacy policy</a>', homehref='../', bar=('../../podrecznik/', ['../team/', './', '../changelog/', '../#contact']), nxt='Next', tabsl='App screens'),
 }
 # Zakładki = ekrany z dolnego menu aplikacji + Ustawienia; podsekcje w kolejności czytania (przycisk „Dalej”)
 ICON = {
@@ -44,7 +46,7 @@ h1{font-size:clamp(30px,6vw,46px);line-height:1.1;margin:0}.lead{color:#F1D3DC;m
 header a{color:#fff}
 main{max-width:980px;margin:0 auto;padding:28px max(6vw,20px) 64px}
 a{color:var(--acc)}.mut{color:var(--mut);font-size:15px}
-.tabwrap{position:sticky;top:0;z-index:10;background:var(--bg);margin:10px calc(-1*max(6vw,20px)) 0;padding:0 max(6vw,20px);border-bottom:1px solid var(--line)}
+.tabwrap{position:sticky;top:60px;z-index:10;background:var(--bg);margin:10px calc(-1*max(6vw,20px)) 0;padding:0 max(6vw,20px);border-bottom:1px solid var(--line)}
 .tabs{display:grid;grid-template-columns:repeat(7,1fr);max-width:980px;margin:0 auto}
 .tb{color:var(--mut);text-decoration:none;font:600 11px/1.2 Inter,system-ui,sans-serif;letter-spacing:-.2px;padding:10px 0 8px;display:flex;flex-direction:column;align-items:center;gap:4px;border-bottom:3px solid transparent;min-width:0;text-align:center}
 .tb svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
@@ -57,10 +59,11 @@ a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 .js section.scr{border-top:0}.js section.scr.off{display:none}
 .next{display:inline-flex;margin:18px 0 0 12px;padding:8px 16px;border:1px solid var(--acc);border-radius:999px;text-decoration:none;font-weight:600;font-size:15px}
 .next:hover{background:var(--acc);color:light-dark(#fff,#172040)}
+@media (max-width:520px){.tabwrap{padding:0 4px}.tb{font-size:10px;letter-spacing:-.35px}.tb.on svg{width:40px}.subs{padding-left:16px;padding-right:16px}}
 @media (min-width:721px){.tb{font-size:13px;flex-direction:row;justify-content:center;gap:8px;padding:12px 0 10px}.tb.on svg{width:24px;height:24px;padding:0;background:none}}
 section.scr{border-top:1px solid var(--line);padding:26px 0 8px;display:grid;grid-template-columns:300px 1fr;gap:28px;align-items:start}
 section.scr h2{font-size:26px;margin:0 0 6px}
-.shot{position:relative;width:300px;border-radius:26px;overflow:hidden;box-shadow:0 10px 28px rgba(0,0,0,.22);border:6px solid #1b1f24;position:sticky;top:12px}
+.shot{position:relative;width:300px;border-radius:26px;overflow:hidden;box-shadow:0 10px 28px rgba(0,0,0,.22);border:6px solid #1b1f24;position:sticky;top:176px}
 .shot img{display:block;width:100%;height:auto}
 .tap{position:absolute;width:26px;height:26px;margin:-13px 0 0 -13px;opacity:.95;border-radius:50%;background:#D9A3B6;color:#172040;font:700 14px/26px Inter,sans-serif;text-align:center;box-shadow:0 0 0 2px #fff,0 2px 8px rgba(0,0,0,.35);cursor:pointer;z-index:2}
 .tap::after{content:"";position:absolute;inset:-2px;border-radius:50%;border:3px solid #D9A3B6;opacity:0;animation:ripple var(--cycle) ease-out infinite;animation-delay:var(--d)}
@@ -85,7 +88,7 @@ function show(id,move){const t=tabOf(id);if(!t)return;
  document.querySelectorAll('.subs a').forEach(a=>a.classList.toggle('on',a.hash==='#'+id));
  document.querySelectorAll('section.scr').forEach(x=>x.classList.toggle('off',x.id!==id));
  const on=document.querySelector('.subs.on a.on');if(on){const w=on.parentElement;w.scrollLeft=Math.max(0,on.offsetLeft-w.offsetLeft-24);}
- if(move)scrollTo({top:Math.min(scrollY,top0.offsetTop)});}
+ if(move)scrollTo({top:Math.min(scrollY,top0.offsetTop-60)});}
 document.querySelectorAll('.tb,.subs a,.next').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const id=a.hash.slice(1);show(id,true);history.replaceState(null,'','#'+id);}));
 addEventListener('hashchange',()=>show(location.hash.slice(1),true));
 const h=location.hash.slice(1);show(tabOf(h)?h:G.pulpit[0],false);if(tabOf(h))requestAnimationFrame(()=>scrollTo({top:0}));})();
@@ -132,7 +135,9 @@ for lang, t in TX.items():
 <meta property="og:type" content="website"><meta property="og:site_name" content="KitkuApp"><meta property="og:url" content="https://kitku.app/{t["url"]}"><meta property="og:title" content="{t["title"]} – KitkuApp"><meta property="og:description" content="{t["ogdesc"]}"><meta property="og:image" content="https://kitku.app/img/{t["og"]}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="{t["loc"]}">
 <meta name="twitter:card" content="summary_large_image">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-<style>{css}</style></head><body>
+<style>{css}
+{menu.BAR_CSS}</style></head><body>
+{menu.bar(lang, t['up'], t['homehref'], *t['bar'])}
 <header><div class="in"><div class="top"><a href="{t["homehref"]}"><img src="{t["up"]}ikona.png" alt="{t["home"]}" width="52" height="52"></a><h1>{t["title"]}</h1></div>
 <p class="lead">{t["lead"]}</p></div></header>
 <main>
@@ -140,6 +145,6 @@ for lang, t in TX.items():
 <div class="tabtop"></div><div class="tabwrap"><nav class="tabs" aria-label="{t["tabsl"]}">{tabs}</nav>{subs}</div>
 {"".join(secs)}
 <footer><p>{t["foot"]}</p></footer>
-</main><script>{js.replace("__G__", G)}</script><script data-goatcounter="https://kitkuapp.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></body></html>'''
+</main><script>{menu.JS}</script><script>{js.replace("__G__", G)}</script><script data-goatcounter="https://kitkuapp.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></body></html>'''
     open(os.path.join(HERE, t['out']), 'w').write(page)
     print(len(page))

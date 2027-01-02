@@ -1,7 +1,9 @@
 """Buduje stronę z CHANGELOG.md: zmiany/index.html (cała historia) i sekcję „Co nowego” w index.html.
 Uruchom po każdej zmianie aplikacji: python3 tools/build.py"""
-import html, re, pathlib
+import html, re, pathlib, sys
 root = pathlib.Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(root / "tools"))
+import menu
 md = (root / "CHANGELOG.md").read_text(encoding="utf-8")
 vers = []  # (nagłówek, [punkty])
 for line in md.splitlines():
@@ -23,10 +25,12 @@ page = f"""<!DOCTYPE html>
 <meta property="og:type" content="website"><meta property="og:site_name" content="KitkuApp"><meta property="og:url" content="https://kitku.app/zmiany/"><meta property="og:title" content="KitkuApp – historia zmian"><meta property="og:description" content="Historia wersji aplikacji KitkuApp – co nowego w każdej wersji, także ulepszenia zgłoszone przez użytkowników."><meta property="og:image" content="https://kitku.app/img/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="pl_PL">
 <meta name="twitter:card" content="summary_large_image">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-<style>{STYLE}</style></head><body><main>
-<p><a href="../">← KitkuApp</a></p><h1>Historia zmian</h1>
+<style>{STYLE}
+{menu.BAR_CSS}</style></head><body>
+{menu.bar('pl', '../', '../', '../en/changelog/', ['../tworcy/', '../podrecznik/', './', '../#kontakt'])}
+<main><h1>Historia zmian</h1>
 {"".join(block(h, i) for h, i in vers)}
-</main><script data-goatcounter="https://kitkuapp.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></body></html>
+</main><script>{menu.JS}</script><script data-goatcounter="https://kitkuapp.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></body></html>
 """
 (root / "zmiany" / "index.html").write_text(page, encoding="utf-8")
 # angielska historia: CHANGELOG.en.md (te same wersje i liczba punktów; daty i dopiski z polskiego pliku)
@@ -51,10 +55,12 @@ en_page = f"""<!DOCTYPE html>
 <meta property="og:type" content="website"><meta property="og:site_name" content="KitkuApp"><meta property="og:url" content="https://kitku.app/en/changelog/"><meta property="og:title" content="KitkuApp – list of changes"><meta property="og:description" content="{EN_DESC}"><meta property="og:image" content="https://kitku.app/img/og-en.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-<style>{STYLE}</style></head><body><main>
-<p><a href="../">← KitkuApp</a></p><h1>List of changes</h1>
+<style>{STYLE}
+{menu.BAR_CSS}</style></head><body>
+{menu.bar('en', '../../', '../', '../../zmiany/', ['../team/', '../guide/', './', '../#contact'])}
+<main><h1>List of changes</h1>
 {"".join(en_block(h, i) for h, i in vers)}
-</main><script data-goatcounter="https://kitkuapp.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></body></html>
+</main><script>{menu.JS}</script><script data-goatcounter="https://kitkuapp.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></body></html>
 """
 (root / "en" / "changelog").mkdir(exist_ok=True)
 (root / "en" / "changelog" / "index.html").write_text(en_page, encoding="utf-8")

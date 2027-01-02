@@ -108,4 +108,13 @@ for f, lang, hrefs in [("index.html", "pl", ["tworcy/", "podrecznik/", "zmiany/"
         if n != 1:
             sys.exit(f"{f}: brak znaczników <!--{tag}-->")
     p.write_text(s, encoding="utf-8")
-print("tworcy/, en/team/ i menu gotowe")
+# pasek na polityce prywatności (strona statyczna, znaczniki <!--BAR-->, <!--BARCSS-->, <!--BARJS-->)
+p = root / "polityka-prywatnosci/index.html"
+s = p.read_text(encoding="utf-8")
+for tag, val in [("BAR", menu.bar("pl", "../", "../", "#en", ["../tworcy/", "../podrecznik/", "../zmiany/", "../#kontakt"])),
+                 ("BARCSS", f"<style>{menu.BAR_CSS}</style>"), ("BARJS", f"<script>{menu.JS}</script>")]:
+    s, n = re.subn(rf"<!--{tag}-->.*?<!--/{tag}-->", lambda m: f"<!--{tag}-->{val}<!--/{tag}-->", s, flags=re.S)
+    if n != 1:
+        sys.exit(f"polityka: brak znaczników <!--{tag}-->")
+p.write_text(s, encoding="utf-8")
+print("tworcy/, en/team/, menu i pasek na polityce gotowe")

@@ -16,7 +16,7 @@ h1{font-size:clamp(30px,6vw,46px);line-height:1.1;margin:0}.lead{color:#F1D3DC;m
 header a{color:#fff}
 main{max-width:980px;margin:0 auto;padding:28px max(6vw,20px) 64px}
 a{color:var(--acc)}.mut{color:var(--mut);font-size:15px}
-.tabwrap{position:sticky;top:0;z-index:10;background:var(--bg);margin:10px calc(-1*max(6vw,20px)) 0;padding:0 max(6vw,20px);border-bottom:1px solid var(--line)}
+.tabwrap{position:sticky;top:60px;z-index:10;background:var(--bg);margin:10px calc(-1*max(6vw,20px)) 0;padding:0 max(6vw,20px);border-bottom:1px solid var(--line)}
 .tabs{display:grid;grid-template-columns:repeat(7,1fr);max-width:980px;margin:0 auto}
 .tb{color:var(--mut);text-decoration:none;font:600 11px/1.2 Inter,system-ui,sans-serif;letter-spacing:-.2px;padding:10px 0 8px;display:flex;flex-direction:column;align-items:center;gap:4px;border-bottom:3px solid transparent;min-width:0;text-align:center}
 .tb svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
@@ -29,10 +29,11 @@ a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 .js section.scr{border-top:0}.js section.scr.off{display:none}
 .next{display:inline-flex;margin:18px 0 0 12px;padding:8px 16px;border:1px solid var(--acc);border-radius:999px;text-decoration:none;font-weight:600;font-size:15px}
 .next:hover{background:var(--acc);color:light-dark(#fff,#172040)}
+@media (max-width:520px){.tabwrap{padding:0 4px}.tb{font-size:10px;letter-spacing:-.35px}.tb.on svg{width:40px}.subs{padding-left:16px;padding-right:16px}}
 @media (min-width:721px){.tb{font-size:13px;flex-direction:row;justify-content:center;gap:8px;padding:12px 0 10px}.tb.on svg{width:24px;height:24px;padding:0;background:none}}
 section.scr{border-top:1px solid var(--line);padding:26px 0 8px;display:grid;grid-template-columns:300px 1fr;gap:28px;align-items:start}
 section.scr h2{font-size:26px;margin:0 0 6px}
-.shot{position:relative;width:300px;border-radius:26px;overflow:hidden;box-shadow:0 10px 28px rgba(0,0,0,.22);border:6px solid #1b1f24;position:sticky;top:12px}
+.shot{position:relative;width:300px;border-radius:26px;overflow:hidden;box-shadow:0 10px 28px rgba(0,0,0,.22);border:6px solid #1b1f24;position:sticky;top:176px}
 .shot img{display:block;width:100%;height:auto}
 .tap{position:absolute;width:26px;height:26px;margin:-13px 0 0 -13px;opacity:.95;border-radius:50%;background:#D9A3B6;color:#172040;font:700 14px/26px Inter,sans-serif;text-align:center;box-shadow:0 0 0 2px #fff,0 2px 8px rgba(0,0,0,.35);cursor:pointer;z-index:2}
 .tap::after{content:"";position:absolute;inset:-2px;border-radius:50%;border:3px solid #D9A3B6;opacity:0;animation:ripple var(--cycle) ease-out infinite;animation-delay:var(--d)}
@@ -46,7 +47,26 @@ ol.steps li.hot .n{background:#0B5A64;color:#fff}
 @media (max-width:720px){section.scr{grid-template-columns:1fr}.shot{position:relative;top:0;margin:0 auto;width:min(300px,86vw)}}
 @media (prefers-reduced-motion:reduce){.tap::after{animation:none}}
 footer{border-top:1px solid var(--line);margin-top:30px;padding-top:14px}
-</style></head><body>
+
+.kbar{--bg:light-dark(#ffffff,#0F1520);--ink:light-dark(#16201c,#e7eeeb);--mut:light-dark(#56606a,#a3adbb);--line:light-dark(#dfe3ea,#263042);--card:light-dark(#f3f6f7,#18202e);--teal:#0B5A64;--pink:#E0AFC0;position:sticky;top:0;z-index:20;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);background:light-dark(rgba(255,255,255,.82),rgba(15,21,32,.82));border-bottom:1px solid var(--line);font-family:Inter,system-ui,sans-serif;line-height:1.4}
+.kbar .kin{position:relative;max-width:1180px;margin:0 auto;padding:0 max(5vw,18px);display:flex;align-items:center;gap:14px;height:60px}
+.kbar .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;color:var(--ink);text-decoration:none;margin-inline-end:auto}
+.kbar .logo img{width:32px;height:32px;border-radius:50%}
+.kbar .lang{white-space:nowrap;font-size:15px;font-weight:700;color:var(--mut);text-decoration:none;border:1.5px solid var(--line);border-radius:999px;padding:5px 12px}
+.kbar .lang b{color:var(--ink)}
+.kbar .lang:focus-visible,.kbar .logo:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+.mb{flex:none;width:42px;height:42px;border-radius:12px;border:1.5px solid var(--line);background:none;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;cursor:pointer;padding:0}
+.mb i{display:block;width:18px;height:2px;border-radius:2px;background:var(--ink);transition:transform .2s,opacity .2s}
+.mb[aria-expanded=true]{background:var(--teal);border-color:var(--teal)}.mb[aria-expanded=true] i{background:#fff}
+.mb[aria-expanded=true] i:nth-child(1){transform:translateY(7px) rotate(45deg)}.mb[aria-expanded=true] i:nth-child(2){opacity:0}.mb[aria-expanded=true] i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mb:focus-visible,.menu a:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+nav .in{position:relative}
+.menu{display:none;position:absolute;top:calc(100% + 6px);right:max(5vw,18px);width:min(330px,calc(100vw - 36px));background:var(--bg);border:1px solid var(--line);border-radius:18px;box-shadow:0 14px 40px rgba(0,0,0,.2);padding:8px}
+.menu.open{display:block}
+.menu a{display:flex;justify-content:flex-end;align-items:center;text-align:right;padding:13px 16px;border-radius:12px;font-weight:700;font-size:17px;color:var(--ink);text-decoration:none}
+.menu a+a{border-top:1px solid var(--line)}.menu a:hover{background:var(--card)}
+#dim{display:none;position:fixed;inset:0;z-index:19;background:rgba(10,20,30,.35)}#dim.open{display:block}</style></head><body>
+<div class="kbar"><div class="kin"><a class="logo" href="../"><img src="../../ikona.png" alt="" width="32" height="32">KitkuApp</a><a class="lang" href="../../podrecznik/" hreflang="pl" lang="pl" title="Polska wersja strony">PL · <b>EN</b></a><button class="mb" id="mb" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button><div class="menu" id="menu"><a href="../team/">Developer Team</a><a href="./">User guide</a><a href="../changelog/">Changelog</a><a href="../#contact">Contact</a></div></div></div><div id="dim"></div>
 <header><div class="in"><div class="top"><a href="../"><img src="../../ikona.png" alt="KitkuApp – home page" width="52" height="52"></a><h1>User guide</h1></div>
 <p class="lead">What you can do on each KitkuApp screen. The numbers on the pictures show where to tap.</p></div></header>
 <main>
@@ -82,7 +102,11 @@ footer{border-top:1px solid var(--line);margin-top:30px;padding-top:14px}
 <div class="shot"><img src="img/dane.jpg" alt="Settings – backup, sharing, app screen with sample data" width="780" height="3230" loading="lazy"><span class="tap" data-n="1" style="left:8.46%;top:13.44%;--d:0.0s" aria-hidden="true">1</span><span class="tap" data-n="2" style="left:8.46%;top:16.28%;--d:1.6s" aria-hidden="true">2</span><span class="tap" data-n="3" style="left:8.46%;top:24.4%;--d:3.2s" aria-hidden="true">3</span><span class="tap" data-n="4" style="left:5.13%;top:32.07%;--d:4.8s" aria-hidden="true">4</span><span class="tap" data-n="7" style="left:5.13%;top:55.91%;--d:9.6s" aria-hidden="true">7</span><span class="tap" data-n="9" style="left:8.46%;top:71.7%;--d:12.8s" aria-hidden="true">9</span><span class="tap" data-n="5" style="left:82.31%;top:75.88%;--d:6.4s" aria-hidden="true">5</span><span class="tap" data-n="8" style="left:82.31%;top:80.46%;--d:11.2s" aria-hidden="true">8</span><span class="tap" data-n="6" style="left:34.5%;top:87.68%;--d:8.0s" aria-hidden="true">6</span></div>
 <div><h2>Settings – backup, sharing, app</h2><p>The other Settings tabs: Backup, Sharing and App (appearance, game mode and about).</p><ol class="steps"><li data-n="1"><span class="n">1</span><span>Choose a backup file – new or existing (e.g. on Google Drive). Your data stays on your phone and in this file, nowhere else.</span></li><li data-n="2"><span class="n">2</span><span><b>Automatic backup</b> saves the file after every change to your data.</span></li><li data-n="3"><span class="n">3</span><span><b>Restore</b> loads data from a backup – e.g. on a new phone.</span></li><li data-n="4"><span class="n">4</span><span><b>Sharing</b> – shared data with other carers. Each person has their own file in the same cloud folder: the app writes only your changes to “your file” and only reads the other carers’ files (when it opens, when you return to it, every 15 minutes, in the background about once an hour and after “Refresh now”; right after opening, the files are checked a second time half a minute later). Ticking off from a notification goes to your file straight away. During a check, Home and Meds show “Checking for changes from your co-carers…”, and after merging, who changed what; if nothing has changed, “No new changes from your co-carers” appears briefly with the time of the last change in their files. If two people change the same entry, the newer version stays; deletions are passed on too. A new carer starts with an empty app and adds your file. Restoring a backup and deleting all data are turned off while sharing is on.</span></li><li data-n="7"><span class="n">7</span><span><b>Share a pet</b> – “Export pets” shows a list of pets; selecting one expands the sections: All data, Profile (always), Medication and care, Diets and physiotherapy, Results and tests, Home measurements and symptoms, Notes and To do. The recipient loads the KitkuApp file with “Import pets”, and a PDF can be read by someone without the app, such as a pet sitter. The pet’s photo is in the file; original PDFs and photos of results are not (only the results read from them). Import shows what is in the file; if the pet is already in the app, you choose whether to update it (new entries are added, matching ones are replaced by the file’s version) or add it as a new pet. Importing deletes nothing and can be undone.</span></li><li data-n="9"><span class="n">9</span><span><b>Język / Language</b> – Polish or English (beta). The change works straight away and applies only to this phone; your saved data does not change, and a co-carer can use the other language.</span></li><li data-n="5"><span class="n">5</span><span><b>Dark theme</b> – turn it on, off or leave it as on your phone.</span></li><li data-n="8"><span class="n">8</span><span><b>Game mode</b> (on by default) – each pet’s care rings (medication, care, observation) appear on Home, you tick off medication given and tasks done in “Next due”, and a new <b>Carer</b> tab shows your level, points and badges. Ticks are also shared with your co-carers; turning the mode off does not delete anything.</span></li><li data-n="6"><span class="n">6</span><span>The app’s list of changes, user guide and privacy policy. “Show welcome screens” opens the first-launch screens again. Below is the address for comments and ideas – tap it to open your mail app.</span></li></ol></div></section>
 <footer><p><a href="../">Home page</a> · <a href="../changelog/">List of changes</a> · <a href="../../polityka-prywatnosci/#en">Privacy policy</a></p></footer>
-</main><script>
+</main><script>(()=>{const b=document.getElementById('mb'),m=document.getElementById('menu'),d=document.getElementById('dim');
+const set=o=>{b.setAttribute('aria-expanded',o);m.classList.toggle('open',o);d.classList.toggle('open',o)};
+b.onclick=()=>set(b.getAttribute('aria-expanded')!=='true');d.onclick=()=>set(false);
+m.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>set(false)));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&m.classList.contains('open')){set(false);b.focus()}})})();</script><script>
 (()=>{const G={"pulpit": ["pulpit", "kalendarz"], "zwierzaki": ["zwierzaki", "profil", "historia", "wpis"], "wyniki": ["wykresy"], "leki": ["leki", "lek-okno"], "dane": ["import", "wpis-nowy"], "opiekun": ["opiekun"], "ustawienia": ["przypomnienia", "dane"]},top0=document.querySelector('.tabtop');document.documentElement.classList.add('js');
 const tabOf=id=>Object.keys(G).find(k=>G[k].includes(id));
 function show(id,move){const t=tabOf(id);if(!t)return;
@@ -91,7 +115,7 @@ function show(id,move){const t=tabOf(id);if(!t)return;
  document.querySelectorAll('.subs a').forEach(a=>a.classList.toggle('on',a.hash==='#'+id));
  document.querySelectorAll('section.scr').forEach(x=>x.classList.toggle('off',x.id!==id));
  const on=document.querySelector('.subs.on a.on');if(on){const w=on.parentElement;w.scrollLeft=Math.max(0,on.offsetLeft-w.offsetLeft-24);}
- if(move)scrollTo({top:Math.min(scrollY,top0.offsetTop)});}
+ if(move)scrollTo({top:Math.min(scrollY,top0.offsetTop-60)});}
 document.querySelectorAll('.tb,.subs a,.next').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const id=a.hash.slice(1);show(id,true);history.replaceState(null,'','#'+id);}));
 addEventListener('hashchange',()=>show(location.hash.slice(1),true));
 const h=location.hash.slice(1);show(tabOf(h)?h:G.pulpit[0],false);if(tabOf(h))requestAnimationFrame(()=>scrollTo({top:0}));})();

@@ -10,7 +10,25 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://kitku.app/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kitku.app/en/"/>
   </url>
-  <url><loc>https://kitku.app/podrecznik/</loc></url>
-  <url><loc>https://kitku.app/zmiany/</loc></url>
+  <url>
+    <loc>https://kitku.app/podrecznik/</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://kitku.app/podrecznik/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kitku.app/en/guide/"/>
+  </url>
+  <url>
+    <loc>https://kitku.app/en/guide/</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://kitku.app/podrecznik/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kitku.app/en/guide/"/>
+  </url>
+  <url>
+    <loc>https://kitku.app/zmiany/</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://kitku.app/zmiany/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kitku.app/en/changelog/"/>
+  </url>
+  <url>
+    <loc>https://kitku.app/en/changelog/</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://kitku.app/zmiany/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kitku.app/en/changelog/"/>
+  </url>
   <url><loc>https://kitku.app/polityka-prywatnosci/</loc></url>
 </urlset>

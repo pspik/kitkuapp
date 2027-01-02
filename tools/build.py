@@ -29,6 +29,35 @@ page = f"""<!DOCTYPE html>
 </main><script data-goatcounter="https://kitkuapp.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></body></html>
 """
 (root / "zmiany" / "index.html").write_text(page, encoding="utf-8")
+# angielska historia: CHANGELOG.en.md (te same wersje i liczba punktów; daty i dopiski z polskiego pliku)
+en_md, cur, brak = {}, None, []
+for line in (root / "CHANGELOG.en.md").read_text(encoding="utf-8").splitlines():
+    if line.startswith("## "): cur = en_md.setdefault(line[3:].strip(), [])
+    elif line.startswith("- ") and cur is not None: cur.append(line[2:].strip())
+MON = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
+def en_block(h, items):
+    v, _, d = h.partition(" — ")
+    m = re.match(r"(\d\d)\.(\d\d)\.(\d{4})(.*)", d)
+    note = " · requested by a user" if "na prośbę" in m[4] else " · after user feedback" if "po opinii" in m[4] else ""
+    if len(en_md.get(v, [])) != len(items): brak.append(f"{v}: punktów PL {len(items)}, EN {len(en_md.get(v, []))}")
+    if v not in en_md: return ""
+    lis = "".join(f"<li>{html.escape(i)}</li>" for i in en_md[v])
+    return f'<section class="ver"><h2>{v} <span>{int(m[1])} {MON[int(m[2]) - 1]} {m[3]}{note}</span></h2><ul>{lis}</ul></section>'
+EN_DESC = "KitkuApp version history – what’s new in each version, including improvements suggested by users."
+en_page = f"""<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KitkuApp – list of changes</title><meta name="description" content="{EN_DESC}"><link rel="icon" href="../../ikona.png">
+<link rel="canonical" href="https://kitku.app/en/changelog/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="KitkuApp"><meta property="og:url" content="https://kitku.app/en/changelog/"><meta property="og:title" content="KitkuApp – list of changes"><meta property="og:description" content="{EN_DESC}"><meta property="og:image" content="https://kitku.app/img/og-en.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>{STYLE}</style></head><body><main>
+<p><a href="../">← KitkuApp</a></p><h1>List of changes</h1>
+{"".join(en_block(h, i) for h, i in vers)}
+</main><script data-goatcounter="https://kitkuapp.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></body></html>
+"""
+(root / "en" / "changelog").mkdir(exist_ok=True)
+(root / "en" / "changelog" / "index.html").write_text(en_page, encoding="utf-8")
 # „Co nowego” na stronie głównej: najnowsza wersja
 idx = root / "index.html"
 s = idx.read_text(encoding="utf-8")
@@ -44,3 +73,5 @@ if en.exists():
     e = en.read_text(encoding="utf-8")
     en.write_text(re.sub(r"<!--LICZNIK-->.*?<!--/LICZNIK-->", f"<!--LICZNIK-->{n}<!--/LICZNIK-->", e, flags=re.S), encoding="utf-8")
 print("wersji:", len(vers), "najnowsza:", vers[0][0])
+if brak:
+    print("CHANGELOG.en.md – uzupełnij angielskie wpisy:\n  " + "\n  ".join(brak)); raise SystemExit(1)

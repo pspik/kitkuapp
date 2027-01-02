@@ -1,0 +1,938 @@
+[
+ {
+  "slug": "pulpit",
+  "title": "Home",
+  "intro": "Home is the start screen. You can see at once which pets need attention, what there is to do and what is coming up in the calendar.",
+  "h": 844,
+  "taps": {
+   "8": [
+    78.21,
+    4.92
+   ],
+   "1": [
+    90.52,
+    5.27
+   ],
+   "2": [
+    5.13,
+    12.32
+   ],
+   "7": [
+    21.79,
+    35.55
+   ],
+   "9": [
+    51.48,
+    36.49
+   ],
+   "5": [
+    21.79,
+    53.08
+   ],
+   "4": [
+    78.6,
+    61.73
+   ],
+   "3": [
+    5.13,
+    65.28
+   ],
+   "6": [
+    8.46,
+    86.73
+   ]
+  },
+  "steps": [
+   [
+    1,
+    "The gear opens <b>Settings</b>: notifications (how often to test, when to remind, medication, care, supplies), backup, sharing and the App tab (appearance, game mode, about)."
+   ],
+   [
+    2,
+    "A pet tile opens its <b>profile</b>. The tiles follow the order you set in the Pets tab. “Overdue” is the number of tests past their due date."
+   ],
+   [
+    5,
+    "An alert about medication running low takes you to the <b>Meds</b> tab, where you can top up the supply. “Complete” takes you to a visit that has taken place and is waiting for results."
+   ],
+   [
+    7,
+    "<b>Postpone</b> – reminds you about an overdue test again in 1, 2, 3 or 6 months. Each overdue date can be postponed once; a new entry with this test starts the interval again."
+   ],
+   [
+    9,
+    "<b>Don’t remind me</b> (the crossed-out bell): turn the test off for this pet (e.g. when the vet says it is not needed; you can turn it back on in the profile) or hide it until the next due date. You can undo this straight away."
+   ],
+   [
+    3,
+    "<b>One-off reminders</b> – from recommendations in a visit summary, after abnormal results, or your own. You see overdue ones (in red) and those from the next 30 days. Reminders from a visit summary are closed by a later entry with that test; you close your own by ticking them off. The arrow collapses the section."
+   ],
+   [
+    4,
+    "<b>+ Reminder</b> – a new reminder for a pet: tests from the list (several at once, e.g. ultrasound, blood count, urine), “Other…” for anything else, and a due date (a date or “in N months”). “+ Task” in the profile opens the same form."
+   ],
+   [
+    6,
+    "<b>Show all</b> expands the full list, including later dates. “Closed” shows reminders already dealt with; you can delete them there."
+   ],
+   [
+    8,
+    "<b>?</b> turns on <b>help mode</b>. “?” circles appear next to items on the screen, and tapping one shows a short explanation below the item. “Done” or the back button turns the mode off. The “?” is in every tab and in the pet’s profile."
+   ]
+  ]
+ },
+ {
+  "slug": "kalendarz",
+  "title": "Calendar",
+  "intro": "Further down on Home: all visits, tests, due dates and symptoms in one place.",
+  "h": 844,
+  "taps": {
+   "1": [
+    5.13,
+    8.77
+   ],
+   "5": [
+    5.13,
+    13.98
+   ],
+   "2": [
+    12.06,
+    24.41
+   ],
+   "3": [
+    69.27,
+    37.32
+   ],
+   "4": [
+    5.13,
+    62.56
+   ]
+  },
+  "steps": [
+   [
+    1,
+    "Pet filter – show all pets or just one."
+   ],
+   [
+    5,
+    "Type filter – visits and tests, due dates and reminders, digestive symptoms, behaviour symptoms. You can select several; it applies to the dots and to the list below the calendar. Home measurements and litter box entries do not appear in the calendar."
+   ],
+   [
+    2,
+    "Tap the month name to <b>choose a month and year</b>. The arrows move by one month."
+   ],
+   [
+    3,
+    "A day with a dot has entries, and a circle marks a test due date. Tap a day to see the list below."
+   ],
+   [
+    4,
+    "Tap an entry to open it. When you come back, the calendar shows the same month and day."
+   ]
+  ]
+ },
+ {
+  "slug": "zwierzaki",
+  "title": "Pets",
+  "intro": "A list of all your pets in the order you choose.",
+  "h": 844,
+  "taps": {
+   "3": [
+    80.44,
+    4.56
+   ],
+   "1": [
+    5.13,
+    9.12
+   ],
+   "2": [
+    68.46,
+    10.9
+   ]
+  },
+  "steps": [
+   [
+    1,
+    "Tap a pet to open its <b>profile</b> with a health summary, diet, due dates and history. You set the order yourself with “Change order” and the ▲▼ arrows. It applies in every tab."
+   ],
+   [
+    2,
+    "The photo in the list is only a preview. <b>Add and crop</b> a new one in the profile – tap the photo there."
+   ],
+   [
+    3,
+    "<b>+ Pet</b>: species (cat or dog), name, date of birth (exact or approximate), breed, coat, weight and microchip number (if it is not in the vaccination booklet, your vet or the shelter should have it; a vet can also scan the chip). Optionally, the primary vet with a phone number, and insurance. For a dog, the app uses dog-specific ranges and reminders."
+   ]
+  ]
+ },
+ {
+  "slug": "profil",
+  "title": "Pet profile",
+  "intro": "The most important information about one pet’s health.",
+  "h": 2580,
+  "taps": {
+   "1": [
+    93.05,
+    1.9
+   ],
+   "18": [
+    30.77,
+    5.47
+   ],
+   "14": [
+    5.13,
+    10.31
+   ],
+   "17": [
+    5.13,
+    12.87
+   ],
+   "12": [
+    5.13,
+    16.94
+   ],
+   "13": [
+    8.46,
+    20.81
+   ],
+   "2": [
+    5.13,
+    30.39
+   ],
+   "3": [
+    5.13,
+    35.81
+   ],
+   "9": [
+    78.64,
+    39.96
+   ],
+   "11": [
+    5.13,
+    54.19
+   ],
+   "10": [
+    6.15,
+    66.09
+   ],
+   "16": [
+    5.13,
+    68.8
+   ],
+   "4": [
+    87.66,
+    78.88
+   ],
+   "6": [
+    6.15,
+    84.15
+   ],
+   "7": [
+    71.18,
+    85.7
+   ],
+   "15": [
+    5.13,
+    95.62
+   ]
+  },
+  "steps": [
+   [
+    1,
+    "The pencil opens <b>editing</b> of the pet’s details (name, species, date of birth, photo…) and deleting. Before deleting, the app offers to save the pet’s full record to a separate file, so you can keep the information or hand it over to a new family (e.g. from a foster home); “Import pets” loads the file. When you scroll, the pet’s name stays pinned at the top of the screen."
+   ],
+   [
+    18,
+    "<b>Primary vet</b> – shown only after you enter a phone number in the pet’s details (each pet can have a different vet). Tap to open the dialler. The “Call” button in “Needs attention” uses the same number, and it is included in the PDF health record."
+   ],
+   [
+    15,
+    "<b>Section order and visibility</b> (a button at the bottom of the “Health summary” tab) – use the arrows to reorder the sections (Home measurements, Health summary, Digestive symptoms, Behaviour symptoms, Diet, Physiotherapy) and the checkbox to hide the ones you do not use. The setting applies to all pets on this phone and changes nothing for your co-carers."
+   ],
+   [
+    17,
+    "<b>Profile tabs</b>: “Health summary” (home measurements, health summary, symptoms, diet, physiotherapy) and “Due dates and history” (to do, test due dates, history). When you scroll, the tabs stay pinned below the pet’s name. The selected tab stays when you swipe to another pet."
+   ],
+   [
+    16,
+    "<b>Behaviour symptoms</b> – event tiles: tap one to open a short form (date and time set to now, details that depend on the type – place, duration, trigger, body area – and a note; everything except the date is optional). “Since the last episode” at the top names the last symptom. The last but one tile is “Itch score” (0–10; licking and scratching separately for cats, the PVAS scale for dogs; the score goes on a chart in Home measurements) with the latest score. Below the tiles: the latest events and the number from the last 30 days. “Other…” lets you enter your own symptom, and those you entered before are suggested. “+ Symptom” in the heading opens a list of all types; the tiles are shortcuts. “Symptoms shown on tiles…” (below the section) hides the ones you do not observe. You can undo an entry right away. Dogs have their own set: paw licking, scratching, head shaking, toileting in the house, restless nights, howling when left alone. Tap an event in the list to correct or delete it."
+   ],
+   [
+    14,
+    "<b>Export health record to PDF</b> – a file for a new vet: basic details (with weight and microchip), health summary, notes, diet (current and those finished in the last 6 months), current medication with times and doses, tasks to do and planned visits, and from the last 30 days the litter box (number of bowel movements, intervals, Purina score, blood and mucus, urine) and digestive symptoms with dates. Choose where to save it, then send it (e-mail, messenger) or open it."
+   ],
+   [
+    12,
+    "<b>Home measurements</b> (collapsed by default – tap the heading): “+ Stool” opens a short form (time set to now, consistency on the Purina scale 1–7 with a short description of each type – the ideal is 2, normal is 2–3, and 6–7 is diarrhoea, which is also saved in digestive symptoms; blood/mucus); “+ Urine” adds one more urination that day, with Undo. The measurement buttons (breathing, blood pressure, heart rate, body temperature, weight, pain score) open a window with a date and a value; FCEAI/CCECAI also have a form for carers. FIBDAI (cat) and CIBDAI (dog) are forms that need no test results: 6 questions worth 0–3 points each (activity, appetite, vomiting, stool consistency and frequency, weight loss), with hints from your stool, vomiting and weight entries. Record vomiting and diarrhoea in Digestive symptoms. Collapse profile sections (except “To do” and “Test due dates”) with the ▾/▸ arrow in the heading; the app remembers this for each pet. The last button in the grid, <b>Progress photos</b>, opens a gallery: photos of skin, a wound or another change on a timeline, with the itch score on days that have one. Add photos from your phone’s gallery (the photo date assigns it to a day) or with the in-app camera, which overlays a semi-transparent shadow of the previous photo so it is easier to take the same shot. The app asks for camera access the first time you take a photo. Camera photos are also saved in your phone’s gallery, in the “KitkuApp – progress photos” album. You can assign photos to a place (e.g. front paw) and compare two days side by side or with a slider. They are not included in backups or sharing."
+   ],
+   [
+    13,
+    "The <b>Statistics</b> screen: time since the last bowel movement, the 14-day average interval (only the first diarrhoea of a day counts), a month comparison, a warning when intervals get longer, and a diary with the time since the previous bowel movement. The <b>Charts</b> section has three options: “Stool (interval in h)”, “Stool (Purina scale)” and “Urine” (urinations per day). “Another day” adds a stool or urine entry for an earlier day."
+   ],
+   [
+    2,
+    "The <b>health summary</b> is created automatically from the latest result of each test: abnormal results split into “above normal” and “below normal”, each in its own row with its value and normal range, and normal tests in green. Recommendations such as “check-up in 12 months” do not count as a problem. You rate ultrasound, echocardiogram and other descriptive reports when importing or editing an entry: “Is the result normal? Yes” – the test is normal; “No” – the health summary shows the abnormal findings you entered; with no answer, the app looks for abnormal findings in the conclusions. The “Notes” field below is always available. When a test covers several areas (e.g. abdominal and thyroid ultrasound), you rate each one separately. Histopathology and cytology work the same way, but there the summary uses only your rating. Tap an item to open the test."
+   ],
+   [
+    3,
+    "<b>My notes</b> – tap to add your own remarks."
+   ],
+   [
+    4,
+    "<b>+ Diet</b>: name, start date, end date or “long-term”, and the response to the diet. The profile shows only current diets."
+   ],
+   [
+    6,
+    "<b>Diet archive</b> (below the diet card) – finished diets (after the end date or “Finish diet”)."
+   ],
+   [
+    9,
+    "<b>+ Symptom</b>: date (today by default), diarrhoea, vomiting or appetite change (for vomiting also the type: foam, grass, after eating, digested food, hairball or other; for appetite: none, reduced, increased, fussy or other), optionally <b>+ Medication given</b> with a dose (saved as one-off medication on the day of the symptom), how many times, and a comment. Another symptom of the same kind on the same day is added to the same entry – the number goes up and the types are in brackets. Diarrhoea also adds a stool score of 7 on the Purina scale. The app counts the days since the previous symptom of that kind and adds medication changes from the last 2 weeks and diet changes from the last month. The number goes on a chart in Home measurements, and the symptom goes to the entry history. The tiles at the top show how many days have passed since the last diarrhoea and the last vomiting. Tap a symptom in the list to open the same form and correct it, or to delete it."
+   ],
+   [
+    11,
+    "The <b>calendar</b> marks days with diarrhoea and vomiting with dots. Tap a day to see what happened; tap an item to open the entry."
+   ],
+   [
+    10,
+    "The profile shows the last vomiting and the last diarrhoea; earlier ones are in the <b>Digestive symptom history</b>, right below the symptoms, with types you can expand. Tap a symptom to open its entry, which you can change or delete."
+   ],
+   [
+    7,
+    "<b>Physiotherapy</b> – a <b>Case description</b> at the top (editable like “My notes”, with no history), and below it the treatments with dates and a description of the effects, with their own history (like diets). Swipe the profile left or right to go to the next pet."
+   ]
+  ]
+ },
+ {
+  "slug": "historia",
+  "title": "Due dates and history",
+  "intro": "The second profile tab: tasks, test due dates and the full history of visits and tests.",
+  "h": 1039,
+  "taps": {
+   "6": [
+    86.51,
+    11.16
+   ],
+   "7": [
+    8.46,
+    25.41
+   ],
+   "1": [
+    25.75,
+    45.62
+   ],
+   "3": [
+    5.13,
+    52.55
+   ],
+   "5": [
+    5.13,
+    61.69
+   ],
+   "4": [
+    5.13,
+    81.33
+   ]
+  },
+  "steps": [
+   [
+    1,
+    "<b>Search</b> filters the history as you type – in titles, descriptions, interpretations and medication. Accented letters do not matter."
+   ],
+   [
+    3,
+    "Tap an entry to see its <b>details and results</b>. Going back returns you to the same place in the list. Visits, tests and phone calls from one day (e.g. blood results, a visit summary and an ultrasound report from separate files) share one card with the number of entries – “Show entries” expands the list, and tapping an entry opens it. If you enter <b>insurance</b> in the pet’s details, a policy card appears at the top of this tab: the number (tap to copy), expiry date and <b>Insurance claim</b>. A 4-step wizard builds one PDF: the event, visits with documents, receipts (photo, gallery, PDF) and other documents, and optionally a profile summary. In the finished file the attachments are numbered – on the cover page and in a header on every attachment page (with the page number). Claims stay in the policy history – tap one to change its status (new, accepted, paid)."
+   ],
+   [
+    4,
+    "A line with the year separates entries from different years."
+   ],
+   [
+    6,
+    "<b>To do</b> – this pet’s tasks with a date (e.g. “ultrasound, blood count”, “folic acid”). “+ Task” opens the same form as a reminder on Home: tests from the list (several if you like) and “Other…”. Tap a task to change it, tick the box when it is done, or delete it with ×. Tasks do not change test due dates; overdue ones also appear on Home."
+   ],
+   [
+    7,
+    "Tap a test in <b>Test due dates</b> to set how often this pet needs it (e.g. thyroid every 6 months) or “Not applicable”, to show it in the history or to add an entry. A planned visit is shown next to every test it covers."
+   ],
+   [
+    5,
+    "A visit added earlier with a future date that has since taken place is highlighted: <b>Complete</b> lets you enter results by hand, and <b>Add a scan</b> opens import – a scan from that day completes the entry."
+   ]
+  ]
+ },
+ {
+  "slug": "wpis-nowy",
+  "title": "New visit",
+  "intro": "Adding a visit by hand – with results that go on charts and into the health summary.",
+  "h": 968,
+  "taps": {
+   "1": [
+    5.13,
+    24.79
+   ],
+   "2": [
+    5.13,
+    58.47
+   ],
+   "3": [
+    77.6,
+    69.73
+   ],
+   "4": [
+    8.46,
+    74.17
+   ],
+   "5": [
+    8.46,
+    81.61
+   ],
+   "6": [
+    5.13,
+    88.64
+   ]
+  },
+  "steps": [
+   [
+    1,
+    "Select the <b>tests</b>, grouped into blood and urine, imaging and visits. Tests with results (e.g. blood chemistry) need at least one result; ultrasound, X-ray or echocardiogram need a description. A visit with a future date needs only a title. If something is missing, the form scrolls to that place and highlights it in red; you can also load missing results from the clinic’s PDF."
+   ],
+   [
+    2,
+    "<b>Recommendations</b> are separate from the description. “In 3 months” creates a reminder straight away."
+   ],
+   [
+    3,
+    "<b>+ Add result</b> – another parameter, e.g. weight, blood pressure or a blood result."
+   ],
+   [
+    4,
+    "Type a parameter name – the app <b>suggests</b> parameters from earlier results and fills in the unit and normal range. The ↑/↓ arrow marks an abnormal result."
+   ],
+   [
+    5,
+    "You can change the unit and the normal range. For a new parameter with several tests selected, the app asks which one it belongs to."
+   ],
+   [
+    6,
+    "Saved results go on <b>charts</b> and into the <b>health summary</b>."
+   ]
+  ]
+ },
+ {
+  "slug": "wpis",
+  "title": "Entry details",
+  "intro": "The full record of a visit or test: results with normal ranges, interpretation, recommendations.",
+  "h": 844,
+  "taps": {
+   "1": [
+    93.05,
+    5.81
+   ],
+   "2": [
+    71.71,
+    14.1
+   ],
+   "3": [
+    8.46,
+    22.39
+   ],
+   "4": [
+    8.46,
+    39.22
+   ],
+   "5": [
+    84.69,
+    59.48
+   ]
+  },
+  "steps": [
+   [
+    1,
+    "The pencil: <b>edit the entry</b> (date, title, description, weight) or delete it."
+   ],
+   [
+    2,
+    "The switch shows <b>only abnormal results</b> – useful for long panels."
+   ],
+   [
+    3,
+    "Tap a numeric result to open its <b>chart</b> over time (e.g. Health summary → test → creatinine). The pencil next to a result <b>corrects</b> the value, unit or normal range."
+   ],
+   [
+    4,
+    "<b>+ Missing result</b> – when import missed a parameter. Tap the name of a results group to change its name and category or delete the whole group (e.g. one that was read incorrectly)."
+   ],
+   [
+    5,
+    "Reminders found in the recommendations (e.g. “check-up in 3 months”). <b>Change</b> lets you edit them."
+   ]
+  ]
+ },
+ {
+  "slug": "import",
+  "title": "Data – importing results",
+  "intro": "The Data tab: results from the clinic’s PDFs and photos go into the history without retyping.",
+  "h": 844,
+  "taps": {
+   "1": [
+    5.13,
+    15.4
+   ],
+   "2": [
+    53.1,
+    15.28
+   ],
+   "6": [
+    5.13,
+    20.73
+   ],
+   "3": [
+    8.46,
+    43.13
+   ],
+   "4": [
+    62.98,
+    46.56
+   ],
+   "5": [
+    5.13,
+    53.32
+   ]
+  },
+  "steps": [
+   [
+    1,
+    "<b>Choose PDFs or photos</b> – visit summaries, lab results, ultrasound, CT and echocardiogram reports, scans. You can pick many files at once. Reading documents in English is still in beta, so compare the values with the document before saving."
+   ],
+   [
+    2,
+    "<b>Results folder</b> – point to one permanent folder (e.g. on Google Drive), and “Check folder” loads only files that are new. Files are recognised by name and size, so moving them to another folder does not create duplicates. The app can check the folder on launch – new files then appear on Home for you to review. Entries from a file have an “Open file ↗” button."
+   ],
+   [
+    3,
+    "When there are abnormal results, the app can add a reminder to recheck them in a month."
+   ],
+   [
+    4,
+    "Check that the pet and the date are right, then <b>add to history</b>. Duplicates (the same pet and day) are detected."
+   ],
+   [
+    5,
+    "<b>Add all ready items</b> saves all recognised documents at once."
+   ],
+   [
+    6,
+    "<b>Add a visit by hand</b> – a visit without a printout: diagnosis, recommendations and results typed in from paper. A future date creates a planned visit with a reminder."
+   ]
+  ]
+ },
+ {
+  "slug": "leki",
+  "title": "Medication and care",
+  "intro": "Each pet’s medication grouped by time, plus care tasks and supplies.",
+  "h": 1193,
+  "taps": {
+   "6": [
+    5.13,
+    6.45
+   ],
+   "1": [
+    5.13,
+    20.79
+   ],
+   "2": [
+    83.74,
+    37.85
+   ],
+   "3": [
+    91.28,
+    37.76
+   ],
+   "9": [
+    5.13,
+    63.7
+   ],
+   "4": [
+    5.13,
+    74.77
+   ],
+   "7": [
+    90.15,
+    89.86
+   ],
+   "8": [
+    31.88,
+    89.02
+   ],
+   "5": [
+    63.84,
+    89.19
+   ]
+  },
+  "steps": [
+   [
+    1,
+    "The top always shows whose medication you are looking at: photo, name, species and age. Choose another pet below. The choice is shared with Results and remembered; when you scroll, the name stays pinned at the top."
+   ],
+   [
+    2,
+    "The pencil: <b>edit medication</b> (time, dose, every how many days, weeks or months, period, supply)."
+   ],
+   [
+    8,
+    "<b>+ One-off</b> (next to “+ Medication”) records medication given once: name, dose, date and time. It goes straight to the <b>Treatment history</b>, marked “given once”, and in the PDF health record to “Extra medication given in the last week”."
+   ],
+   [
+    3,
+    "<b>Stop medication</b> – it moves to the treatment history."
+   ],
+   [
+    4,
+    "<b>Supplies</b>: how much is left and how many days it will last, counted from all pets that get this medication. Tap to enter a new amount after you buy more. At 7 days or less an alert appears on Home. The switch above the list, “Notify me when the supply is below X days” (3–14 days), makes the app check supplies every morning and send a notification when one drops below the threshold, and again at 2 days or less. Topping up starts the count again."
+   ],
+   [
+    5,
+    "<b>+ Medication</b> opens the new medication window (next picture)."
+   ],
+   [
+    6,
+    "<b>Next due</b> – the next time slot and every pet’s medication for that time. Tap the heading to collapse the list; the “pets | medication” switch groups it by pet or by medication (handy when you prepare one medication for several cats). The switch in the corner turns on <b>medication notifications</b> – one for each time slot, 5–30 minutes before. “Given, close” closes the notification and, in game mode, ticks off the whole time slot."
+   ],
+   [
+    9,
+    "<b>Care</b> – tooth brushing, brushing, play, claws, ears, eye drops, gum gel, physiotherapy at home or your own task. “+ Care” opens a window: what (suggestions or your own name), product (optional, e.g. toothpaste; for eye drops, what with, e.g. drops or saline), pets, start date (from which e.g. “weekly” is counted), how often (daily, every 2 or 3 days, or every N days, weeks or months) and times. Reminders have their own switch in the Care section, independent of medication, and a separate “Care” notification channel with a “Done, close” button. Care has no supplies and is not included in the vet’s health record or in the additional information for digestive symptoms. <b>“+ Home”</b> adds tasks shared by the whole household – changing water, washing bowls, cleaning litter boxes, replacing litter, washing beds, the fountain filter or your own. They appear for every pet in a separate “Home” part, and in “Next due” as a row with a house. They do not affect the pets’ care rings and are not included in a shared pet’s file."
+   ],
+   [
+    9,
+    "<b>Training</b> (dogs only) – below care. “+ Training”: discipline (agility, nosework, mantrailing, obedience, canicross and others, or your own), weekdays, time, duration, place and a reminder – on time, 30 min, 1 h or 2 h before, or the day before. “How did it go?” saves a rating and a note in the dog’s history. “+ Competition” adds a competition, exam or seminar, also shown in Due dates. “Add to calendar” opens your phone’s calendar with the event ready to confirm."
+   ],
+   [
+    7,
+    "The pencil in the <b>Treatment history</b> lets you correct finished medication (name, dose, dates). The app recalculates the additional information in digestive symptoms straight away."
+   ]
+  ]
+ },
+ {
+  "slug": "lek-okno",
+  "title": "New medication",
+  "intro": "You can add one medication for several pets and times at once.",
+  "h": 844,
+  "taps": {
+   "1": [
+    10.77,
+    17.18
+   ],
+   "2": [
+    10.77,
+    24.29
+   ],
+   "3": [
+    10.77,
+    29.27
+   ],
+   "6": [
+    10.77,
+    47.99
+   ],
+   "4": [
+    10.77,
+    56.52
+   ],
+   "5": [
+    10.77,
+    66.23
+   ]
+  },
+  "steps": [
+   [
+    1,
+    "Select <b>several pets</b> at once (or “All”)."
+   ],
+   [
+    2,
+    "Select the <b>times</b> – from those you already use, or add another. An entry is created for each pet and time."
+   ],
+   [
+    3,
+    "As you type a name, <b>suggestions</b> of medication you have already used appear (even with a typo). Choosing one fills in the dose, unit and current supply."
+   ],
+   [
+    4,
+    "<b>Give every</b> – a number and a unit: days, weeks or months, e.g. every 8 weeks or every 3 months (the same day of the month). Care and household tasks work the same way."
+   ],
+   [
+    5,
+    "<b>Track supply</b> – enter how much you have, and the app works out how many days it will last."
+   ],
+   [
+    6,
+    "<b>Dose unit</b>: pcs, ml or g – the dose is then a number and the supply can be tracked. <b>In words</b> lets you describe the dose, e.g. “1/3 of a small syringe” (without tracking)."
+   ]
+  ]
+ },
+ {
+  "slug": "wykresy",
+  "title": "Results",
+  "intro": "Charts of results over time with the normal range marked, plus imaging reports.",
+  "h": 1295,
+  "taps": {
+   "1": [
+    5.13,
+    5.95
+   ],
+   "6": [
+    5.13,
+    15.68
+   ],
+   "9": [
+    5.13,
+    19.15
+   ],
+   "7": [
+    51.79,
+    22.01
+   ],
+   "10": [
+    5.13,
+    26.41
+   ],
+   "5": [
+    5.13,
+    35.14
+   ],
+   "11": [
+    5.13,
+    53.75
+   ],
+   "3": [
+    8.46,
+    59.46
+   ],
+   "2": [
+    17.75,
+    59.15
+   ],
+   "4": [
+    8.46,
+    62.24
+   ],
+   "8": [
+    8.46,
+    77.22
+   ]
+  },
+  "steps": [
+   [
+    1,
+    "The selected pet’s card and the picker for another – shared with the Meds tab and remembered. When you scroll, the name stays pinned at the top."
+   ],
+   [
+    2,
+    "The parameter name – tap to choose another. The ↑/↓ arrow means that the latest result is abnormal."
+   ],
+   [
+    3,
+    "The ‹ › arrows go to the previous / next parameter in the same group (e.g. further blood chemistry results)."
+   ],
+   [
+    4,
+    "The green band is the normal range, and red points are abnormal results. Points are placed by date. Tap a point to see a bubble with the value, date and normal range, and “Go to the test”. Drag the chart left or right to move through time; the ‹ › arrows in the corners mean there are older or newer results outside the view."
+   ],
+   [
+    8,
+    "The <b>6 mo. / Year / All</b> buttons change the time range. The default is the last year (if it has at least 2 results). The 5 latest results are below the chart – “Show all” expands the full list. <b>Stool (Purina scale)</b> has its own view instead of a line: a grid of days × types 1–7 (a dot is a bowel movement, a number shows how many), a weekly view with bars for hard (1) / normal (2–3) / loose (4–5) / diarrhoea (6–7), and a 30-day summary; tap a day to see its entries (this view is in Litter box statistics in the profile). Swipe sideways outside the chart to see the same parameter for the next pet that has results for it."
+   ],
+   [
+    5,
+    "<b>Abnormal</b> – parameters whose latest result is abnormal: test group and date, a small chart of recent results, and the latest value with an arrow. Parameters pinned with a star follow in the same form. Stool, vomiting, diarrhoea and appetite change are not in the Results list – stool is in Litter box statistics, and symptoms are in the pet’s profile (Digestive symptoms). Tap a parameter to open its chart."
+   ],
+   [
+    6,
+    "The <b>search</b> at the top – type a name and the list of parameters appears at once (other names work too, e.g. “haematocrit” → HCT; the star pins a parameter). The <b>“All”</b> shortcut opens the full list, grouped by test (sections start collapsed), with the latest value. The full name is below the abbreviation, e.g. WBC – leukocytes (white blood cells), and also above the chart. “Blood smears” – microscopic descriptions, newest first – are at the end of the blood count section. The same parameter from different labs is on one chart. The “Urinalysis grid” shortcut shows descriptive results without normal ranges (colour, clarity, dipstick, sediment) as coloured cells in successive tests (newest on the left), from “none” to “many !”. At the top are specific gravity and pH with the value in the cell: blue below normal, green normal, red above. Below them is the protein/creatinine ratio (UPC) rated according to IRIS, and at the bottom the “Culture” row – red if a microorganism was grown. Tap UPC or a culture for details and a link to the entry. If the visit summary gives no normal ranges, the app uses veterinary ranges for cats or dogs (also for colour, clarity, dipstick and sediment). Tap a cell to see the original text."
+   ],
+   [
+    9,
+    "<b>Shortcuts</b>: all parameters, urinalysis grid, imaging and histopathology, blood smears (if there are any) and the last viewed parameter. <b>Imaging and histopathology</b> – ultrasound, X-ray, CT, echocardiogram, histopathology and cytology, newest first, grouped by year, with the type from the title (e.g. thyroid ultrasound), “✓ Normal result” or the abnormal findings you entered, and your notes. Tap one to open the entry with the full report in a single “Description” field. Swipe sideways (or use “‹ Newer” / “Older ›”) to open the neighbouring test. Kidney measurements from ultrasound reports do not create charts."
+   ],
+   [
+    10,
+    "<b>Latest test</b> – the newest lab results (without home measurements, symptoms and imaging): date, test, number of parameters and how many are abnormal. Tap it to open the entry with all results."
+   ],
+   [
+    11,
+    "The strip above the chart switches between abnormal and pinned parameters without going back to the list."
+   ],
+   [
+    7,
+    "The pet’s <b>last viewed</b> parameter (the shortcut with a back arrow) – one tap returns you to its chart. When you come back from an entry, the list and chart are in the same place, with the same range and search. The chart view shows only this parameter; “← Parameter list” goes back to the list. Add home measurements in the pet’s profile (Home measurements). If the same parameter from another lab creates a separate chart, “Merge with another parameter…” below the results joins it to the right one (with a conversion factor if the units differ). Home measurements also include “Urine (times/day)” – bars with the number of urinations each day (from the “+ Urine” button), without a normal range."
+   ]
+  ]
+ },
+ {
+  "slug": "przypomnienia",
+  "title": "Settings – notifications",
+  "intro": "Open Settings with the gear on Home. The first tab: how often to test, when to remind, and notifications for medication, care and supplies.",
+  "h": 918,
+  "taps": {
+   "1": [
+    8.46,
+    16.78
+   ],
+   "2": [
+    5.13,
+    49.67
+   ],
+   "5": [
+    8.46,
+    64.81
+   ],
+   "3": [
+    5.13,
+    77.12
+   ]
+  },
+  "steps": [
+   [
+    1,
+    "Each test has a tracking switch and its own <b>interval for cats and for dogs</b> (the dog row appears when you have a dog). “edit” changes the name, “delete” removes the reminder."
+   ],
+   [
+    2,
+    "Your own reminders – e.g. deworming every 3 months."
+   ],
+   [
+    3,
+    "Notifications for <b>medication, care and supplies</b> – the same switches as in the Meds tab. One-off reminders are on Home."
+   ],
+   [
+    5,
+    "How far in advance a test appears as “due soon” and in notifications."
+   ]
+  ]
+ },
+ {
+  "slug": "dane",
+  "title": "Settings – backup, sharing, app",
+  "intro": "The other Settings tabs: Backup, Sharing and App (appearance, game mode and about).",
+  "h": 1524,
+  "taps": {
+   "1": [
+    8.46,
+    14.24
+   ],
+   "2": [
+    8.46,
+    17.26
+   ],
+   "3": [
+    8.46,
+    25.85
+   ],
+   "4": [
+    5.13,
+    33.99
+   ],
+   "7": [
+    5.13,
+    59.25
+   ],
+   "5": [
+    82.31,
+    74.44
+   ],
+   "8": [
+    82.31,
+    79.3
+   ],
+   "6": [
+    34.5,
+    86.94
+   ]
+  },
+  "steps": [
+   [
+    1,
+    "Choose a backup file – new or existing (e.g. on Google Drive). Your data stays on your phone and in this file, nowhere else."
+   ],
+   [
+    2,
+    "<b>Automatic backup</b> saves the file after every change to your data."
+   ],
+   [
+    3,
+    "<b>Restore</b> loads data from a backup – e.g. on a new phone."
+   ],
+   [
+    4,
+    "<b>Sharing</b> – shared data with other carers. Each person has their own file in the same cloud folder: the app writes only your changes to “your file” and only reads the other carers’ files (when it opens, when you return to it, every 15 minutes, in the background about once an hour and after “Refresh now”; right after opening, the files are checked a second time half a minute later). Ticking off from a notification goes to your file straight away. During a check, Home and Meds show “Checking for changes from your co-carers…”, and after merging, who changed what; if nothing has changed, “No new changes from your co-carers” appears briefly with the time of the last change in their files. If two people change the same entry, the newer version stays; deletions are passed on too. A new carer starts with an empty app and adds your file. Restoring a backup and deleting all data are turned off while sharing is on."
+   ],
+   [
+    7,
+    "<b>Share a pet</b> – “Export pets” shows a list of pets; selecting one expands the sections: All data, Profile (always), Medication and care, Diets and physiotherapy, Results and tests, Home measurements and symptoms, Notes and To do. The recipient loads the KitkuApp file with “Import pets”, and a PDF can be read by someone without the app, such as a pet sitter. The pet’s photo is in the file; original PDFs and photos of results are not (only the results read from them). Import shows what is in the file; if the pet is already in the app, you choose whether to update it (new entries are added, matching ones are replaced by the file’s version) or add it as a new pet. Importing deletes nothing and can be undone."
+   ],
+   [
+    5,
+    "<b>Dark theme</b> – turn it on, off or leave it as on your phone."
+   ],
+   [
+    8,
+    "<b>Game mode</b> (on by default) – each pet’s care rings (medication, care, observation) appear on Home, you tick off medication given and tasks done in “Next due”, and a new <b>Carer</b> tab shows your level, points and badges. Ticks are also shared with your co-carers; turning the mode off does not delete anything."
+   ],
+   [
+    6,
+    "The app’s list of changes, user guide and privacy policy. “Show welcome screens” opens the first-launch screens again. Below is the address for comments and ideas – tap it to open your mail app."
+   ]
+  ]
+ },
+ {
+  "slug": "opiekun",
+  "title": "Game mode",
+  "intro": "A mode that rewards you for remembering daily care. It is on by default; turn it off in Settings, in the App tab.",
+  "h": 971,
+  "taps": {
+   "1": [
+    5.13,
+    5.97
+   ],
+   "2": [
+    8.46,
+    18.23
+   ],
+   "3": [
+    5.13,
+    24.3
+   ],
+   "4": [
+    5.13,
+    48.71
+   ],
+   "5": [
+    5.13,
+    62.92
+   ]
+  },
+  "steps": [
+   [
+    1,
+    "<b>Care today</b> – three rings for each pet: <b>Medication</b>, <b>Care</b> and <b>Observation</b>. A dashed ring means the pet has no medication or tasks. Any entry about the pet from that day closes Observation: a measurement, symptom, litter box entry or note. When everything is done, a ✓ appears in the middle. Pets that still need something come first. Up to 6 pets fit in one row, 7–12 in two centred rows, and with more the rings scroll sideways."
+   ],
+   [
+    2,
+    "The legend for ring colours – badge symbols use the same colours."
+   ],
+   [
+    3,
+    "In <b>Next due</b>, tick a circle when medication is given or a task is done; a “Done” counter is above the list, and <b>Mark all as done</b> below it ticks off the whole time slot at once. A time slot ticked off early (e.g. before a trip) disappears from the card, the next one is shown, and there is no notification for it. A time slot that has passed stays on the card until you tick everything off. If an earlier time slot today has something not ticked off, a <b>Missed – to check</b> bar appears above the card – expand it for a list from the start of the day, “All given” and “Hide for today”. When the card shows a past time slot with something undone, <b>Move missed items to later</b> moves the rest to that bar and the card shows the next time slot straight away (only on this phone, until the end of the day). The button in the notification ticks off the whole time slot."
+   ],
+   [
+    4,
+    "The <b>Carer</b> tab (last on the bar, only when the mode is on): your level (up to 25), points and progress to the next level. You earn points for ticking off medication and tasks, days with an observation, full weeks, tests on time and badges. Badges are ordered from the most recently earned. A new level, a new badge or a higher badge level appears once on Home – several at once share one card, with a “See in Carer” button."
+   ],
+   [
+    5,
+    "With <b>sharing</b> on, the tab also has a <b>Sharing</b> section: a bar of today’s tasks split by colour between carers, and bars for the last 7 days (✓ – a full day for all pets). In “Next due”, a ticked item shows the initial of the person who ticked it off. <b>Badges</b> – only earned ones are shown (along with their further levels). Each has up to five levels: bronze, silver, gold, platinum, diamond. The number in the corner is the level you have reached, and the teal strip is your progress to the next; the highest level has a silver rim. “Week after week” shows the number of weeks in which all pets had full rings every day instead of a level. Tap a badge to see what counts and the thresholds for each level."
+   ]
+  ]
+ }
+]

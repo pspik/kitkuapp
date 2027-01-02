@@ -35,9 +35,8 @@ a{color:var(--acc)}
 nav .in{position:relative}
 .menu{display:none;position:absolute;top:calc(100% + 6px);right:max(5vw,18px);width:min(330px,calc(100vw - 36px));background:var(--bg);border:1px solid var(--line);border-radius:18px;box-shadow:0 14px 40px rgba(0,0,0,.2);padding:8px}
 .menu.open{display:block}
-.menu a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 14px;border-radius:12px;font-weight:700;font-size:17px;color:var(--ink);text-decoration:none}
+.menu a{display:flex;justify-content:flex-end;align-items:center;text-align:right;padding:13px 16px;border-radius:12px;font-weight:700;font-size:17px;color:var(--ink);text-decoration:none}
 .menu a+a{border-top:1px solid var(--line)}.menu a:hover{background:var(--card)}
-.menu small{color:var(--mut);font-weight:500;font-size:13px;white-space:nowrap}
 #dim{display:none;position:fixed;inset:0;z-index:19;background:rgba(10,20,30,.35)}#dim.open{display:block}</style><!--/MENUCSS--></head><body>
 
 <style>
@@ -59,7 +58,7 @@ nav .btn{min-height:40px;font-size:15px;padding:0 18px;background:var(--teal);co
 <nav><div class="in"><a class="logo" href="#"><img src="ikona.png" alt="">KitkuApp</a>
 <div class="links"><a href="#funkcje">Funkcje</a><a href="#galeria">Zrzuty</a><a href="#nowe">Co nowego</a><a href="podrecznik/">Podręcznik</a><a href="#kontakt">Kontakt</a></div>
 <a class="lang" href="en/" hreflang="en" title="English version">PL · <b lang="en">EN</b></a>
-<!--MENU--><button class="mb" id="mb" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button><div class="menu" id="menu"><a href="tworcy/">Twórcy <small>kto stoi za aplikacją</small></a><a href="zmiany/">Lista zmian <small>historia wersji</small></a><a href="#kontakt">Kontakt <small>formularz</small></a></div></div></nav><div id="dim"></div><!--/MENU-->
+<!--MENU--><button class="mb" id="mb" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button><div class="menu" id="menu"><a href="tworcy/">Twórcy</a><a href="podrecznik/">Podręcznik użytkownika</a><a href="zmiany/">Lista zmian</a><a href="#kontakt">Kontakt</a></div></div></nav><div id="dim"></div><!--/MENU-->
 
 <style>
 .hero{position:relative;overflow:hidden;min-height:min(92vh,860px);display:flex;align-items:center}
@@ -82,7 +81,7 @@ nav .btn{min-height:40px;font-size:15px;padding:0 18px;background:var(--teal);co
 <div class="in">
 <div><h1>KitkuApp</h1>
 <p class="lead">Zdrowie kotów i psów pod kontrolą – badania, przypomnienia i leki w jednym miejscu.</p>
-<div class="cta"><a class="btn p" href="https://play.google.com/store/apps/details?id=pl.kitkuapp.app">Pobierz z Google Play</a><a class="btn s" href="podrecznik/">Podręcznik</a></div>
+<div class="cta"><a class="btn p" href="https://play.google.com/store/apps/details?id=pl.kitkuapp.app">Pobierz z Google Play</a></div>
 <div class="chips"><span>Za darmo</span><span>Bez reklam</span><span>Bez konta</span><span>Dane w telefonie</span></div></div>
 <div class="phones">
 <img data-speed=".08" src="img/02_zwierzaki.jpg" alt="Lista kotów i psów w aplikacji z terminami badań" style="left:0;top:12%;transform:rotate(-6deg)">

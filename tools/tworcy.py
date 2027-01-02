@@ -18,7 +18,7 @@ T = {
         desc="Kto stworzył KitkuApp: opiekun sześciu przygarniętych kotów, a do tego testerzy – lekarze weterynarii, behawioryści, dietetycy i opiekunowie kotów oraz psów.",
         locale="pl_PL", og="https://kitku.app/img/og.jpg",
         lang_link='<a class="lang" href="../en/team/" hreflang="en" title="English version">PL · <b lang="en">EN</b></a>',
-        menu=["./", "../zmiany/", "../#kontakt"], home="../", back="← KitkuApp",
+        menu=["./", "../podrecznik/", "../zmiany/", "../#kontakt"], home="../", back="← KitkuApp",
         alt=["Pręgowany kot leży na oparciu krzesła", "Szylkretowa kotka w smudze słońca", "Czarny kot śpi przy kominku",
              "Biało-bury kot mruży oczy w słońcu", "Łapki szylkretowej kotki z różowymi poduszkami", "Czarno-biały kot dostaje smakołyk z ręki"],
         p=["Jestem kociarzem dość na poważnie (6 przygarniętych kotów, osiatkowane catio większe niż dom, różne diety BACF zależne od alergii kotów itp.).",
@@ -33,7 +33,7 @@ T = {
         desc="Who made KitkuApp: the carer of six rescued cats, plus the testers – vets, behaviourists, nutritionists and carers of cats and dogs.",
         locale="en_GB", og="https://kitku.app/img/og-en.jpg",
         lang_link='<a class="lang" href="../../tworcy/" hreflang="pl" lang="pl" title="Polska wersja strony">PL · <b>EN</b></a>',
-        menu=["./", "../changelog/", "../#contact"], home="../", back="← KitkuApp",
+        menu=["./", "../guide/", "../changelog/", "../#contact"], home="../", back="← KitkuApp",
         alt=["Tabby cat lying on the back of a chair", "Tortoiseshell cat in a patch of sunlight", "Black cat asleep by the fireplace",
              "White and tabby cat squinting in the sun", "Tortoiseshell cat’s paws with pink pads", "Black and white cat taking a treat from a hand"],
         p=["I’m a fairly serious cat person (6 rescued cats, a netted catio bigger than the house, different BACF diets depending on the cats’ allergies, and so on).",
@@ -99,7 +99,7 @@ for lang in T:
     out.write_text(page(lang), encoding="utf-8")
 
 # menu na stronach głównych
-for f, lang, hrefs in [("index.html", "pl", ["tworcy/", "zmiany/", "#kontakt"]), ("en/index.html", "en", ["team/", "changelog/", "#contact"])]:
+for f, lang, hrefs in [("index.html", "pl", ["tworcy/", "podrecznik/", "zmiany/", "#kontakt"]), ("en/index.html", "en", ["team/", "guide/", "changelog/", "#contact"])]:
     p = root / f
     s = p.read_text(encoding="utf-8")
     for tag, val in [("MENU", menu.html(lang, hrefs) + '</div></nav><div id="dim"></div>'),

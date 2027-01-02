@@ -31,13 +31,12 @@ main p{margin:0 0 1.1em}
 nav .in{position:relative}
 .menu{display:none;position:absolute;top:calc(100% + 6px);right:max(5vw,18px);width:min(330px,calc(100vw - 36px));background:var(--bg);border:1px solid var(--line);border-radius:18px;box-shadow:0 14px 40px rgba(0,0,0,.2);padding:8px}
 .menu.open{display:block}
-.menu a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 14px;border-radius:12px;font-weight:700;font-size:17px;color:var(--ink);text-decoration:none}
+.menu a{display:flex;justify-content:flex-end;align-items:center;text-align:right;padding:13px 16px;border-radius:12px;font-weight:700;font-size:17px;color:var(--ink);text-decoration:none}
 .menu a+a{border-top:1px solid var(--line)}.menu a:hover{background:var(--card)}
-.menu small{color:var(--mut);font-weight:500;font-size:13px;white-space:nowrap}
 #dim{display:none;position:fixed;inset:0;z-index:19;background:rgba(10,20,30,.35)}#dim.open{display:block}</style></head><body>
 <nav><div class="in"><a class="logo" href="../"><img src="../../ikona.png" alt="">KitkuApp</a>
 <a class="lang" href="../../tworcy/" hreflang="pl" lang="pl" title="Polska wersja strony">PL · <b>EN</b></a>
-<button class="mb" id="mb" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button><div class="menu" id="menu"><a href="./">Developer Team <small>who’s behind the app</small></a><a href="../changelog/">Changelog <small>version history</small></a><a href="../#contact">Contact <small>form</small></a></div></div></nav><div id="dim"></div>
+<button class="mb" id="mb" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button><div class="menu" id="menu"><a href="./">Developer Team</a><a href="../guide/">User guide</a><a href="../changelog/">Changelog</a><a href="../#contact">Contact</a></div></div></nav><div id="dim"></div>
 <main><h1>Developer Team</h1><p class="sub">Who’s behind KitkuApp</p>
 <img class="c r" src="../../img/tworcy/kot1.jpg" alt="Tabby cat lying on the back of a chair" width="150" height="150" style="--s:150;margin-top:-8px" loading="eager">
 <p>I’m a fairly serious cat person (6 rescued cats, a netted catio bigger than the house, different BACF diets depending on the cats’ allergies, and so on).</p>

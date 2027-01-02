@@ -30,5 +30,15 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://kitku.app/zmiany/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kitku.app/en/changelog/"/>
   </url>
+  <url>
+    <loc>https://kitku.app/tworcy/</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://kitku.app/tworcy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kitku.app/en/team/"/>
+  </url>
+  <url>
+    <loc>https://kitku.app/en/team/</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://kitku.app/tworcy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kitku.app/en/team/"/>
+  </url>
   <url><loc>https://kitku.app/polityka-prywatnosci/</loc></url>
 </urlset>

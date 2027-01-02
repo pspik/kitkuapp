@@ -26,7 +26,19 @@ a{color:var(--acc)}
 .dark a:not(.btn){color:var(--pink)}
 [data-speed]{will-change:transform}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}[data-speed]{transform:none!important}}
-</style></head><body>
+</style>
+<!--MENUCSS--><style>.mb{flex:none;width:42px;height:42px;border-radius:12px;border:1.5px solid var(--line);background:none;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;cursor:pointer;padding:0}
+.mb i{display:block;width:18px;height:2px;border-radius:2px;background:var(--ink);transition:transform .2s,opacity .2s}
+.mb[aria-expanded=true]{background:var(--teal);border-color:var(--teal)}.mb[aria-expanded=true] i{background:#fff}
+.mb[aria-expanded=true] i:nth-child(1){transform:translateY(7px) rotate(45deg)}.mb[aria-expanded=true] i:nth-child(2){opacity:0}.mb[aria-expanded=true] i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mb:focus-visible,.menu a:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+nav .in{position:relative}
+.menu{display:none;position:absolute;top:calc(100% + 6px);right:max(5vw,18px);width:min(330px,calc(100vw - 36px));background:var(--bg);border:1px solid var(--line);border-radius:18px;box-shadow:0 14px 40px rgba(0,0,0,.2);padding:8px}
+.menu.open{display:block}
+.menu a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 14px;border-radius:12px;font-weight:700;font-size:17px;color:var(--ink);text-decoration:none}
+.menu a+a{border-top:1px solid var(--line)}.menu a:hover{background:var(--card)}
+.menu small{color:var(--mut);font-weight:500;font-size:13px;white-space:nowrap}
+#dim{display:none;position:fixed;inset:0;z-index:19;background:rgba(10,20,30,.35)}#dim.open{display:block}</style><!--/MENUCSS--></head><body>
 
 <style>
 nav{position:sticky;top:0;z-index:20;backdrop-filter:blur(12px);background:light-dark(rgba(255,255,255,.82),rgba(15,21,32,.82));border-bottom:1px solid var(--line)}
@@ -47,7 +59,7 @@ nav .btn{min-height:40px;font-size:15px;padding:0 18px;background:var(--teal);co
 <nav><div class="in"><a class="logo" href="#"><img src="ikona.png" alt="">KitkuApp</a>
 <div class="links"><a href="#funkcje">Funkcje</a><a href="#galeria">Zrzuty</a><a href="#nowe">Co nowego</a><a href="podrecznik/">Podręcznik</a><a href="#kontakt">Kontakt</a></div>
 <a class="lang" href="en/" hreflang="en" title="English version">PL · <b lang="en">EN</b></a>
-<a class="btn" href="https://play.google.com/store/apps/details?id=pl.kitkuapp.app">Pobierz</a></div></nav>
+<!--MENU--><button class="mb" id="mb" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button><div class="menu" id="menu"><a href="tworcy/">Twórcy <small>kto stoi za aplikacją</small></a><a href="zmiany/">Lista zmian <small>historia wersji</small></a><a href="#kontakt">Kontakt <small>formularz</small></a></div></div></nav><div id="dim"></div><!--/MENU-->
 
 <style>
 .hero{position:relative;overflow:hidden;min-height:min(92vh,860px);display:flex;align-items:center}
@@ -222,5 +234,10 @@ if(r.ok&&j.success===true){f.reset();msg.textContent='Dziękuję! Wiadomość wy
 catch(err){console.warn('Web3Forms',err);msg.textContent='Nie udało się wysłać. Napisz bezpośrednio na kitkuapp@gmail.com. ('+(err&&err.message||'')+')'}finally{b.disabled=false}});
 }
 </script>
+<!--MENUJS--><script>(()=>{const b=document.getElementById('mb'),m=document.getElementById('menu'),d=document.getElementById('dim');
+const set=o=>{b.setAttribute('aria-expanded',o);m.classList.toggle('open',o);d.classList.toggle('open',o)};
+b.onclick=()=>set(b.getAttribute('aria-expanded')!=='true');d.onclick=()=>set(false);
+m.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>set(false)));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&m.classList.contains('open')){set(false);b.focus()}})})();</script><!--/MENUJS-->
 <script data-goatcounter="https://kitkuapp.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body></html>

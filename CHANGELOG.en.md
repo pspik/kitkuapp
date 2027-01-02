@@ -2,6 +2,15 @@
 
 Dates and “user feedback” notes come from CHANGELOG.md. Each version has the same number of points as the Polish file.
 
+## 1.11.1
+- Urinalysis grid: tests up to 3 days apart (e.g. a urinalysis and UPC a day later) share one column, marked “+1 d” under the date.
+- A culture described in sentences (“no bacterial growth”) and saved as a urinalysis row now appears in the “Culture” row.
+- Urine colour: more descriptions on the scale, e.g. golden, lemon, honey (normal), tea-coloured, milky (outside the normal range).
+- “Na/K ratio” no longer lands in the UPC row or gets the “proteinuria” note.
+- New sediment normal values: mucus threads, epithelial clumps, lipid droplets and lipid casts (a few are normal in cats).
+- Your own normal value for a descriptive result in “Edit result”, with a “Result outside the normal value” tick box.
+- Import: better reading of urinalysis results that continue on the next page, pluses written without a space (“1.0 (++)g/l”) and Vetlab printouts with a T4 interpretation before the urinalysis.
+
 ## 1.11.0
 - The app in English (beta). Turn it on in Settings, in the App tab, under “Język / Language”. Until you do, nothing changes and the app stays in Polish.
 - Saved data, backups and sharing work the same in both languages, so each carer can choose their own.

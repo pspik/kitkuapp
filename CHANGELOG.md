@@ -1,5 +1,14 @@
 # Historia zmian KitkuApp
 
+## 1.11.1 — 02.01.2027
+- Szachownica moczu: badania z dni oddalonych najwyżej o 3 dni (np. badanie ogólne i UPC dzień później) w jednej kolumnie, z dopiskiem „+1 d” pod datą.
+- Posiew opisany zdaniami („nie stwierdzono wzrostu drobnoustrojów”) i zapisany jako wiersz badania moczu trafia do wiersza „Posiew”.
+- Barwa moczu: więcej opisów na skali, np. złoty, cytrynowy, miodowy (w normie), herbaciany, mleczny (poza normą).
+- „Stosunek Na/K” nie trafia już do wiersza UPC i nie dostaje dopisku „białkomocz”.
+- Nowe normy osadu: pasma śluzu, zlepy nabłonków, krople lipidowe i wałeczki lipidowe (u kota nieliczne w normie).
+- Własna norma dla wyniku opisowego w oknie „Popraw wynik”, z zaznaczeniem „Wynik poza normą”.
+- Import: poprawiony odczyt wyników moczu przechodzących na kolejną stronę, plusów zapisanych bez spacji („1.0 (++)g/l”) i wydruków Vetlab z interpretacją T4 przed badaniem moczu.
+
 ## 1.11.0 — 02.01.2027
 - Aplikacja po angielsku (wersja testowa). Włączysz ją w Ustawieniach, w karcie Aplikacja: „Język / Language”. Bez tego nic się nie zmienia – aplikacja zostaje po polsku.
 - Zapisane dane, kopie i współpraca działają tak samo w obu językach, więc każdy opiekun może wybrać swój.

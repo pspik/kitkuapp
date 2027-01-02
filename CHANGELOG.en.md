@@ -2,6 +2,12 @@
 
 Dates and “user feedback” notes come from CHANGELOG.md. Each version has the same number of points as the Polish file.
 
+## 1.11.0
+- The app in English (beta). Turn it on in Settings, in the App tab, under “Język / Language”. Until you do, nothing changes and the app stays in Polish.
+- Saved data, backups and sharing work the same in both languages, so each carer can choose their own.
+- On a new installation on a phone that is not set to Polish, the welcome screens start with a choice of language.
+- Import: reading IDEXX urinalysis and histopathology results in English, and full English blood chemistry names (beta – check the values before saving).
+
 ## 1.10.5
 - Urinalysis grid: new “Culture” row – red if any microorganism was grown, green if all cultures are negative. Tap to see the list of cultures.
 - Protein/creatinine ratio (UPC) in its own row, with the value in the cell and an IRIS rating. Tap to see protein, creatinine and the ratio.

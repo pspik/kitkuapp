@@ -1,5 +1,11 @@
 # Historia zmian KitkuApp
 
+## 1.11.0 — 02.01.2027
+- Aplikacja po angielsku (wersja testowa). Włączysz ją w Ustawieniach, w karcie Aplikacja: „Język / Language”. Bez tego nic się nie zmienia – aplikacja zostaje po polsku.
+- Zapisane dane, kopie i współpraca działają tak samo w obu językach, więc każdy opiekun może wybrać swój.
+- Przy pierwszej instalacji na telefonie w innym języku niż polski powitanie zaczyna się od wyboru języka.
+- Import: odczyt angielskich wyników badania moczu i histopatologii z IDEXX oraz pełnych angielskich nazw biochemii (wersja testowa – sprawdź wartości przed zapisaniem).
+
 ## 1.10.5 — 01.01.2027
 - Szachownica moczu: nowy wiersz „Posiew” – czerwone pole, gdy wyhodowano jakikolwiek drobnoustrój, zielone, gdy wszystkie posiewy są ujemne. Dotknięcie pokazuje listę posiewów.
 - Stosunek białko/kreatynina (UPC) w osobnym wierszu z wartością w polu i oceną wg IRIS. Dotknięcie pokazuje białko, kreatyninę i stosunek.

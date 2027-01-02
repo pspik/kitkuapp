@@ -815,39 +815,43 @@
   "slug": "dane",
   "title": "Settings – backup, sharing, app",
   "intro": "The other Settings tabs: Backup, Sharing and App (appearance, game mode and about).",
-  "h": 1524,
+  "h": 1615,
   "taps": {
    "1": [
     8.46,
-    14.24
+    13.44
    ],
    "2": [
     8.46,
-    17.26
+    16.28
    ],
    "3": [
     8.46,
-    25.85
+    24.4
    ],
    "4": [
     5.13,
-    33.99
+    32.07
    ],
    "7": [
     5.13,
-    59.25
+    55.91
+   ],
+   "9": [
+    8.46,
+    71.7
    ],
    "5": [
     82.31,
-    74.44
+    75.88
    ],
    "8": [
     82.31,
-    79.3
+    80.46
    ],
    "6": [
     34.5,
-    86.94
+    87.68
    ]
   },
   "steps": [
@@ -870,6 +874,10 @@
    [
     7,
     "<b>Share a pet</b> – “Export pets” shows a list of pets; selecting one expands the sections: All data, Profile (always), Medication and care, Diets and physiotherapy, Results and tests, Home measurements and symptoms, Notes and To do. The recipient loads the KitkuApp file with “Import pets”, and a PDF can be read by someone without the app, such as a pet sitter. The pet’s photo is in the file; original PDFs and photos of results are not (only the results read from them). Import shows what is in the file; if the pet is already in the app, you choose whether to update it (new entries are added, matching ones are replaced by the file’s version) or add it as a new pet. Importing deletes nothing and can be undone."
+   ],
+   [
+    9,
+    "<b>Język / Language</b> – Polish or English (beta). The change works straight away and applies only to this phone; your saved data does not change, and a co-carer can use the other language."
    ],
    [
     5,

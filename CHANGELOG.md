@@ -1,5 +1,9 @@
 # Historia zmian KitkuApp
 
+## 1.12.1 — 02.01.2027
+- Współpraca: po wyłączeniu i ponownym włączeniu trybu usunięte czynności, leki i wpisy nie wracają z pliku drugiego opiekuna, a jego starsze wersje nie nadpisują nowszych danych.
+- Zmiany zrobione przy wyłączonej współpracy, np. przywrócona kopia zapasowa, po ponownym włączeniu trafiają do pozostałych opiekunów.
+
 ## 1.12.0 — 02.01.2027
 - Nowy ekran „Badania kału” w Wynikach (piąty przycisk): Giardia, flotacja, biolugol i krew utajona jako „–” (ujemny) albo czerwony „+” (dodatni), do tego konsystencja i barwa.
 - Import rozpoznaje badania kału z tabel wyników, z wiersza „Test na krew utajoną w kale” i ze zdań w opisie badania („Badanie kału: GIARDIA – Negatywny”).

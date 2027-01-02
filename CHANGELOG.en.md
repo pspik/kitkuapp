@@ -2,6 +2,10 @@
 
 Dates and “user feedback” notes come from CHANGELOG.md. Each version has the same number of points as the Polish file.
 
+## 1.12.1
+- Sharing: after turning sharing off and on again, deleted care tasks, medicines and entries no longer come back from the other carer’s file, and their older versions no longer overwrite newer data.
+- Changes made while sharing was off, such as a restored backup, reach the other carers once sharing is turned back on.
+
 ## 1.12.0
 - New “Faecal tests” screen in Results (fifth button): Giardia, flotation, Lugol’s iodine and occult blood as “–” (negative) or a red “+” (positive), plus consistency and colour.
 - Import recognises faecal tests in result tables, in the “Faecal occult blood test” row and in sentences in the examination notes (“Faecal test: GIARDIA – Negative”).

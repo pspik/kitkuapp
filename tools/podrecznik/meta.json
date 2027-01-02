@@ -815,39 +815,43 @@
   "slug": "dane",
   "title": "Ustawienia – kopia, współpraca, aplikacja",
   "intro": "Pozostałe karty Ustawień: Kopia (zapasowa), Współpraca oraz Aplikacja (wygląd, tryb grywalizacji i informacje).",
-  "h": 1553,
+  "h": 1644,
   "taps": {
    "1": [
     8.46,
-    13.97
+    13.2
    ],
    "2": [
     8.46,
-    16.93
+    16.0
    ],
    "3": [
     8.46,
-    25.37
+    23.97
    ],
    "4": [
     5.13,
-    33.35
+    31.51
    ],
    "7": [
     5.13,
-    58.15
+    54.93
+   ],
+   "9": [
+    8.46,
+    70.44
    ],
    "5": [
     82.31,
-    73.05
+    74.54
    ],
    "8": [
     82.31,
-    78.27
+    79.47
    ],
    "6": [
     34.5,
-    86.22
+    86.98
    ]
   },
   "steps": [
@@ -870,6 +874,10 @@
    [
     7,
     "<b>Udostępnij zwierzę</b> – „Eksportuj zwierzęta” pokazuje listę zwierzaków; zaznaczony zwierzak rozwija działy: Wszystkie dane, Profil (zawsze), Leki i dobrostan, Diety i fizjoterapia, Wyniki i badania, Pomiary domowe i objawy, Notatki i Do zrobienia. Plik dla KitkuApp odbiorca wczyta przyciskiem „Importuj zwierzęta”, a PDF przeczyta ktoś bez aplikacji, np. petsitter. Zdjęcie zwierzaka jest w pliku, oryginały PDF i zdjęcia badań – nie (przechodzą odczytane wyniki). Import pokazuje zawartość pliku; gdy zwierzak już jest w aplikacji, wybierasz: uzupełnić go (nowe wpisy dochodzą, te same zastępuje wersja z pliku) albo dodać jako nowego. Import niczego nie usuwa i można go cofnąć."
+   ],
+   [
+    9,
+    "<b>Język / Language</b> – polski albo angielski (wersja testowa). Zmiana działa od razu i dotyczy tylko tego telefonu; zapisane dane się nie zmieniają, a współopiekun może korzystać z innego języka."
    ],
    [
     5,

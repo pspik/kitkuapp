@@ -6,7 +6,7 @@ EN = sys.argv[1:] == ['en']
 out = os.path.join(HERE, '../../en/guide/img' if EN else '../../podrecznik/img'); os.makedirs(out, exist_ok=True)
 T = dict(l.rstrip('\n').split('\t') for l in open(os.path.join(HERE, 'en_teksty.tsv'), encoding='utf-8') if '\t' in l)
 if EN: from en_opisy import EN as OPISY
-TLUM = '''(T) => { const MON = 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' '); document.querySelectorAll('.fab').forEach(e => { if (e.textContent.includes('Jednorazowo')) e.style.right = '164px'; }); const miss = []; const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); const all = []; while (w.nextNode()) all.push(w.currentNode);
+TLUM = '''(T) => { const MON = 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' '); document.querySelectorAll('.jpl').forEach(e => e.classList.remove('on')); document.querySelectorAll('.jen').forEach(e => e.classList.add('on')); document.querySelectorAll('.fab').forEach(e => { if (e.textContent.includes('Jednorazowo')) e.style.right = '164px'; }); const miss = []; const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); const all = []; while (w.nextNode()) all.push(w.currentNode);
   for (const n of all) { if (n.parentElement.closest('style,script')) continue; const t = n.data.replace(/\\s+/g, ' ').trim(); if (!/\\p{L}{2}/u.test(t)) { n.data = n.data.replace(/(\\d),(\\d)/g, '$1.$2').replace(/(\\d\\d)\\.(\\d\\d)\\.(\\d{4})/g, (_, d, m, y) => +d + ' ' + MON[m - 1] + ' ' + y).replace(/(\\d\\d)\\.(\\d\\d)–/g, (_, d, m) => +d + ' ' + MON[m - 1] + ' – '); continue; }
     if (!(t in T)) { miss.push(t); continue; } n.data = (/^\\s/.test(n.data) ? ' ' : '') + T[t] + (/\\s$/.test(n.data) ? ' ' : ''); }
   document.documentElement.lang = 'en'; return miss; }'''
